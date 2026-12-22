@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CF_PostReanimation.label>нестабильность после реанимации</CF_PostReanimation.label>
+  <CF_PostReanimation.description>Недавно восстановленные протоколы нестабильны. Повторный отказ в течение 24 часов снижает шанс самостоятельной реанимации.</CF_PostReanimation.description>
+</LanguageData>

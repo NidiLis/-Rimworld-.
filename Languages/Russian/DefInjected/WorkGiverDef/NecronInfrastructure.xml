@@ -1,0 +1,8 @@
+<LanguageData>
+  <CF_MaintainNecron.label>обслуживать корпуса некронов</CF_MaintainNecron.label>
+  <CF_MaintainNecron.verb>ремонтировать</CF_MaintainNecron.verb>
+  <CF_MaintainNecron.gerund>ремонтирует</CF_MaintainNecron.gerund>
+  <CF_SynthesizeNecronMaterials.label>производить материалы некронов</CF_SynthesizeNecronMaterials.label>
+  <CF_SynthesizeNecronMaterials.verb>изготавливать на</CF_SynthesizeNecronMaterials.verb>
+  <CF_SynthesizeNecronMaterials.gerund>изготавливает на</CF_SynthesizeNecronMaterials.gerund>
+</LanguageData>

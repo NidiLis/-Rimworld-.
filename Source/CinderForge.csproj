@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>CinderForge</AssemblyName>
+    <Version>0.2.22.0-alpha</Version>
+    <AssemblyVersion>0.2.22.0</AssemblyVersion>
+    <FileVersion>0.2.22.0</FileVersion>
+    <GameDir Condition="'$(GameDir)'==''">E:\steam\steamapps\common\RimWorld</GameDir>
+    <HarmonyPath Condition="'$(HarmonyPath)'==''">$(GameDir)\..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HarmonyPath>
+    <HarmonyPath Condition="!Exists('$(HarmonyPath)') And Exists('$(GameDir)\Mods\Harmony\1.7\Assemblies\0Harmony.dll')">$(GameDir)\Mods\Harmony\1.7\Assemblies\0Harmony.dll</HarmonyPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony" HintPath="$(HarmonyPath)" Private="false"/>
+    <Reference Include="Assembly-CSharp" HintPath="$(GameDir)\Assembly-CSharp.dll" Private="false"/>
+    <Reference Include="UnityStubs" HintPath="$(GameDir)\UnityStubs.dll" Private="false" Condition="Exists('$(GameDir)\UnityStubs.dll')"/>
+    <Reference Include="$(GameDir)\UnityEngine*.dll" Condition="!Exists('$(GameDir)\UnityStubs.dll')"><Private>false</Private></Reference>
+  </ItemGroup>
+  <Target Name="CheckGameReferences" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(GameDir)\Assembly-CSharp.dll')" Text="Assembly-CSharp.dll not found in GameDir."/>
+  </Target>
+</Project>

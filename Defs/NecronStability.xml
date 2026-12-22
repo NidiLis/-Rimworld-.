@@ -1,0 +1,41 @@
+<Defs>
+  <NeedDef>
+    <defName>CF_ConsciousnessStability</defName>
+    <needClass>CinderForge.Need_ConsciousnessStability</needClass>
+    <label>stability</label>
+    <major>true</major>
+    <description>Integrity of the command protocols and cognitive matrix. Damage, preserved personality, mood, and dynasty influence stability.</description>
+    <minIntelligence>Humanlike</minIntelligence>
+    <listPriority>510</listPriority>
+  </NeedDef>
+  <MentalStateDef ParentName="WanderPsychotic">
+    <defName>CF_ProtocolFailure</defName>
+    <label>command protocol failure</label>
+    <beginLetterLabel>Command protocol failure</beginLetterLabel>
+    <beginLetter>{0} has lost the active command sequence and is wandering.</beginLetter>
+    <baseInspectLine>Command protocol failure</baseInspectLine>
+    <recoveryMessage>{0} has reloaded the command sequence.</recoveryMessage>
+    <minTicksBeforeRecovery>3500</minTicksBeforeRecovery>
+    <maxTicksBeforeRecovery>6500</maxTicksBeforeRecovery>
+  </MentalStateDef>
+  <MentalStateDef ParentName="WanderPsychotic">
+    <defName>CF_MatrixDegradation</defName>
+    <label>cognitive matrix degradation</label>
+    <beginLetterLabel>Cognitive matrix degradation</beginLetterLabel>
+    <beginLetter>{0}'s cognitive matrix is losing continuity. The unit is wandering while the matrix recovers.</beginLetter>
+    <baseInspectLine>Cognitive matrix degradation</baseInspectLine>
+    <recoveryMessage>{0}'s cognitive matrix has recovered.</recoveryMessage>
+    <minTicksBeforeRecovery>6000</minTicksBeforeRecovery>
+    <maxTicksBeforeRecovery>12000</maxTicksBeforeRecovery>
+  </MentalStateDef>
+  <MentalStateDef ParentName="Berserk">
+    <defName>CF_AggressionEpisode</defName>
+    <label>aggression episode</label>
+    <beginLetterLabel>Aggression episode</beginLetterLabel>
+    <beginLetter>{0} has lost target discrimination and may attack nearby pawns.</beginLetter>
+    <baseInspectLine>Aggression episode</baseInspectLine>
+    <recoveryMessage>{0} has recovered target discrimination.</recoveryMessage>
+    <minTicksBeforeRecovery>2500</minTicksBeforeRecovery>
+    <maxTicksBeforeRecovery>5000</maxTicksBeforeRecovery>
+  </MentalStateDef>
+</Defs>

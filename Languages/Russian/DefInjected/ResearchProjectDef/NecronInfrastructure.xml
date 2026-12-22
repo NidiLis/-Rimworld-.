@@ -1,0 +1,10 @@
+<LanguageData>
+  <CF_SynthesisResearch.label>Синтез некродермиса</CF_SynthesisResearch.label>
+  <CF_SynthesisResearch.description>Открывает синтезатор некродермиса.</CF_SynthesisResearch.description>
+  <CF_BodyResearch.label>Восстановление корпусов</CF_BodyResearch.label>
+  <CF_BodyResearch.description>Открывает ремонтную станцию.</CF_BodyResearch.description>
+  <CF_ModuleResearch.label>Производство сменных модулей</CF_ModuleResearch.label>
+  <CF_ModuleResearch.description>Открывает изготовление и установку сменных модулей.</CF_ModuleResearch.description>
+  <CF_ComplexResearch.label>Усовершенствованная реанимация</CF_ComplexResearch.label>
+  <CF_ComplexResearch.description>Открывает реанимационный комплекс.</CF_ComplexResearch.description>
+</LanguageData>

@@ -1,0 +1,28 @@
+<Defs>
+  <CinderForge.ReanimationProfile><defName>CF_ChassisWarrior</defName><chance>0.40</chance><hours>6~12</hours></CinderForge.ReanimationProfile>
+  <CinderForge.ReanimationProfile><defName>CF_ChassisImmortal</defName><chance>0.50</chance><hours>4~8</hours></CinderForge.ReanimationProfile>
+  <CinderForge.ReanimationProfile><defName>CF_ChassisLord</defName><chance>0.65</chance><hours>2~6</hours></CinderForge.ReanimationProfile>
+  <CinderForge.ReanimationProfile><defName>CF_ChassisCryptek</defName><chance>0.60</chance><hours>3~6</hours></CinderForge.ReanimationProfile>
+  <HediffDef>
+    <defName>CF_PostReanimation</defName>
+    <label>post-reanimation instability</label>
+    <description>Recently reactivated protocols are unstable. A new shutdown within 24 hours reduces the chance of self-reanimation.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>60000</disappearsAfterTicks><showRemainingTime>true</showRemainingTime></li></comps>
+  </HediffDef>
+  <WorkGiverDef>
+    <defName>CF_RecoverNecron</defName>
+    <label>restore fallen Necrons</label>
+    <giverClass>CinderForge.WorkGiver_NecronRecovery</giverClass>
+    <workType>CF_NecronRestoration</workType>
+    <verb>restore</verb><gerund>restoring</gerund>
+    <priorityInType>85</priorityInType>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+  <JobDef>
+    <defName>CF_RepairNecron</defName>
+    <driverClass>CinderForge.JobDriver_NecronRecovery</driverClass>
+    <reportString>Restoring TargetA.</reportString>
+  </JobDef>
+</Defs>
+

@@ -1,0 +1,9 @@
+# орден|примарх|бонус|специфика|цвет
+Angels|Кровавые Ангелы|Сангвиния|MeleeDamageFactor .18|Aggression_Aggressive Beauty_Pretty|db3432
+Wolves|Космические Волки|Русса|HuntingStealth .22|MinTemp_SmallDecrease AptitudeStrong_Melee|799bb2
+Fists|Имперские Кулаки|Дорна|ConstructionSpeed .28|AptitudeStrong_Construction|dfb335
+Salamanders|Саламандры|Вулкана|GeneralLaborSpeed .15|Skin_InkBlack Eyes_Red FireResistant|429553
+Raven|Гвардия Ворона|Коракса|MeleeDodgeChance .1|Skin_SheerWhite DarkVision|888996
+Iron|Железные Руки|Мануса|ArmorRating_Sharp .13|AptitudeStrong_Crafting PsychicAbility_Dull|768d97
+Scars|Белые Шрамы|Джагатая|MoveSpeed .42|MoveSpeed_Quick AptitudePoor_Mining|e2daca
+First|Тёмные Ангелы|Льва|AimingDelayFactor -.13|AptitudeStrong_Intellectual|357659

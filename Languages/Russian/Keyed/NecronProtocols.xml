@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CF_DynastyName0>Саутех</CF_DynastyName0>
+  <CF_DynastyEffects0>Прицеливание −6%, радиус группового приказа 9, скорость работы −3%.</CF_DynastyEffects0>
+  <CF_DynastyName1>Мефрит</CF_DynastyName1>
+  <CF_DynastyEffects1>Множитель попадания +4%, до 12 клеток +12%, урон в ближнем бою −6%.</CF_DynastyEffects1>
+  <CF_DynastyName2>Новокх</CF_DynastyName2>
+  <CF_DynastyEffects2>Урон в ближнем бою +12%, множитель попадания −8%.</CF_DynastyEffects2>
+  <CF_DynastyName3>Нефрех</CF_DynastyName3>
+  <CF_DynastyEffects3>Скорость +10%, получаемый урон +8%.</CF_DynastyEffects3>
+  <CF_DynastyName4>Нихилак</CF_DynastyName4>
+  <CF_DynastyEffects4>Получаемый урон −10%, скорость −6%. Реанимация +5 п. п.</CF_DynastyEffects4>
+  <CF_DynastyName5>Сарехан</CF_DynastyName5>
+  <CF_DynastyEffects5>Ремонт +15%, шанс отклонить психический сбой 25%, стабильность +5 п. п., скорость −4%. Реанимация +10 п. п.</CF_DynastyEffects5>
+  <CF_DynastyName6>Майнарх</CF_DynastyName6>
+  <CF_DynastyEffects6>Урон в ближнем бою +8%, прицеливание −5%, стабильность −10 п. п. и риск агрессии. Реанимация -5 п. п.</CF_DynastyEffects6>
+  <CF_DynastyUnchosen>не выбрана</CF_DynastyUnchosen>
+  <CF_DynastyTitle>Пробуждение древних</CF_DynastyTitle>
+  <CF_DynastyPrompt>Выберите династию стартового отряда некронов.</CF_DynastyPrompt>
+  <CF_DynastyRandom>Случайная династия</CF_DynastyRandom>
+  <CF_DynastyLater>Отложить выбор на сутки</CF_DynastyLater>
+  <CF_DynastyChosen>Выбрана династия {0}.</CF_DynastyChosen>
+  <CF_DynastyDisplay>Династия — {0}</CF_DynastyDisplay>
+  <CF_StabilityReason>Низкая стабильность сознания</CF_StabilityReason>
+</LanguageData>

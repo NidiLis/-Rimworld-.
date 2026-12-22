@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CF_DynastyName0>Sautekh</CF_DynastyName0>
+  <CF_DynastyEffects0>Aim time −6%, group order radius 9, work speed −3%.</CF_DynastyEffects0>
+  <CF_DynastyName1>Mephrit</CF_DynastyName1>
+  <CF_DynastyEffects1>Hit factor +4% or +12% within 12 cells, melee damage −6%.</CF_DynastyEffects1>
+  <CF_DynastyName2>Novokh</CF_DynastyName2>
+  <CF_DynastyEffects2>Melee damage +12%, shooting hit factor −8%.</CF_DynastyEffects2>
+  <CF_DynastyName3>Nephrekh</CF_DynastyName3>
+  <CF_DynastyEffects3>Movement speed +10%, incoming damage +8%.</CF_DynastyEffects3>
+  <CF_DynastyName4>Nihilakh</CF_DynastyName4>
+  <CF_DynastyEffects4>Incoming damage −10%, movement speed −6%. Reanimation +5 pp.</CF_DynastyEffects4>
+  <CF_DynastyName5>Szarekhan</CF_DynastyName5>
+  <CF_DynastyEffects5>Repair +15%, 25% chance to resist psycast mental states, stability +5 pp, speed −4%. Reanimation +10 pp.</CF_DynastyEffects5>
+  <CF_DynastyName6>Maynarkh</CF_DynastyName6>
+  <CF_DynastyEffects6>Melee damage +8%, aim time −5%, stability −10 pp and risk of aggression. Reanimation -5 pp.</CF_DynastyEffects6>
+  <CF_DynastyUnchosen>unselected</CF_DynastyUnchosen>
+  <CF_DynastyTitle>Awakening of the ancients</CF_DynastyTitle>
+  <CF_DynastyPrompt>Choose the dynasty of your starting Necrons.</CF_DynastyPrompt>
+  <CF_DynastyRandom>Random dynasty</CF_DynastyRandom>
+  <CF_DynastyLater>Choose tomorrow</CF_DynastyLater>
+  <CF_DynastyChosen>Dynasty chosen — {0}.</CF_DynastyChosen>
+  <CF_DynastyDisplay>Dynasty — {0}</CF_DynastyDisplay>
+  <CF_StabilityReason>Low consciousness stability</CF_StabilityReason>
+</LanguageData>

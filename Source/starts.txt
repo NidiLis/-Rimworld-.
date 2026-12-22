@@ -1,0 +1,13 @@
+# id|title|team|weapons|bonus|start
+Drop|Последняя капсула|Marine Guard Guard|MarineGun GuardGun GuardBlade|MarineSuit MarineHelm|Крейсер сгорел в атмосфере. В изуродованной капсуле уцелели двое гвардейцев и один Ультрамарин. Удержите плацдарм и восстановите апотекарион.
+Fang|Зимняя охота|Wolves Wolves|MarineBlade MarineGun|MarineSuit MedicineIndustrial:15|Волчий лорд не вернулся с охоты. Двое его братьев отправились по следу. Для сурового испытания выберите холодный лес или тундру.
+Red|Красная планета|Tech Tech Guard|TechGun GuardGun TechBlade|ComponentIndustrial:30 Plasteel:100|Транспорт экспедиции развалился на орбите. У вас остались схемы и редкие детали. Заложите новую кузницу прежде, чем обломки разграбят.
+Scrap|Громче дакку!|Grot Grot Grot Grot Grot|GrotGun GrotBlade GrotBlade|Steel:250 WoodLog:200|Вместо вражеского цитадельного мира вы угодили на тихую окраину. Пять гретчинов начинают без орков. Размножение грибницы пока не реализовано: это тестовый сценарий.
+Sept|Затерянный септ|Tau Tau Kroot Vespid|TauGun KrootGun VespidGun|TauSuit Silver:500|Маяк экспедиции замолчал. Воины Огня и их союзники оказались на незнакомой планете. Постройте торговый форпост на новом рубеже Высшего Блага.
+Web|Обломки врат|Eldar Eldar Masque|EldarGun EldarBlade MasqueGun|EldarSuit Gold:50|Арлекин вывел двух стражей из рушащегося коридора Паутины. Обратно дороги нет. Сохраните память погибшего мира-корабля.
+Mine|Цена клятвы|Votann Votann Votann|VotannGun VotannBlade|Uranium:50 Plasteel:120|Предки указали на жилу глубоко под скалами. Ваш корабль сел на камни и больше не взлетит. Выберите горный район и оплатите долг ресурсами.
+Tomb|Пробуждение гробницы|Necron Necron|NecronGun NecronBlade|NecronSuit NecronHelm|Система пробуждения оживила двоих. Корпуса повреждены, но некродермис уже восстанавливается. Восстановите мастерскую живого металла.
+Brood|Четырёхрукий пророк|Cult Cult Cult Hive|CultGun CultBlade HiveBlade|Steel:100 ComponentIndustrial:15|На заброшенном руднике пробудился голос флота-улья. Трое гибридов и один биоморф должны выжить до прихода роя.
+Exile|Изгнанники Комморры|Dark Dark|DarkGun DarkBlade|Silver:850 DarkSuit|Переворот провалился. За вашей головой охотится бывший архонт. Обоснуйтесь на окраине и соберите новый кабал.
+Black|Цена предательства|Chaos Word Warrior|ChaosGun WordBlade WarriorGun|ChaosSuit ChaosHelm|Ваши покровители требуют новый мир. Апостол, осадник и легионер выжили после падения десантного корабля. Найдите способ продолжить Долгую войну.
+Ash|Пепел и вера|Sister Sister Inquisition|SisterGun SisterBlade InquisitionGun|SisterSuit MedicineIndustrial:20|Конвой паломников исчез. Две сестры и агент Трона получили последний сигнал со дна долины. Укрепите поселение и примите уцелевших.

@@ -1,0 +1,54 @@
+<LanguageData>
+  <CF_CancelRestoration>Cancel restoration</CF_CancelRestoration>
+  <CF_QueueReanimation>Select chassis for reanimation</CF_QueueReanimation>
+  <CF_QueueRepair>Assign chassis restoration</CF_QueueRepair>
+  <CF_QueueSalvage>Select chassis for salvage</CF_QueueSalvage>
+  <CF_QueueSalvageDesc>Dismantle a chassis to recover necrodermis.</CF_QueueSalvageDesc>
+  <CF_SalvageOption>{0} (salvage yield: {1})</CF_SalvageOption>
+  <CF_SalvageConfirm>Permanently dismantle {0}? Any remaining reanimation attempts will be lost.</CF_SalvageConfirm>
+  <CF_PatchPatient>Repair {0}</CF_PatchPatient>
+  <CF_InstallPatient>{0}: install {2} in {1}</CF_InstallPatient>
+  <CF_NoEligibleTarget>No eligible target</CF_NoEligibleTarget>
+  <CF_RestoreInvalid>Chassis unavailable</CF_RestoreInvalid>
+  <CF_RestoreNoPower>No electrical power</CF_RestoreNoPower>
+  <CF_RestoreStaff>Awaiting worker or supplies</CF_RestoreStaff>
+  <CF_RestoreActive>In progress</CF_RestoreActive>
+  <CF_RestoreInspect>{0} · {1} · {2}\n{3}</CF_RestoreInspect>
+  <CF_OperationPatch>Chassis repair</CF_OperationPatch>
+  <CF_OperationInstall>Module installation</CF_OperationInstall>
+  <CF_OperationReanimate>Assisted reanimation</CF_OperationReanimate>
+  <CF_OperationSalvage>Salvage</CF_OperationSalvage>
+  <CF_ComplexCost>Cost: 15 necrodermis, 1 component. Complex bonus: +20 pp (95% maximum).</CF_ComplexCost>
+  <CF_FieldChance>Actual success chance: {0}</CF_FieldChance>
+  <CF_ModuleCost>Required module: {0} ×1</CF_ModuleCost>
+  <CF_StationRepairCost>Necrodermis required: {0}</CF_StationRepairCost>
+  <CF_FieldCost>External field repair: 5 necrodermis.</CF_FieldCost>
+  <CF_MetalIntegrity>Physical integrity of the remains: {0}</CF_MetalIntegrity>
+  <CF_CriticalLost>Destroyed critical components: {0}</CF_CriticalLost>
+  <CF_CancelRestorationDesc>Cancel the selected operation.</CF_CancelRestorationDesc>
+  <CF_QueueReanimationDesc>Choose a repairable chassis whose self-reanimation failed.</CF_QueueReanimationDesc>
+  <CF_QueueRepairDesc>Assign a living Necron for sequential chassis repairs and replacement of available modules.</CF_QueueRepairDesc>
+  <CF_RestoreReady>Ready for restoration</CF_RestoreReady>
+  <CF_RestoreSupplies>Waiting for supplies or access to the chassis</CF_RestoreSupplies>
+  <CF_RestoreNoStaff>No suitable worker with restoration enabled</CF_RestoreNoStaff>
+  <CF_OperationNone>Awaiting chassis restoration</CF_OperationNone>
+  <CF_RestoreModulesPending>Modules to replace: {0}</CF_RestoreModulesPending>
+  <CF_ShellDamageMissing>module lost</CF_ShellDamageMissing>
+  <CF_ShellDamagePermanent>residual chassis defect</CF_ShellDamagePermanent>
+  <CF_ShellDamageCrush>chassis deformation</CF_ShellDamageCrush>
+  <CF_ShellDamageCut>necrodermis cut</CF_ShellDamageCut>
+  <CF_ShellDamageBruise>dent</CF_ShellDamageBruise>
+  <CF_ShellDamageFracture>frame fracture</CF_ShellDamageFracture>
+  <CF_ShellDamageGunshot>ballistic penetration</CF_ShellDamageGunshot>
+  <CF_ShellDamageBurn>thermal damage</CF_ShellDamageBurn>
+  <CF_ShellDamageFrostbite>cold damage</CF_ShellDamageFrostbite>
+  <CF_ShellDamageElectrical>electrical damage</CF_ShellDamageElectrical>
+  <CF_ShellDamageCorrosion>corrosion</CF_ShellDamageCorrosion>
+  <CF_ShellDamageScratch>surface abrasion</CF_ShellDamageScratch>
+  <CF_ShellDamageStab>chassis puncture</CF_ShellDamageStab>
+  <CF_ShellDamageTear>necrodermis tear</CF_ShellDamageTear>
+  <CF_ShellDamageGeneric>chassis damage</CF_ShellDamageGeneric>
+  <CF_FieldSuppliesUnavailable>No accessible necrodermis</CF_FieldSuppliesUnavailable>
+  <CF_ModuleResearchRequired>Requires Replacement modules research</CF_ModuleResearchRequired>
+  <CF_ModuleSpecialistRequired>A technician or Cryptek with restoration enabled is required</CF_ModuleSpecialistRequired>
+</LanguageData>

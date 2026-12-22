@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RulePackDef>
+    <defName>CF_GuardName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Астра Милитарум</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_MarineName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Адептус Астартес</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_TechName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Адептус Механикус</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_SisterName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Адепта Сороритас</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_GoldName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Адептус Кустодес</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_OrkName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Орочий Вааагх!</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_GrotName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Вольные гретчины</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_TauName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Империя Тау</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_KrootName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Родичи крутов</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_EldarName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Миры-корабли аэльдари</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_DarkName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Кабалы Комморры</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_MasqueName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Маски Цегораха</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_VotannName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Лиги Вотанна</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_NecronName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Династии некронов</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_HiveName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Флот-улей</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_CultName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Культы генокрадов</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_ChaosName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Чёрный легион</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_KhorneName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Пожиратели Миров</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_NurgleName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Гвардия Смерти</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_TzeentchName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Тысяча Сынов</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_SlaaneshName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Дети Императора</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_DaemonName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Демоны Хаоса</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_OgrynName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Ауксилия абхуманов</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_RatlingName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Разведчики-ратлинги</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_VespidName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Рои веспидов</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_ExoditeName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Миры экзодитов</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_YnnariName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Последователи Иннеада</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_GreyName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Серые Рыцари</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_InquisitionName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Инквизиция</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_KnightName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Дома имперских рыцарей</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_WordName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Несущие Слово</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_NightName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Повелители Ночи</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_WarriorName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Железные Воины</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_AlphaName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Альфа-Легион</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_BeastName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Стада отверженных</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>CF_HrudName</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name-&gt;Миграции хрудов</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+</Defs>

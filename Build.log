@@ -1,0 +1,17 @@
+CinderForge local build 0.2.22-alpha
+C:\Program Files\dotnet\dotnet.exe
+10.0.405 [C:\Program Files\dotnet\sdk]
+11.0.101 [C:\Program Files\dotnet\sdk]
+References: E:\steam\steamapps\common\RimWorld
+  Determining projects to restore...
+  Restored E:\steam\steamapps\common\RimWorld\Mods\CinderForge\Source\CinderForge.csproj (in 76 ms).
+E:\steam\steamapps\common\RimWorld\Mods\CinderForge\Source\NecronDynasty.cs(138,24): error CS0136: A local or parameter named 'chassis' cannot be declared in this scope because that name is used in an enclosing local scope to define a local or parameter [E:\steam\steamapps\common\RimWorld\Mods\CinderForge\Source\CinderForge.csproj]
+
+Build FAILED.
+
+E:\steam\steamapps\common\RimWorld\Mods\CinderForge\Source\NecronDynasty.cs(138,24): error CS0136: A local or parameter named 'chassis' cannot be declared in this scope because that name is used in an enclosing local scope to define a local or parameter [E:\steam\steamapps\common\RimWorld\Mods\CinderForge\Source\CinderForge.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:01.79
+BUILD FAILED

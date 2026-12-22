@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CF_ProtocolFailure.label>нарушение командных протоколов</CF_ProtocolFailure.label>
+  <CF_ProtocolFailure.beginLetterLabel>Нарушение командных протоколов</CF_ProtocolFailure.beginLetterLabel>
+  <CF_ProtocolFailure.beginLetter>Командная последовательность потеряна. {0} бесцельно бродит.</CF_ProtocolFailure.beginLetter>
+  <CF_ProtocolFailure.baseInspectLine>Нарушение командных протоколов</CF_ProtocolFailure.baseInspectLine>
+  <CF_ProtocolFailure.recoveryMessage>Командная последовательность восстановлена.</CF_ProtocolFailure.recoveryMessage>
+  <CF_MatrixDegradation.label>деградация когнитивной матрицы</CF_MatrixDegradation.label>
+  <CF_MatrixDegradation.beginLetterLabel>Деградация когнитивной матрицы</CF_MatrixDegradation.beginLetterLabel>
+  <CF_MatrixDegradation.beginLetter>Когнитивная матрица теряет связность. {0} бесцельно бродит.</CF_MatrixDegradation.beginLetter>
+  <CF_MatrixDegradation.baseInspectLine>Деградация когнитивной матрицы</CF_MatrixDegradation.baseInspectLine>
+  <CF_MatrixDegradation.recoveryMessage>Когнитивная матрица восстановлена.</CF_MatrixDegradation.recoveryMessage>
+  <CF_AggressionEpisode.label>приступ агрессии</CF_AggressionEpisode.label>
+  <CF_AggressionEpisode.beginLetterLabel>Приступ агрессии</CF_AggressionEpisode.beginLetterLabel>
+  <CF_AggressionEpisode.beginLetter>{0} утратил способность различать цели и может атаковать ближайших пешек.</CF_AggressionEpisode.beginLetter>
+  <CF_AggressionEpisode.baseInspectLine>Приступ агрессии</CF_AggressionEpisode.baseInspectLine>
+  <CF_AggressionEpisode.recoveryMessage>Распознавание целей восстановлено.</CF_AggressionEpisode.recoveryMessage>
+</LanguageData>

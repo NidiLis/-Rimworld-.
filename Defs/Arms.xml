@@ -1,0 +1,4215 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_GuardShot</defName>
+    <label>заряд: лазган</label>
+    <graphicData>
+      <texPath>Cinder/TraceGuard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>9</damageAmountBase>
+      <armorPenetrationBase>0.2</armorPenetrationBase>
+      <speed>94</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_GuardGun</defName>
+    <label>лазган</label>
+    <description>Астра Милитарум. Технология: лазерные батареи. Дальность — 30, выстрелов за цикл — 3.</description>
+    <graphicData>
+      <texPath>Cinder/GunGuard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_GuardTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_GuardArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>29150</WorkToMake>
+      <Mass>3.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.82</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.60</AccuracyLong>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>10</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_GuardShot</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>30.9</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_GuardBlade</defName>
+    <label>штыковая сабля</label>
+    <description>Астра Милитарум. Оружие ближнего боя. Требуется исследование «лазерные батареи».</description>
+    <graphicData>
+      <texPath>Cinder/BladeGuard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_GuardTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>16200</WorkToMake>
+      <Mass>1.8</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>18</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>18</power>
+        <armorPenetration>0.22</armorPenetration>
+        <cooldownTime>1.65</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_MarineShot</defName>
+    <label>заряд: болтер</label>
+    <graphicData>
+      <texPath>Cinder/TraceMarine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>19</damageAmountBase>
+      <armorPenetrationBase>0.34</armorPenetrationBase>
+      <speed>65</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_MarineGun</defName>
+    <label>болтер</label>
+    <description>Адептус Астартес. Технология: гирореактивные боеприпасы. Дальность — 26, выстрелов за цикл — 2.</description>
+    <graphicData>
+      <texPath>Cinder/GunMarine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_MarineTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>32650</WorkToMake>
+      <Mass>3.5</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.66</AccuracyMedium>
+      <AccuracyLong>0.56</AccuracyLong>
+      <RangedWeapon_Cooldown>1.95</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>13</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_MarineShot</defaultProjectile>
+        <warmupTime>1.3</warmupTime>
+        <range>26.9</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>13</ticksBetweenBurstShots>
+        <soundCast>Shot_SniperRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_MarineBlade</defName>
+    <label>цепной меч</label>
+    <description>Адептус Астартес. Оружие ближнего боя. Требуется исследование «гирореактивные боеприпасы».</description>
+    <graphicData>
+      <texPath>Cinder/BladeMarine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_MarineTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>18000</WorkToMake>
+      <Mass>2.0</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>20</power>
+        <armorPenetration>0.27</armorPenetration>
+        <cooldownTime>1.85</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_TechShot</defName>
+    <label>заряд: гальваническая винтовка</label>
+    <graphicData>
+      <texPath>Cinder/TraceTech</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>32</damageAmountBase>
+      <armorPenetrationBase>0.42</armorPenetrationBase>
+      <speed>98</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_TechGun</defName>
+    <label>гальваническая винтовка</label>
+    <description>Адептус Механикус. Технология: гальваника Марса. Дальность — 42, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunTech</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_TechTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_TechArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>37200</WorkToMake>
+      <Mass>4.0</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.84</AccuracyMedium>
+      <AccuracyLong>0.84</AccuracyLong>
+      <RangedWeapon_Cooldown>2.1</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>16</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_TechShot</defaultProjectile>
+        <warmupTime>2.4</warmupTime>
+        <range>42.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_TechBlade</defName>
+    <label>омниссианский топор</label>
+    <description>Адептус Механикус. Оружие ближнего боя. Требуется исследование «гальваника Марса».</description>
+    <graphicData>
+      <texPath>Cinder/BladeTech</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_TechTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>19800</WorkToMake>
+      <Mass>2.2</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>22</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>22</power>
+        <armorPenetration>0.32</armorPenetration>
+        <cooldownTime>2.05</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_SisterShot</defName>
+    <label>заряд: терморужьё</label>
+    <graphicData>
+      <texPath>Cinder/TraceSister</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>33</damageAmountBase>
+      <armorPenetrationBase>0.7</armorPenetrationBase>
+      <speed>50</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_SisterGun</defName>
+    <label>терморужьё</label>
+    <description>Адепта Сороритас. Технология: священный прометий. Дальность — 18, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunSister</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_SisterTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_SisterArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>37550</WorkToMake>
+      <Mass>4.5</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.68</AccuracyLong>
+      <RangedWeapon_Cooldown>1.95</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>19</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_SisterShot</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>18.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>InfernoCannon_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_SisterBlade</defName>
+    <label>эвисцератор</label>
+    <description>Адепта Сороритас. Оружие ближнего боя. Требуется исследование «священный прометий».</description>
+    <graphicData>
+      <texPath>Cinder/BladeSister</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_SisterTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>21600</WorkToMake>
+      <Mass>2.4</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>24</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>24</power>
+        <armorPenetration>0.37</armorPenetration>
+        <cooldownTime>2.25</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_GoldShot</defName>
+    <label>заряд: балистус</label>
+    <graphicData>
+      <texPath>Cinder/TraceGold</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>19</damageAmountBase>
+      <armorPenetrationBase>0.34</armorPenetrationBase>
+      <speed>65</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_GoldGun</defName>
+    <label>балистус</label>
+    <description>Адептус Кустодес. Технология: аурамические сплавы. Дальность — 25, выстрелов за цикл — 2.</description>
+    <graphicData>
+      <texPath>Cinder/GunGold</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_GoldTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_GoldArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>32650</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.66</AccuracyMedium>
+      <AccuracyLong>0.56</AccuracyLong>
+      <RangedWeapon_Cooldown>1.95</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>22</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_GoldShot</defaultProjectile>
+        <warmupTime>1.3</warmupTime>
+        <range>25.9</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>13</ticksBetweenBurstShots>
+        <soundCast>Shot_SniperRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_GoldBlade</defName>
+    <label>копьё стража</label>
+    <description>Адептус Кустодес. Оружие ближнего боя. Требуется исследование «аурамические сплавы».</description>
+    <graphicData>
+      <texPath>Cinder/BladeGold</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_GoldTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>23400</WorkToMake>
+      <Mass>2.6</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>26</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>26</power>
+        <armorPenetration>0.42</armorPenetration>
+        <cooldownTime>2.45</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_OrkShot</defName>
+    <label>заряд: шута</label>
+    <graphicData>
+      <texPath>Cinder/TraceOrk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>60</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_OrkGun</defName>
+    <label>шута</label>
+    <description>Орочий Вааагх!. Технология: меканика дакки. Дальность — 23, выстрелов за цикл — 7.</description>
+    <graphicData>
+      <texPath>Cinder/GunOrk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_OrkTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_OrkArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>29850</WorkToMake>
+      <Mass>3.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.54</AccuracyShort>
+      <AccuracyMedium>0.42</AccuracyMedium>
+      <AccuracyLong>0.32</AccuracyLong>
+      <RangedWeapon_Cooldown>2.4</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>10</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_OrkShot</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>23.9</range>
+        <burstShotCount>7</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>Shot_Minigun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_OrkBlade</defName>
+    <label>чоппа</label>
+    <description>Орочий Вааагх!. Оружие ближнего боя. Требуется исследование «меканика дакки».</description>
+    <graphicData>
+      <texPath>Cinder/BladeOrk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_OrkTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>25200</WorkToMake>
+      <Mass>2.8</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>28</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>28</power>
+        <armorPenetration>0.22</armorPenetration>
+        <cooldownTime>2.65</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_GrotShot</defName>
+    <label>заряд: гротобой</label>
+    <graphicData>
+      <texPath>Cinder/TraceGrot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7</damageAmountBase>
+      <armorPenetrationBase>0.19</armorPenetrationBase>
+      <speed>80</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_GrotGun</defName>
+    <label>гротобой</label>
+    <description>Вольные гретчины. Технология: пружинная артиллерия. Дальность — 25, выстрелов за цикл — 5.</description>
+    <graphicData>
+      <texPath>Cinder/GunGrot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_GrotTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_GrotArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>28450</WorkToMake>
+      <Mass>3.5</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.72</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.50</AccuracyLong>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>70</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>13</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_GrotShot</defaultProjectile>
+        <warmupTime>0.65</warmupTime>
+        <range>25.9</range>
+        <burstShotCount>5</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>Shot_MachinePistol</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_GrotBlade</defName>
+    <label>крюк сборщика</label>
+    <description>Вольные гретчины. Оружие ближнего боя. Требуется исследование «пружинная артиллерия».</description>
+    <graphicData>
+      <texPath>Cinder/BladeGrot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_GrotTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>27000</WorkToMake>
+      <Mass>3.0</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>30</power>
+        <armorPenetration>0.27</armorPenetration>
+        <cooldownTime>2.85</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_TauShot</defName>
+    <label>заряд: импульсная винтовка</label>
+    <graphicData>
+      <texPath>Cinder/TraceTau</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>16</damageAmountBase>
+      <armorPenetrationBase>0.32</armorPenetrationBase>
+      <speed>87</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_TauGun</defName>
+    <label>импульсная винтовка</label>
+    <description>Империя Тау. Технология: импульсная индукция. Дальность — 36, выстрелов за цикл — 2.</description>
+    <graphicData>
+      <texPath>Cinder/GunTau</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_TauTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_TauArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>31600</WorkToMake>
+      <Mass>4.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.68</AccuracyLong>
+      <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>16</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_TauShot</defaultProjectile>
+        <warmupTime>1.45</warmupTime>
+        <range>36.9</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_TauBlade</defName>
+    <label>ритуальный клинок</label>
+    <description>Империя Тау. Оружие ближнего боя. Требуется исследование «импульсная индукция».</description>
+    <graphicData>
+      <texPath>Cinder/BladeTau</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_TauTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>16200</WorkToMake>
+      <Mass>1.8</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>18</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>18</power>
+        <armorPenetration>0.32</armorPenetration>
+        <cooldownTime>1.65</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_KrootShot</defName>
+    <label>заряд: винтовка крутов</label>
+    <graphicData>
+      <texPath>Cinder/TraceKroot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>32</damageAmountBase>
+      <armorPenetrationBase>0.42</armorPenetrationBase>
+      <speed>98</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_KrootGun</defName>
+    <label>винтовка крутов</label>
+    <description>Родичи крутов. Технология: кинетика Печа. Дальность — 40, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunKroot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_KrootTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_KrootArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>37200</WorkToMake>
+      <Mass>4.5</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.84</AccuracyMedium>
+      <AccuracyLong>0.84</AccuracyLong>
+      <RangedWeapon_Cooldown>2.1</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>19</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_KrootShot</defaultProjectile>
+        <warmupTime>2.4</warmupTime>
+        <range>40.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_KrootBlade</defName>
+    <label>двойное лезвие</label>
+    <description>Родичи крутов. Оружие ближнего боя. Требуется исследование «кинетика Печа».</description>
+    <graphicData>
+      <texPath>Cinder/BladeKroot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_KrootTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>18000</WorkToMake>
+      <Mass>2.0</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>20</power>
+        <armorPenetration>0.37</armorPenetration>
+        <cooldownTime>1.85</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_EldarShot</defName>
+    <label>заряд: сюрикеновая катапульта</label>
+    <graphicData>
+      <texPath>Cinder/TraceEldar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7</damageAmountBase>
+      <armorPenetrationBase>0.19</armorPenetrationBase>
+      <speed>80</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_EldarGun</defName>
+    <label>сюрикеновая катапульта</label>
+    <description>Миры-корабли аэльдари. Технология: психокость. Дальность — 24, выстрелов за цикл — 5.</description>
+    <graphicData>
+      <texPath>Cinder/GunEldar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_EldarTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_EldarArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>28450</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.72</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.50</AccuracyLong>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>70</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>22</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_EldarShot</defaultProjectile>
+        <warmupTime>0.65</warmupTime>
+        <range>24.9</range>
+        <burstShotCount>5</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>Shot_MachinePistol</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_EldarBlade</defName>
+    <label>поющий клинок</label>
+    <description>Миры-корабли аэльдари. Оружие ближнего боя. Требуется исследование «психокость».</description>
+    <graphicData>
+      <texPath>Cinder/BladeEldar</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_EldarTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>19800</WorkToMake>
+      <Mass>2.2</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>22</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>22</power>
+        <armorPenetration>0.42</armorPenetration>
+        <cooldownTime>2.05</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_DarkShot</defName>
+    <label>заряд: осколочная винтовка</label>
+    <graphicData>
+      <texPath>Cinder/TraceDark</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.26</armorPenetrationBase>
+      <speed>72</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_DarkGun</defName>
+    <label>осколочная винтовка</label>
+    <description>Кабалы Комморры. Технология: осколочные кристаллы. Дальность — 26, выстрелов за цикл — 4.</description>
+    <graphicData>
+      <texPath>Cinder/GunDark</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_DarkTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_DarkArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>30200</WorkToMake>
+      <Mass>3.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.73</AccuracyShort>
+      <AccuracyMedium>0.61</AccuracyMedium>
+      <AccuracyLong>0.51</AccuracyLong>
+      <RangedWeapon_Cooldown>1.85</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>65</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>10</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_DarkShot</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>26.9</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <soundCast>Shot_NeedleGun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_DarkBlade</defName>
+    <label>клинок инкуба</label>
+    <description>Кабалы Комморры. Оружие ближнего боя. Требуется исследование «осколочные кристаллы».</description>
+    <graphicData>
+      <texPath>Cinder/BladeDark</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_DarkTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>21600</WorkToMake>
+      <Mass>2.4</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>24</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>24</power>
+        <armorPenetration>0.22</armorPenetration>
+        <cooldownTime>2.25</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_MasqueShot</defName>
+    <label>заряд: нейродезинтегратор</label>
+    <graphicData>
+      <texPath>Cinder/TraceMasque</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>17</damageAmountBase>
+      <armorPenetrationBase>0.32</armorPenetrationBase>
+      <speed>87</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_MasqueGun</defName>
+    <label>нейродезинтегратор</label>
+    <description>Маски Цегораха. Технология: голополя. Дальность — 36, выстрелов за цикл — 2.</description>
+    <graphicData>
+      <texPath>Cinder/GunMasque</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_MasqueTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_MasqueArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>31950</WorkToMake>
+      <Mass>3.5</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.68</AccuracyLong>
+      <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>13</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_MasqueShot</defaultProjectile>
+        <warmupTime>1.45</warmupTime>
+        <range>36.9</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_MasqueBlade</defName>
+    <label>поцелуй арлекина</label>
+    <description>Маски Цегораха. Оружие ближнего боя. Требуется исследование «голополя».</description>
+    <graphicData>
+      <texPath>Cinder/BladeMasque</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_MasqueTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>23400</WorkToMake>
+      <Mass>2.6</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>26</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>26</power>
+        <armorPenetration>0.27</armorPenetration>
+        <cooldownTime>2.45</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_VotannShot</defName>
+    <label>заряд: магнорельсовая винтовка</label>
+    <graphicData>
+      <texPath>Cinder/TraceVotann</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>30</damageAmountBase>
+      <armorPenetrationBase>0.42</armorPenetrationBase>
+      <speed>98</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_VotannGun</defName>
+    <label>магнорельсовая винтовка</label>
+    <description>Лиги Вотанна. Технология: магнитное ускорение. Дальность — 40, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunVotann</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_VotannTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_VotannArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>36500</WorkToMake>
+      <Mass>4.0</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.84</AccuracyMedium>
+      <AccuracyLong>0.84</AccuracyLong>
+      <RangedWeapon_Cooldown>2.1</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>16</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_VotannShot</defaultProjectile>
+        <warmupTime>2.4</warmupTime>
+        <range>40.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_VotannBlade</defName>
+    <label>гравитонный молот</label>
+    <description>Лиги Вотанна. Оружие ближнего боя. Требуется исследование «магнитное ускорение».</description>
+    <graphicData>
+      <texPath>Cinder/BladeVotann</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_VotannTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>25200</WorkToMake>
+      <Mass>2.8</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>28</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>28</power>
+        <armorPenetration>0.32</armorPenetration>
+        <cooldownTime>2.65</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_NecronShot</defName>
+    <label>заряд: гаусс-свежеватель</label>
+    <graphicData>
+      <texPath>Cinder/TraceNecron</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>23</damageAmountBase>
+      <armorPenetrationBase>0.6</armorPenetrationBase>
+      <speed>80</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_NecronGun</defName>
+    <label>гаусс-свежеватель</label>
+    <description>Династии некронов. Технология: гаусс-расщепление. Дальность — 29, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunNecron</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_NecronTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_NecronArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>34050</WorkToMake>
+      <Mass>4.5</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.70</AccuracyLong>
+      <RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>19</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_NecronShot</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>29.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_NecronBlade</defName>
+    <label>боевая коса</label>
+    <description>Династии некронов. Оружие ближнего боя. Требуется исследование «гаусс-расщепление».</description>
+    <graphicData>
+      <texPath>Cinder/BladeNecron</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_NecronTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>27000</WorkToMake>
+      <Mass>3.0</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>30</power>
+        <armorPenetration>0.37</armorPenetration>
+        <cooldownTime>2.85</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_HiveShot</defName>
+    <label>заряд: пожиратель</label>
+    <graphicData>
+      <texPath>Cinder/TraceHive</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>9</damageAmountBase>
+      <armorPenetrationBase>0.19</armorPenetrationBase>
+      <speed>80</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_HiveGun</defName>
+    <label>пожиратель</label>
+    <description>Флот-улей. Технология: живые боеприпасы. Дальность — 25, выстрелов за цикл — 5.</description>
+    <graphicData>
+      <texPath>Cinder/GunHive</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_HiveTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_HiveArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>29150</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.72</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.50</AccuracyLong>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>70</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>22</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_HiveShot</defaultProjectile>
+        <warmupTime>0.65</warmupTime>
+        <range>25.9</range>
+        <burstShotCount>5</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>Shot_MachinePistol</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_HiveBlade</defName>
+    <label>костяной меч</label>
+    <description>Флот-улей. Оружие ближнего боя. Требуется исследование «живые боеприпасы».</description>
+    <graphicData>
+      <texPath>Cinder/BladeHive</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_HiveTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>16200</WorkToMake>
+      <Mass>1.8</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>18</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>18</power>
+        <armorPenetration>0.42</armorPenetration>
+        <cooldownTime>1.65</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_CultShot</defName>
+    <label>заряд: горный лазер</label>
+    <graphicData>
+      <texPath>Cinder/TraceCult</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>9</damageAmountBase>
+      <armorPenetrationBase>0.2</armorPenetrationBase>
+      <speed>94</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_CultGun</defName>
+    <label>горный лазер</label>
+    <description>Культы генокрадов. Технология: шахтные излучатели. Дальность — 33, выстрелов за цикл — 3.</description>
+    <graphicData>
+      <texPath>Cinder/GunCult</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_CultTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_CultArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>29150</WorkToMake>
+      <Mass>3.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.82</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.60</AccuracyLong>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>10</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_CultShot</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>33.9</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_CultBlade</defName>
+    <label>гидравлический резак</label>
+    <description>Культы генокрадов. Оружие ближнего боя. Требуется исследование «шахтные излучатели».</description>
+    <graphicData>
+      <texPath>Cinder/BladeCult</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_CultTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>18000</WorkToMake>
+      <Mass>2.0</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>20</power>
+        <armorPenetration>0.22</armorPenetration>
+        <cooldownTime>1.85</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_ChaosShot</defName>
+    <label>заряд: осквернённый болтер</label>
+    <graphicData>
+      <texPath>Cinder/TraceChaos</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>19</damageAmountBase>
+      <armorPenetrationBase>0.34</armorPenetrationBase>
+      <speed>65</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_ChaosGun</defName>
+    <label>осквернённый болтер</label>
+    <description>Чёрный легион. Технология: кузни варпа. Дальность — 25, выстрелов за цикл — 2.</description>
+    <graphicData>
+      <texPath>Cinder/GunChaos</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_ChaosTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_ChaosArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>32650</WorkToMake>
+      <Mass>3.5</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.66</AccuracyMedium>
+      <AccuracyLong>0.56</AccuracyLong>
+      <RangedWeapon_Cooldown>1.95</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>13</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_ChaosShot</defaultProjectile>
+        <warmupTime>1.3</warmupTime>
+        <range>25.9</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>13</ticksBetweenBurstShots>
+        <soundCast>Shot_SniperRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_ChaosBlade</defName>
+    <label>цепной топор</label>
+    <description>Чёрный легион. Оружие ближнего боя. Требуется исследование «кузни варпа».</description>
+    <graphicData>
+      <texPath>Cinder/BladeChaos</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_ChaosTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>19800</WorkToMake>
+      <Mass>2.2</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>22</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>22</power>
+        <armorPenetration>0.27</armorPenetration>
+        <cooldownTime>2.05</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_KhorneShot</defName>
+    <label>заряд: пистолет берсерка</label>
+    <graphicData>
+      <texPath>Cinder/TraceKhorne</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>60</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_KhorneGun</defName>
+    <label>пистолет берсерка</label>
+    <description>Пожиратели Миров. Технология: кровавая ковка. Дальность — 23, выстрелов за цикл — 7.</description>
+    <graphicData>
+      <texPath>Cinder/GunKhorne</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_KhorneTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_KhorneArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>29850</WorkToMake>
+      <Mass>4.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.54</AccuracyShort>
+      <AccuracyMedium>0.42</AccuracyMedium>
+      <AccuracyLong>0.32</AccuracyLong>
+      <RangedWeapon_Cooldown>2.4</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>16</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_KhorneShot</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>23.9</range>
+        <burstShotCount>7</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>Shot_Minigun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_KhorneBlade</defName>
+    <label>топор ярости</label>
+    <description>Пожиратели Миров. Оружие ближнего боя. Требуется исследование «кровавая ковка».</description>
+    <graphicData>
+      <texPath>Cinder/BladeKhorne</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_KhorneTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>21600</WorkToMake>
+      <Mass>2.4</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>24</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>24</power>
+        <armorPenetration>0.32</armorPenetration>
+        <cooldownTime>2.25</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_NurgleShot</defName>
+    <label>заряд: чумной изрыгатель</label>
+    <graphicData>
+      <texPath>Cinder/TraceNurgle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.26</armorPenetrationBase>
+      <speed>72</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_NurgleGun</defName>
+    <label>чумной изрыгатель</label>
+    <description>Гвардия Смерти. Технология: коррозионные заряды. Дальность — 26, выстрелов за цикл — 4.</description>
+    <graphicData>
+      <texPath>Cinder/GunNurgle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_NurgleTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_NurgleArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>29850</WorkToMake>
+      <Mass>4.5</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.73</AccuracyShort>
+      <AccuracyMedium>0.61</AccuracyMedium>
+      <AccuracyLong>0.51</AccuracyLong>
+      <RangedWeapon_Cooldown>1.85</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>65</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>19</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_NurgleShot</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>26.9</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <soundCast>Shot_NeedleGun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_NurgleBlade</defName>
+    <label>коса распада</label>
+    <description>Гвардия Смерти. Оружие ближнего боя. Требуется исследование «коррозионные заряды».</description>
+    <graphicData>
+      <texPath>Cinder/BladeNurgle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_NurgleTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>23400</WorkToMake>
+      <Mass>2.6</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>26</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>26</power>
+        <armorPenetration>0.37</armorPenetration>
+        <cooldownTime>2.45</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_TzeentchShot</defName>
+    <label>заряд: инферно-болтер</label>
+    <graphicData>
+      <texPath>Cinder/TraceTzeentch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>34</damageAmountBase>
+      <armorPenetrationBase>0.7</armorPenetrationBase>
+      <speed>50</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_TzeentchGun</defName>
+    <label>инферно-болтер</label>
+    <description>Тысяча Сынов. Технология: пламя варпа. Дальность — 18, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunTzeentch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_TzeentchTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_TzeentchArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>37900</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.68</AccuracyLong>
+      <RangedWeapon_Cooldown>1.95</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>22</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_TzeentchShot</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>18.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>InfernoCannon_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_TzeentchBlade</defName>
+    <label>посох перемен</label>
+    <description>Тысяча Сынов. Оружие ближнего боя. Требуется исследование «пламя варпа».</description>
+    <graphicData>
+      <texPath>Cinder/BladeTzeentch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_TzeentchTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>25200</WorkToMake>
+      <Mass>2.8</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>28</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>28</power>
+        <armorPenetration>0.42</armorPenetration>
+        <cooldownTime>2.65</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_SlaaneshShot</defName>
+    <label>заряд: звуковой бластер</label>
+    <graphicData>
+      <texPath>Cinder/TraceSlaanesh</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>17</damageAmountBase>
+      <armorPenetrationBase>0.32</armorPenetrationBase>
+      <speed>87</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_SlaaneshGun</defName>
+    <label>звуковой бластер</label>
+    <description>Дети Императора. Технология: звуковой резонанс. Дальность — 33, выстрелов за цикл — 2.</description>
+    <graphicData>
+      <texPath>Cinder/GunSlaanesh</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_SlaaneshTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_SlaaneshArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>31950</WorkToMake>
+      <Mass>3.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.68</AccuracyLong>
+      <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>10</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_SlaaneshShot</defaultProjectile>
+        <warmupTime>1.45</warmupTime>
+        <range>33.9</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_SlaaneshBlade</defName>
+    <label>хлыст агонии</label>
+    <description>Дети Императора. Оружие ближнего боя. Требуется исследование «звуковой резонанс».</description>
+    <graphicData>
+      <texPath>Cinder/BladeSlaanesh</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_SlaaneshTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>27000</WorkToMake>
+      <Mass>3.0</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>30</power>
+        <armorPenetration>0.22</armorPenetration>
+        <cooldownTime>2.85</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_DaemonShot</defName>
+    <label>заряд: излучатель варпа</label>
+    <graphicData>
+      <texPath>Cinder/TraceDaemon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>33</damageAmountBase>
+      <armorPenetrationBase>0.7</armorPenetrationBase>
+      <speed>50</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_DaemonGun</defName>
+    <label>излучатель варпа</label>
+    <description>Демоны Хаоса. Технология: разломы имматериума. Дальность — 16, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunDaemon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_DaemonTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_DaemonArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>37550</WorkToMake>
+      <Mass>3.5</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.68</AccuracyLong>
+      <RangedWeapon_Cooldown>1.95</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>13</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_DaemonShot</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>16.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>InfernoCannon_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_DaemonBlade</defName>
+    <label>адский клинок</label>
+    <description>Демоны Хаоса. Оружие ближнего боя. Требуется исследование «разломы имматериума».</description>
+    <graphicData>
+      <texPath>Cinder/BladeDaemon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_DaemonTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>16200</WorkToMake>
+      <Mass>1.8</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>18</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>18</power>
+        <armorPenetration>0.27</armorPenetration>
+        <cooldownTime>1.65</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_OgrynShot</defName>
+    <label>заряд: рипперган</label>
+    <graphicData>
+      <texPath>Cinder/TraceOgryn</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>60</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_OgrynGun</defName>
+    <label>рипперган</label>
+    <description>Ауксилия абхуманов. Технология: тяжёлые автозаряды. Дальность — 24, выстрелов за цикл — 7.</description>
+    <graphicData>
+      <texPath>Cinder/GunOgryn</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_OgrynTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_OgrynArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>29500</WorkToMake>
+      <Mass>4.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.54</AccuracyShort>
+      <AccuracyMedium>0.42</AccuracyMedium>
+      <AccuracyLong>0.32</AccuracyLong>
+      <RangedWeapon_Cooldown>2.4</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>16</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_OgrynShot</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>24.9</range>
+        <burstShotCount>7</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>Shot_Minigun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_OgrynBlade</defName>
+    <label>булава буллгрина</label>
+    <description>Ауксилия абхуманов. Оружие ближнего боя. Требуется исследование «тяжёлые автозаряды».</description>
+    <graphicData>
+      <texPath>Cinder/BladeOgryn</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_OgrynTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>18000</WorkToMake>
+      <Mass>2.0</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>20</power>
+        <armorPenetration>0.32</armorPenetration>
+        <cooldownTime>1.85</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_RatlingShot</defName>
+    <label>заряд: игольчатый карабин</label>
+    <graphicData>
+      <texPath>Cinder/TraceRatling</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>32</damageAmountBase>
+      <armorPenetrationBase>0.42</armorPenetrationBase>
+      <speed>98</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_RatlingGun</defName>
+    <label>игольчатый карабин</label>
+    <description>Разведчики-ратлинги. Технология: дальняя оптика. Дальность — 43, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunRatling</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_RatlingTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_RatlingArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>37200</WorkToMake>
+      <Mass>4.5</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.84</AccuracyMedium>
+      <AccuracyLong>0.84</AccuracyLong>
+      <RangedWeapon_Cooldown>2.1</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>19</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_RatlingShot</defaultProjectile>
+        <warmupTime>2.4</warmupTime>
+        <range>43.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_RatlingBlade</defName>
+    <label>траншейный нож</label>
+    <description>Разведчики-ратлинги. Оружие ближнего боя. Требуется исследование «дальняя оптика».</description>
+    <graphicData>
+      <texPath>Cinder/BladeRatling</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_RatlingTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>19800</WorkToMake>
+      <Mass>2.2</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>22</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>22</power>
+        <armorPenetration>0.37</armorPenetration>
+        <cooldownTime>2.05</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_VespidShot</defName>
+    <label>заряд: нейтронный бластер</label>
+    <graphicData>
+      <texPath>Cinder/TraceVespid</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <armorPenetrationBase>0.32</armorPenetrationBase>
+      <speed>87</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_VespidGun</defName>
+    <label>нейтронный бластер</label>
+    <description>Рои веспидов. Технология: нейтронные кристаллы. Дальность — 33, выстрелов за цикл — 2.</description>
+    <graphicData>
+      <texPath>Cinder/GunVespid</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_VespidTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_VespidArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>31250</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.68</AccuracyLong>
+      <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>22</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_VespidShot</defaultProjectile>
+        <warmupTime>1.45</warmupTime>
+        <range>33.9</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_VespidBlade</defName>
+    <label>жало роя</label>
+    <description>Рои веспидов. Оружие ближнего боя. Требуется исследование «нейтронные кристаллы».</description>
+    <graphicData>
+      <texPath>Cinder/BladeVespid</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_VespidTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>21600</WorkToMake>
+      <Mass>2.4</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>24</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>24</power>
+        <armorPenetration>0.42</armorPenetration>
+        <cooldownTime>2.25</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_ExoditeShot</defName>
+    <label>заряд: лазерное копьё</label>
+    <graphicData>
+      <texPath>Cinder/TraceExodite</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.2</armorPenetrationBase>
+      <speed>94</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_ExoditeGun</defName>
+    <label>лазерное копьё</label>
+    <description>Миры экзодитов. Технология: кристаллы мирового духа. Дальность — 31, выстрелов за цикл — 3.</description>
+    <graphicData>
+      <texPath>Cinder/GunExodite</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_ExoditeTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_ExoditeArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>29500</WorkToMake>
+      <Mass>3.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.82</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.60</AccuracyLong>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>10</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_ExoditeShot</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>31.9</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_ExoditeBlade</defName>
+    <label>клинок всадника</label>
+    <description>Миры экзодитов. Оружие ближнего боя. Требуется исследование «кристаллы мирового духа».</description>
+    <graphicData>
+      <texPath>Cinder/BladeExodite</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_ExoditeTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>23400</WorkToMake>
+      <Mass>2.6</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>26</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>26</power>
+        <armorPenetration>0.22</armorPenetration>
+        <cooldownTime>2.45</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_YnnariShot</defName>
+    <label>заряд: пистолет душ</label>
+    <graphicData>
+      <texPath>Cinder/TraceYnnari</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>13</damageAmountBase>
+      <armorPenetrationBase>0.26</armorPenetrationBase>
+      <speed>72</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_YnnariGun</defName>
+    <label>пистолет душ</label>
+    <description>Последователи Иннеада. Технология: камни душ. Дальность — 26, выстрелов за цикл — 4.</description>
+    <graphicData>
+      <texPath>Cinder/GunYnnari</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_YnnariTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_YnnariArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>30550</WorkToMake>
+      <Mass>3.5</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.73</AccuracyShort>
+      <AccuracyMedium>0.61</AccuracyMedium>
+      <AccuracyLong>0.51</AccuracyLong>
+      <RangedWeapon_Cooldown>1.85</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>65</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>13</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_YnnariShot</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>26.9</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <soundCast>Shot_NeedleGun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_YnnariBlade</defName>
+    <label>клинок старухи</label>
+    <description>Последователи Иннеада. Оружие ближнего боя. Требуется исследование «камни душ».</description>
+    <graphicData>
+      <texPath>Cinder/BladeYnnari</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_YnnariTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>25200</WorkToMake>
+      <Mass>2.8</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>28</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>28</power>
+        <armorPenetration>0.27</armorPenetration>
+        <cooldownTime>2.65</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_GreyShot</defName>
+    <label>заряд: псипушка</label>
+    <graphicData>
+      <texPath>Cinder/TraceGrey</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>18</damageAmountBase>
+      <armorPenetrationBase>0.34</armorPenetrationBase>
+      <speed>65</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_GreyGun</defName>
+    <label>псипушка</label>
+    <description>Серые Рыцари. Технология: пси-матрицы Титана. Дальность — 28, выстрелов за цикл — 2.</description>
+    <graphicData>
+      <texPath>Cinder/GunGrey</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_GreyTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_GreyArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>32300</WorkToMake>
+      <Mass>4.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.66</AccuracyMedium>
+      <AccuracyLong>0.56</AccuracyLong>
+      <RangedWeapon_Cooldown>1.95</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>16</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_GreyShot</defaultProjectile>
+        <warmupTime>1.3</warmupTime>
+        <range>28.9</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>13</ticksBetweenBurstShots>
+        <soundCast>Shot_SniperRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_GreyBlade</defName>
+    <label>алебарда Немезида</label>
+    <description>Серые Рыцари. Оружие ближнего боя. Требуется исследование «пси-матрицы Титана».</description>
+    <graphicData>
+      <texPath>Cinder/BladeGrey</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_GreyTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>27000</WorkToMake>
+      <Mass>3.0</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>30</power>
+        <armorPenetration>0.32</armorPenetration>
+        <cooldownTime>2.85</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_InquisitionShot</defName>
+    <label>заряд: инферно-пистолет</label>
+    <graphicData>
+      <texPath>Cinder/TraceInquisition</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <damageAmountBase>34</damageAmountBase>
+      <armorPenetrationBase>0.7</armorPenetrationBase>
+      <speed>50</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_InquisitionGun</defName>
+    <label>инферно-пистолет</label>
+    <description>Инквизиция. Технология: санкционированные реликвии. Дальность — 15, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunInquisition</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_InquisitionTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_InquisitionArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>37900</WorkToMake>
+      <Mass>4.5</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.78</AccuracyMedium>
+      <AccuracyLong>0.68</AccuracyLong>
+      <RangedWeapon_Cooldown>1.95</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>19</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_InquisitionShot</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>15.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>InfernoCannon_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_InquisitionBlade</defName>
+    <label>нулевой клинок</label>
+    <description>Инквизиция. Оружие ближнего боя. Требуется исследование «санкционированные реликвии».</description>
+    <graphicData>
+      <texPath>Cinder/BladeInquisition</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_InquisitionTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>16200</WorkToMake>
+      <Mass>1.8</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>18</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>18</power>
+        <armorPenetration>0.37</armorPenetration>
+        <cooldownTime>1.65</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_KnightShot</defName>
+    <label>заряд: штурмовая пушка</label>
+    <graphicData>
+      <texPath>Cinder/TraceKnight</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>60</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_KnightGun</defName>
+    <label>штурмовая пушка</label>
+    <description>Дома имперских рыцарей. Технология: уменьшенные ионные щиты. Дальность — 23, выстрелов за цикл — 7.</description>
+    <graphicData>
+      <texPath>Cinder/GunKnight</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_KnightTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_KnightArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>29850</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.54</AccuracyShort>
+      <AccuracyMedium>0.42</AccuracyMedium>
+      <AccuracyLong>0.32</AccuracyLong>
+      <RangedWeapon_Cooldown>2.4</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>22</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_KnightShot</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>23.9</range>
+        <burstShotCount>7</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>Shot_Minigun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_KnightBlade</defName>
+    <label>ревущий резак</label>
+    <description>Дома имперских рыцарей. Оружие ближнего боя. Требуется исследование «уменьшенные ионные щиты».</description>
+    <graphicData>
+      <texPath>Cinder/BladeKnight</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_KnightTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>18000</WorkToMake>
+      <Mass>2.0</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>20</power>
+        <armorPenetration>0.42</armorPenetration>
+        <cooldownTime>1.85</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_WordShot</defName>
+    <label>заряд: болтер проповедника</label>
+    <graphicData>
+      <texPath>Cinder/TraceWord</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>18</damageAmountBase>
+      <armorPenetrationBase>0.34</armorPenetrationBase>
+      <speed>65</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_WordGun</defName>
+    <label>болтер проповедника</label>
+    <description>Несущие Слово. Технология: демонические печати. Дальность — 27, выстрелов за цикл — 2.</description>
+    <graphicData>
+      <texPath>Cinder/GunWord</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_WordTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_WordArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>32300</WorkToMake>
+      <Mass>3.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.66</AccuracyMedium>
+      <AccuracyLong>0.56</AccuracyLong>
+      <RangedWeapon_Cooldown>1.95</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>10</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_WordShot</defaultProjectile>
+        <warmupTime>1.3</warmupTime>
+        <range>27.9</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>13</ticksBetweenBurstShots>
+        <soundCast>Shot_SniperRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_WordBlade</defName>
+    <label>проклятый крозиус</label>
+    <description>Несущие Слово. Оружие ближнего боя. Требуется исследование «демонические печати».</description>
+    <graphicData>
+      <texPath>Cinder/BladeWord</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_WordTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>19800</WorkToMake>
+      <Mass>2.2</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>22</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>22</power>
+        <armorPenetration>0.22</armorPenetration>
+        <cooldownTime>2.05</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_NightShot</defName>
+    <label>заряд: карабин раптора</label>
+    <graphicData>
+      <texPath>Cinder/TraceNight</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.26</armorPenetrationBase>
+      <speed>72</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_NightGun</defName>
+    <label>карабин раптора</label>
+    <description>Повелители Ночи. Технология: теневые приводы. Дальность — 27, выстрелов за цикл — 4.</description>
+    <graphicData>
+      <texPath>Cinder/GunNight</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_NightTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_NightArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>30200</WorkToMake>
+      <Mass>3.5</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.73</AccuracyShort>
+      <AccuracyMedium>0.61</AccuracyMedium>
+      <AccuracyLong>0.51</AccuracyLong>
+      <RangedWeapon_Cooldown>1.85</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>65</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>13</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_NightShot</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>27.9</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <soundCast>Shot_NeedleGun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_NightBlade</defName>
+    <label>когти ужаса</label>
+    <description>Повелители Ночи. Оружие ближнего боя. Требуется исследование «теневые приводы».</description>
+    <graphicData>
+      <texPath>Cinder/BladeNight</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_NightTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>21600</WorkToMake>
+      <Mass>2.4</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>24</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>24</power>
+        <armorPenetration>0.27</armorPenetration>
+        <cooldownTime>2.25</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_WarriorShot</defName>
+    <label>заряд: осадный автоканон</label>
+    <graphicData>
+      <texPath>Cinder/TraceWarrior</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>32</damageAmountBase>
+      <armorPenetrationBase>0.42</armorPenetrationBase>
+      <speed>98</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_WarriorGun</defName>
+    <label>осадный автоканон</label>
+    <description>Железные Воины. Технология: осадные затворы. Дальность — 40, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunWarrior</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_WarriorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_WarriorArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>37200</WorkToMake>
+      <Mass>4.0</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.84</AccuracyMedium>
+      <AccuracyLong>0.84</AccuracyLong>
+      <RangedWeapon_Cooldown>2.1</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>16</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_WarriorShot</defaultProjectile>
+        <warmupTime>2.4</warmupTime>
+        <range>40.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_WarriorBlade</defName>
+    <label>молот кузнеца</label>
+    <description>Железные Воины. Оружие ближнего боя. Требуется исследование «осадные затворы».</description>
+    <graphicData>
+      <texPath>Cinder/BladeWarrior</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_WarriorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>23400</WorkToMake>
+      <Mass>2.6</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>26</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>26</power>
+        <armorPenetration>0.32</armorPenetration>
+        <cooldownTime>2.45</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_AlphaShot</defName>
+    <label>заряд: винтовка Гидры</label>
+    <graphicData>
+      <texPath>Cinder/TraceAlpha</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>30</damageAmountBase>
+      <armorPenetrationBase>0.42</armorPenetrationBase>
+      <speed>98</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_AlphaGun</defName>
+    <label>винтовка Гидры</label>
+    <description>Альфа-Легион. Технология: маскировка сигнатуры. Дальность — 41, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunAlpha</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_AlphaTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_AlphaArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>36500</WorkToMake>
+      <Mass>4.5</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.84</AccuracyMedium>
+      <AccuracyLong>0.84</AccuracyLong>
+      <RangedWeapon_Cooldown>2.1</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Plasteel>19</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_AlphaShot</defaultProjectile>
+        <warmupTime>2.4</warmupTime>
+        <range>41.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_AlphaBlade</defName>
+    <label>кинжал агента</label>
+    <description>Альфа-Легион. Оружие ближнего боя. Требуется исследование «маскировка сигнатуры».</description>
+    <graphicData>
+      <texPath>Cinder/BladeAlpha</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_AlphaTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>25200</WorkToMake>
+      <Mass>2.8</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>28</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>28</power>
+        <armorPenetration>0.37</armorPenetration>
+        <cooldownTime>2.65</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_BeastShot</defName>
+    <label>заряд: обрез стада</label>
+    <graphicData>
+      <texPath>Cinder/TraceBeast</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.16</armorPenetrationBase>
+      <speed>60</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_BeastGun</defName>
+    <label>обрез стада</label>
+    <description>Стада отверженных. Технология: кузни отверженных. Дальность — 24, выстрелов за цикл — 7.</description>
+    <graphicData>
+      <texPath>Cinder/GunBeast</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_BeastTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_BeastArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>29500</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.54</AccuracyShort>
+      <AccuracyMedium>0.42</AccuracyMedium>
+      <AccuracyLong>0.32</AccuracyLong>
+      <RangedWeapon_Cooldown>2.4</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Plasteel>22</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_BeastShot</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>24.9</range>
+        <burstShotCount>7</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>Shot_Minigun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_BeastBlade</defName>
+    <label>секира стада</label>
+    <description>Стада отверженных. Оружие ближнего боя. Требуется исследование «кузни отверженных».</description>
+    <graphicData>
+      <texPath>Cinder/BladeBeast</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_BeastTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>27000</WorkToMake>
+      <Mass>3.0</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>30</power>
+        <armorPenetration>0.42</armorPenetration>
+        <cooldownTime>2.85</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>CF_HrudShot</defName>
+    <label>заряд: фузил хрудов</label>
+    <graphicData>
+      <texPath>Cinder/TraceHrud</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>24</damageAmountBase>
+      <armorPenetrationBase>0.6</armorPenetrationBase>
+      <speed>80</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>CF_HrudGun</defName>
+    <label>фузил хрудов</label>
+    <description>Миграции хрудов. Технология: энтропийные поля. Дальность — 31, выстрелов за цикл — 1.</description>
+    <graphicData>
+      <texPath>Cinder/GunHrud</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_HrudTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags Inherit="False">
+      <li>CF_HrudArms</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>34400</WorkToMake>
+      <Mass>3.0</Mass>
+      <AccuracyTouch>0.73</AccuracyTouch>
+      <AccuracyShort>0.86</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.70</AccuracyLong>
+      <RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+      <Plasteel>10</Plasteel>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>CF_HrudShot</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>31.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>приклад</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>CF_HrudBlade</defName>
+    <label>энтропийный серп</label>
+    <description>Миграции хрудов. Оружие ближнего боя. Требуется исследование «энтропийные поля».</description>
+    <graphicData>
+      <texPath>Cinder/BladeHrud</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisite>CF_HrudTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <WorkToMake>16200</WorkToMake>
+      <Mass>1.8</Mass>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>18</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>ударная часть</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>18</power>
+        <armorPenetration>0.22</armorPenetration>
+        <cooldownTime>1.65</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+</Defs>

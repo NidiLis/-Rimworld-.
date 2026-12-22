@@ -1,0 +1,3935 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_GuardTroop</defName>
+    <label>гвардеец</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_GuardFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_GuardArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Guard>1</CF_Guard>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_GuardElite</defName>
+    <label>лейтенант</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_GuardFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_GuardArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_GuardSuit</li>
+      <li>CF_GuardHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Guard>1</CF_Guard>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_GuardFaction</defName>
+    <label>Астра Милитарум</label>
+    <description>Окопная дисциплина и меткость позволяют держать длинную линию фронта. Вооружение: лазган.</description>
+    <factionNameMaker>CF_GuardName</factionNameMaker>
+    <factionIconPath>Cinder/Guard</factionIconPath>
+    <colorSpectrum>
+      <li>(130, 148, 93)</li>
+    </colorSpectrum>
+    <pawnSingular>имперец</pawnSingular>
+    <pawnsPlural>Астра Милитарум</pawnsPlural>
+    <leaderTitle>полковник</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>70</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Guard>1</CF_Guard>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_GuardTroop>8</CF_GuardTroop>
+          <CF_GuardElite>2</CF_GuardElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_GuardTroop>8</CF_GuardTroop>
+          <CF_GuardElite>2</CF_GuardElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_GuardTroop>8</CF_GuardTroop>
+          <CF_GuardElite>2</CF_GuardElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_GuardTroop>1</CF_GuardTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_GuardTroop>8</CF_GuardTroop>
+          <CF_GuardElite>2</CF_GuardElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_GuardElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_MarineTroop</defName>
+    <label>боевой брат</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_MarineFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Marine>0.1111111111111111</CF_Marine>
+        <CF_Angels>0.1111111111111111</CF_Angels>
+        <CF_Wolves>0.1111111111111111</CF_Wolves>
+        <CF_Fists>0.1111111111111111</CF_Fists>
+        <CF_Salamanders>0.1111111111111111</CF_Salamanders>
+        <CF_Raven>0.1111111111111111</CF_Raven>
+        <CF_Iron>0.1111111111111111</CF_Iron>
+        <CF_Scars>0.1111111111111111</CF_Scars>
+        <CF_First>0.1111111111111111</CF_First>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_MarineElite</defName>
+    <label>ветеран</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_MarineFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_MarineSuit</li>
+      <li>CF_MarineHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Primaris>0.1111111111111111</CF_Primaris>
+        <CF_AngelsPrimaris>0.1111111111111111</CF_AngelsPrimaris>
+        <CF_WolvesPrimaris>0.1111111111111111</CF_WolvesPrimaris>
+        <CF_FistsPrimaris>0.1111111111111111</CF_FistsPrimaris>
+        <CF_SalamandersPrimaris>0.1111111111111111</CF_SalamandersPrimaris>
+        <CF_RavenPrimaris>0.1111111111111111</CF_RavenPrimaris>
+        <CF_IronPrimaris>0.1111111111111111</CF_IronPrimaris>
+        <CF_ScarsPrimaris>0.1111111111111111</CF_ScarsPrimaris>
+        <CF_FirstPrimaris>0.1111111111111111</CF_FirstPrimaris>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_MarineFaction</defName>
+    <label>Адептус Астартес</label>
+    <description>Кодекс Астартес учит командовать и сохранять строй даже под огнём. Вооружение: болтер.</description>
+    <factionNameMaker>CF_MarineName</factionNameMaker>
+    <factionIconPath>Cinder/Marine</factionIconPath>
+    <colorSpectrum>
+      <li>(56, 111, 194)</li>
+    </colorSpectrum>
+    <pawnSingular>ультрамарин</pawnSingular>
+    <pawnsPlural>Адептус Астартес</pawnsPlural>
+    <leaderTitle>капитан</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>71</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Marine>0.05555555555555555</CF_Marine>
+        <CF_Primaris>0.05555555555555555</CF_Primaris>
+        <CF_Angels>0.05555555555555555</CF_Angels>
+        <CF_AngelsPrimaris>0.05555555555555555</CF_AngelsPrimaris>
+        <CF_Wolves>0.05555555555555555</CF_Wolves>
+        <CF_WolvesPrimaris>0.05555555555555555</CF_WolvesPrimaris>
+        <CF_Fists>0.05555555555555555</CF_Fists>
+        <CF_FistsPrimaris>0.05555555555555555</CF_FistsPrimaris>
+        <CF_Salamanders>0.05555555555555555</CF_Salamanders>
+        <CF_SalamandersPrimaris>0.05555555555555555</CF_SalamandersPrimaris>
+        <CF_Raven>0.05555555555555555</CF_Raven>
+        <CF_RavenPrimaris>0.05555555555555555</CF_RavenPrimaris>
+        <CF_Iron>0.05555555555555555</CF_Iron>
+        <CF_IronPrimaris>0.05555555555555555</CF_IronPrimaris>
+        <CF_Scars>0.05555555555555555</CF_Scars>
+        <CF_ScarsPrimaris>0.05555555555555555</CF_ScarsPrimaris>
+        <CF_First>0.05555555555555555</CF_First>
+        <CF_FirstPrimaris>0.05555555555555555</CF_FirstPrimaris>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_MarineTroop>8</CF_MarineTroop>
+          <CF_MarineElite>2</CF_MarineElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_MarineTroop>8</CF_MarineTroop>
+          <CF_MarineElite>2</CF_MarineElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_MarineTroop>8</CF_MarineTroop>
+          <CF_MarineElite>2</CF_MarineElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_MarineTroop>1</CF_MarineTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_MarineTroop>8</CF_MarineTroop>
+          <CF_MarineElite>2</CF_MarineElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_MarineElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_TechTroop</defName>
+    <label>скитарий</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_TechFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_TechArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Tech>1</CF_Tech>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_TechElite</defName>
+    <label>маршал</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_TechFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_TechArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_TechSuit</li>
+      <li>CF_TechHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Tech>1</CF_Tech>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_TechFaction</defName>
+    <label>Адептус Механикус</label>
+    <description>Нейронные реле ускоряют точную работу, но подавляют эмоциональные реакции. Вооружение: гальваническая винтовка.</description>
+    <factionNameMaker>CF_TechName</factionNameMaker>
+    <factionIconPath>Cinder/Tech</factionIconPath>
+    <colorSpectrum>
+      <li>(172, 56, 49)</li>
+    </colorSpectrum>
+    <pawnSingular>скитарий</pawnSingular>
+    <pawnsPlural>Адептус Механикус</pawnsPlural>
+    <leaderTitle>магос</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>72</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Tech>1</CF_Tech>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_TechTroop>8</CF_TechTroop>
+          <CF_TechElite>2</CF_TechElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_TechTroop>8</CF_TechTroop>
+          <CF_TechElite>2</CF_TechElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_TechTroop>8</CF_TechTroop>
+          <CF_TechElite>2</CF_TechElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_TechTroop>1</CF_TechTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_TechTroop>8</CF_TechTroop>
+          <CF_TechElite>2</CF_TechElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_TechElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_SisterTroop</defName>
+    <label>сестра</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_SisterFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_SisterArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Sister>1</CF_Sister>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Female</fixedGender>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_SisterElite</defName>
+    <label>сестра-настоятельница</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_SisterFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_SisterArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_SisterSuit</li>
+      <li>CF_SisterHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Sister>1</CF_Sister>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Female</fixedGender>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_SisterFaction</defName>
+    <label>Адепта Сороритас</label>
+    <description>Служение в госпиталях и огненные испытания закалили иммунитет. Вооружение: терморужьё.</description>
+    <factionNameMaker>CF_SisterName</factionNameMaker>
+    <factionIconPath>Cinder/Sister</factionIconPath>
+    <colorSpectrum>
+      <li>(172, 119, 136)</li>
+    </colorSpectrum>
+    <pawnSingular>сестра битвы</pawnSingular>
+    <pawnsPlural>Адепта Сороритас</pawnsPlural>
+    <leaderTitle>канонисса</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>73</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Sister>1</CF_Sister>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_SisterTroop>8</CF_SisterTroop>
+          <CF_SisterElite>2</CF_SisterElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_SisterTroop>8</CF_SisterTroop>
+          <CF_SisterElite>2</CF_SisterElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_SisterTroop>8</CF_SisterTroop>
+          <CF_SisterElite>2</CF_SisterElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_SisterTroop>1</CF_SisterTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_SisterTroop>8</CF_SisterTroop>
+          <CF_SisterElite>2</CF_SisterElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_SisterElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_GoldTroop</defName>
+    <label>хранитель</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_GoldFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_GoldArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Gold>1</CF_Gold>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_GoldElite</defName>
+    <label>щит-капитан</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_GoldFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_GoldArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_GoldSuit</li>
+      <li>CF_GoldHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Gold>1</CF_Gold>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_GoldFaction</defName>
+    <label>Адептус Кустодес</label>
+    <description>Индивидуальная перестройка нервов помогает уклоняться от ударов. Вооружение: балистус.</description>
+    <factionNameMaker>CF_GoldName</factionNameMaker>
+    <factionIconPath>Cinder/Gold</factionIconPath>
+    <colorSpectrum>
+      <li>(223, 173, 70)</li>
+    </colorSpectrum>
+    <pawnSingular>кустодий</pawnSingular>
+    <pawnsPlural>Адептус Кустодес</pawnsPlural>
+    <leaderTitle>генерал-капитан</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>74</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Gold>1</CF_Gold>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_GoldTroop>8</CF_GoldTroop>
+          <CF_GoldElite>2</CF_GoldElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_GoldTroop>8</CF_GoldTroop>
+          <CF_GoldElite>2</CF_GoldElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_GoldTroop>8</CF_GoldTroop>
+          <CF_GoldElite>2</CF_GoldElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_GoldTroop>1</CF_GoldTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_GoldTroop>8</CF_GoldTroop>
+          <CF_GoldElite>2</CF_GoldElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_GoldElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_OrkTroop</defName>
+    <label>бойз</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_OrkFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_OrkArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ork>1</CF_Ork>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_OrkElite</defName>
+    <label>меганоб</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_OrkFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_OrkArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_OrkSuit</li>
+      <li>CF_OrkHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ork>1</CF_Ork>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_OrkFaction</defName>
+    <label>Орочий Вааагх!</label>
+    <description>Грибные ткани наращивают мышцы. Вблизи орк опасен, на дистанции полагается на плотность огня. Вооружение: шута.</description>
+    <factionNameMaker>CF_OrkName</factionNameMaker>
+    <factionIconPath>Cinder/Ork</factionIconPath>
+    <colorSpectrum>
+      <li>(137, 163, 56)</li>
+    </colorSpectrum>
+    <pawnSingular>орк</pawnSingular>
+    <pawnsPlural>Орочий Вааагх!</pawnsPlural>
+    <leaderTitle>варбосс</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>75</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ork>1</CF_Ork>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_OrkTroop>8</CF_OrkTroop>
+          <CF_OrkElite>2</CF_OrkElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_OrkTroop>8</CF_OrkTroop>
+          <CF_OrkElite>2</CF_OrkElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_OrkTroop>8</CF_OrkTroop>
+          <CF_OrkElite>2</CF_OrkElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_OrkTroop>1</CF_OrkTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_OrkTroop>8</CF_OrkTroop>
+          <CF_OrkElite>2</CF_OrkElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_OrkElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_GrotTroop</defName>
+    <label>сборщик</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_GrotFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_GrotArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Grot>1</CF_Grot>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_GrotElite</defName>
+    <label>старшой</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_GrotFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_GrotArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_GrotSuit</li>
+      <li>CF_GrotHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Grot>1</CF_Grot>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_GrotFaction</defName>
+    <label>Вольные гретчины</label>
+    <description>Проворные сборщики лома легко прокладывают ходы и плохо переносят ранения. Вооружение: гротобой.</description>
+    <factionNameMaker>CF_GrotName</factionNameMaker>
+    <factionIconPath>Cinder/Grot</factionIconPath>
+    <colorSpectrum>
+      <li>(189, 186, 70)</li>
+    </colorSpectrum>
+    <pawnSingular>гретчин</pawnSingular>
+    <pawnsPlural>Вольные гретчины</pawnsPlural>
+    <leaderTitle>главарь</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>76</configurationListOrderPriority>
+    <naturalEnemy>true</naturalEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Grot>1</CF_Grot>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_GrotTroop>8</CF_GrotTroop>
+          <CF_GrotElite>2</CF_GrotElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_GrotTroop>8</CF_GrotTroop>
+          <CF_GrotElite>2</CF_GrotElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_GrotTroop>8</CF_GrotTroop>
+          <CF_GrotElite>2</CF_GrotElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_GrotTroop>1</CF_GrotTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_GrotTroop>8</CF_GrotTroop>
+          <CF_GrotElite>2</CF_GrotElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_GrotElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_TauTroop</defName>
+    <label>шас’ла</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_TauFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_TauArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Tau>1</CF_Tau>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_TauElite</defName>
+    <label>шас’эль</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_TauFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_TauArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_TauSuit</li>
+      <li>CF_TauHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Tau>1</CF_Tau>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_TauFaction</defName>
+    <label>Империя Тау</label>
+    <description>Обмен целеуказаниями ускоряет прицеливание. В ближнем бою воины Огня уязвимы. Вооружение: импульсная винтовка.</description>
+    <factionNameMaker>CF_TauName</factionNameMaker>
+    <factionIconPath>Cinder/Tau</factionIconPath>
+    <colorSpectrum>
+      <li>(222, 149, 69)</li>
+    </colorSpectrum>
+    <pawnSingular>тау</pawnSingular>
+    <pawnsPlural>Империя Тау</pawnsPlural>
+    <leaderTitle>шас’о</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>77</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Tau>0.65</CF_Tau>
+        <CF_TauEarth>0.1</CF_TauEarth>
+        <CF_TauAir>0.05</CF_TauAir>
+        <CF_TauWater>0.08</CF_TauWater>
+        <CF_TauEthereal>0.02</CF_TauEthereal>
+        <CF_GueVesa>0.1</CF_GueVesa>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_TauTroop>8</CF_TauTroop>
+          <CF_TauElite>2</CF_TauElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_TauTroop>8</CF_TauTroop>
+          <CF_TauElite>2</CF_TauElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_TauTroop>8</CF_TauTroop>
+          <CF_TauElite>2</CF_TauElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_TauTroop>1</CF_TauTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_TauTroop>8</CF_TauTroop>
+          <CF_TauElite>2</CF_TauElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_TauElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_KrootTroop</defName>
+    <label>охотник</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_KrootFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_KrootArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Kroot>1</CF_Kroot>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_KrootElite</defName>
+    <label>формирователь</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_KrootFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_KrootArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_KrootSuit</li>
+      <li>CF_KrootHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Kroot>1</CF_Kroot>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_KrootFaction</defName>
+    <label>Родичи крутов</label>
+    <description>Обострённый нюх позволяет охотникам незаметно преследовать добычу. Вооружение: винтовка крутов.</description>
+    <factionNameMaker>CF_KrootName</factionNameMaker>
+    <factionIconPath>Cinder/Kroot</factionIconPath>
+    <colorSpectrum>
+      <li>(125, 157, 128)</li>
+    </colorSpectrum>
+    <pawnSingular>крут</pawnSingular>
+    <pawnsPlural>Родичи крутов</pawnsPlural>
+    <leaderTitle>старший формирователь</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>78</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Kroot>1</CF_Kroot>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_KrootTroop>8</CF_KrootTroop>
+          <CF_KrootElite>2</CF_KrootElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_KrootTroop>8</CF_KrootTroop>
+          <CF_KrootElite>2</CF_KrootElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_KrootTroop>8</CF_KrootTroop>
+          <CF_KrootElite>2</CF_KrootElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_KrootTroop>1</CF_KrootTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_KrootTroop>8</CF_KrootTroop>
+          <CF_KrootElite>2</CF_KrootElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_KrootElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_EldarTroop</defName>
+    <label>страж</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_EldarFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_EldarArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Eldar>1</CF_Eldar>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_EldarElite</defName>
+    <label>экзарх</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_EldarFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_EldarArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_EldarSuit</li>
+      <li>CF_EldarHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Eldar>1</CF_Eldar>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_EldarFaction</defName>
+    <label>Миры-корабли аэльдари</label>
+    <description>Предчувствие опасности помогает быстро менять позицию. Тонкие кости плохо держат удар. Вооружение: сюрикеновая катапульта.</description>
+    <factionNameMaker>CF_EldarName</factionNameMaker>
+    <factionIconPath>Cinder/Eldar</factionIconPath>
+    <colorSpectrum>
+      <li>(71, 199, 177)</li>
+    </colorSpectrum>
+    <pawnSingular>асуриани</pawnSingular>
+    <pawnsPlural>Миры-корабли аэльдари</pawnsPlural>
+    <leaderTitle>автарх</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>79</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Eldar>1</CF_Eldar>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_EldarTroop>8</CF_EldarTroop>
+          <CF_EldarElite>2</CF_EldarElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_EldarTroop>8</CF_EldarTroop>
+          <CF_EldarElite>2</CF_EldarElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_EldarTroop>8</CF_EldarTroop>
+          <CF_EldarElite>2</CF_EldarElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_EldarTroop>1</CF_EldarTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_EldarTroop>8</CF_EldarTroop>
+          <CF_EldarElite>2</CF_EldarElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_EldarElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_DarkTroop</defName>
+    <label>кабалит</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_DarkFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_DarkArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Dark>1</CF_Dark>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_DarkElite</defName>
+    <label>иерарх</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_DarkFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_DarkArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_DarkSuit</li>
+      <li>CF_DarkHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Dark>1</CF_Dark>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_DarkFaction</defName>
+    <label>Кабалы Комморры</label>
+    <description>Нервные импульсы проходят быстрее, сокращая паузы между ударами. Вооружение: осколочная винтовка.</description>
+    <factionNameMaker>CF_DarkName</factionNameMaker>
+    <factionIconPath>Cinder/Dark</factionIconPath>
+    <colorSpectrum>
+      <li>(119, 67, 173)</li>
+    </colorSpectrum>
+    <pawnSingular>друкхари</pawnSingular>
+    <pawnsPlural>Кабалы Комморры</pawnsPlural>
+    <leaderTitle>архонт</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>80</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Dark>1</CF_Dark>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_DarkTroop>8</CF_DarkTroop>
+          <CF_DarkElite>2</CF_DarkElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_DarkTroop>8</CF_DarkTroop>
+          <CF_DarkElite>2</CF_DarkElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_DarkTroop>8</CF_DarkTroop>
+          <CF_DarkElite>2</CF_DarkElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_DarkTroop>1</CF_DarkTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_DarkTroop>8</CF_DarkTroop>
+          <CF_DarkElite>2</CF_DarkElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_DarkElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_MasqueTroop</defName>
+    <label>труппер</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_MasqueFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MasqueArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Masque>1</CF_Masque>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_MasqueElite</defName>
+    <label>мастер труппы</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_MasqueFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MasqueArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_MasqueSuit</li>
+      <li>CF_MasqueHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Masque>1</CF_Masque>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_MasqueFaction</defName>
+    <label>Маски Цегораха</label>
+    <description>Отточенная моторика превращает уклонение в непрерывный танец. Вооружение: нейродезинтегратор.</description>
+    <factionNameMaker>CF_MasqueName</factionNameMaker>
+    <factionIconPath>Cinder/Masque</factionIconPath>
+    <colorSpectrum>
+      <li>(232, 108, 182)</li>
+    </colorSpectrum>
+    <pawnSingular>арлекин</pawnSingular>
+    <pawnsPlural>Маски Цегораха</pawnsPlural>
+    <leaderTitle>великий арлекин</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>81</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Masque>1</CF_Masque>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_MasqueTroop>8</CF_MasqueTroop>
+          <CF_MasqueElite>2</CF_MasqueElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_MasqueTroop>8</CF_MasqueTroop>
+          <CF_MasqueElite>2</CF_MasqueElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_MasqueTroop>8</CF_MasqueTroop>
+          <CF_MasqueElite>2</CF_MasqueElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_MasqueTroop>1</CF_MasqueTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_MasqueTroop>8</CF_MasqueTroop>
+          <CF_MasqueElite>2</CF_MasqueElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_MasqueElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_VotannTroop</defName>
+    <label>воин очага</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_VotannFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_VotannArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Votann>1</CF_Votann>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_VotannElite</defName>
+    <label>кал</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_VotannFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_VotannArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_VotannSuit</li>
+      <li>CF_VotannHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Votann>1</CF_Votann>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_VotannFaction</defName>
+    <label>Лиги Вотанна</label>
+    <description>Развитые мышцы спины позволяют переносить тяжёлые грузы в глубоких шахтах. Вооружение: магнорельсовая винтовка.</description>
+    <factionNameMaker>CF_VotannName</factionNameMaker>
+    <factionIconPath>Cinder/Votann</factionIconPath>
+    <colorSpectrum>
+      <li>(92, 180, 188)</li>
+    </colorSpectrum>
+    <pawnSingular>родич Вотанна</pawnSingular>
+    <pawnsPlural>Лиги Вотанна</pawnsPlural>
+    <leaderTitle>верховный кал</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>82</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Votann>1</CF_Votann>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_VotannTroop>8</CF_VotannTroop>
+          <CF_VotannElite>2</CF_VotannElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_VotannTroop>8</CF_VotannTroop>
+          <CF_VotannElite>2</CF_VotannElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_VotannTroop>8</CF_VotannTroop>
+          <CF_VotannElite>2</CF_VotannElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_VotannTroop>1</CF_VotannTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_VotannTroop>8</CF_VotannTroop>
+          <CF_VotannElite>2</CF_VotannElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_VotannElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_NecronTroop</defName>
+    <label>бессмертный</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_NecronFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_NecronArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Necron>1</CF_Necron>
+      </xenotypeChances>
+    </xenotypeSet>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_NecronElite</defName>
+    <label>лорд</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_NecronFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_NecronArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_NecronSuit</li>
+      <li>CF_NecronHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Necron>1</CF_Necron>
+      </xenotypeChances>
+    </xenotypeSet>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_NecronFaction</defName>
+    <label>Династии некронов</label>
+    <description>Некродермис защищает от осколков и затягивает повреждения корпуса. Вооружение: гаусс-свежеватель.</description>
+    <factionNameMaker>CF_NecronName</factionNameMaker>
+    <factionIconPath>Cinder/Necron</factionIconPath>
+    <colorSpectrum>
+      <li>(88, 229, 128)</li>
+    </colorSpectrum>
+    <pawnSingular>некрон</pawnSingular>
+    <pawnsPlural>Династии некронов</pawnsPlural>
+    <leaderTitle>фаэрон</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>83</configurationListOrderPriority>
+    <naturalEnemy>true</naturalEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Necron>1</CF_Necron>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_NecronTroop>8</CF_NecronTroop>
+          <CF_NecronElite>2</CF_NecronElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_NecronTroop>8</CF_NecronTroop>
+          <CF_NecronElite>2</CF_NecronElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_NecronTroop>8</CF_NecronTroop>
+          <CF_NecronElite>2</CF_NecronElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_NecronTroop>1</CF_NecronTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_NecronTroop>8</CF_NecronTroop>
+          <CF_NecronElite>2</CF_NecronElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_NecronElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_HiveTroop</defName>
+    <label>воин</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_HiveFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_HiveArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Hive>1</CF_Hive>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_HiveElite</defName>
+    <label>тиран</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_HiveFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_HiveArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_HiveSuit</li>
+      <li>CF_HiveHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Hive>1</CF_Hive>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_HiveFaction</defName>
+    <label>Флот-улей</label>
+    <description>Синаптические сигналы управляют иммунным ответом. Эта форма приспособлена к автономной жизни. Вооружение: пожиратель.</description>
+    <factionNameMaker>CF_HiveName</factionNameMaker>
+    <factionIconPath>Cinder/Hive</factionIconPath>
+    <colorSpectrum>
+      <li>(179, 131, 218)</li>
+    </colorSpectrum>
+    <pawnSingular>тиранический биоморф</pawnSingular>
+    <pawnsPlural>Флот-улей</pawnsPlural>
+    <leaderTitle>повелитель роя</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>84</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Hive>1</CF_Hive>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_HiveTroop>8</CF_HiveTroop>
+          <CF_HiveElite>2</CF_HiveElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_HiveTroop>8</CF_HiveTroop>
+          <CF_HiveElite>2</CF_HiveElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_HiveTroop>8</CF_HiveTroop>
+          <CF_HiveElite>2</CF_HiveElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_HiveTroop>1</CF_HiveTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_HiveTroop>8</CF_HiveTroop>
+          <CF_HiveElite>2</CF_HiveElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_HiveElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_CultTroop</defName>
+    <label>неофит</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_CultFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_CultArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Cult>1</CF_Cult>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_CultElite</defName>
+    <label>примус</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_CultFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_CultArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_CultSuit</li>
+      <li>CF_CultHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Cult>1</CF_Cult>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_CultFaction</defName>
+    <label>Культы генокрадов</label>
+    <description>Ментальное влияние помогает вербовать сторонников в шахтёрских поселениях. Вооружение: горный лазер.</description>
+    <factionNameMaker>CF_CultName</factionNameMaker>
+    <factionIconPath>Cinder/Cult</factionIconPath>
+    <colorSpectrum>
+      <li>(137, 110, 175)</li>
+    </colorSpectrum>
+    <pawnSingular>гибрид генокрада</pawnSingular>
+    <pawnsPlural>Культы генокрадов</pawnsPlural>
+    <leaderTitle>патриарх</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>85</configurationListOrderPriority>
+    <naturalEnemy>true</naturalEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Cult>1</CF_Cult>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_CultTroop>8</CF_CultTroop>
+          <CF_CultElite>2</CF_CultElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_CultTroop>8</CF_CultTroop>
+          <CF_CultElite>2</CF_CultElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_CultTroop>8</CF_CultTroop>
+          <CF_CultElite>2</CF_CultElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_CultTroop>1</CF_CultTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_CultTroop>8</CF_CultTroop>
+          <CF_CultElite>2</CF_CultElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_CultElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_ChaosTroop</defName>
+    <label>легионер</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_ChaosFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_ChaosArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Chaos>1</CF_Chaos>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_ChaosElite</defName>
+    <label>чемпион</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_ChaosFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_ChaosArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_ChaosSuit</li>
+      <li>CF_ChaosHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Chaos>1</CF_Chaos>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_ChaosFaction</defName>
+    <label>Чёрный легион</label>
+    <description>Искажённое геносемя усиливает координацию в рукопашной. Вооружение: осквернённый болтер.</description>
+    <factionNameMaker>CF_ChaosName</factionNameMaker>
+    <factionIconPath>Cinder/Chaos</factionIconPath>
+    <colorSpectrum>
+      <li>(181, 144, 78)</li>
+    </colorSpectrum>
+    <pawnSingular>еретик Астартес</pawnSingular>
+    <pawnsPlural>Чёрный легион</pawnsPlural>
+    <leaderTitle>владыка Хаоса</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>86</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Chaos>1</CF_Chaos>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_ChaosTroop>8</CF_ChaosTroop>
+          <CF_ChaosElite>2</CF_ChaosElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_ChaosTroop>8</CF_ChaosTroop>
+          <CF_ChaosElite>2</CF_ChaosElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_ChaosTroop>8</CF_ChaosTroop>
+          <CF_ChaosElite>2</CF_ChaosElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_ChaosTroop>1</CF_ChaosTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_ChaosTroop>8</CF_ChaosTroop>
+          <CF_ChaosElite>2</CF_ChaosElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_ChaosElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_KhorneTroop</defName>
+    <label>берсерк</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_KhorneFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_KhorneArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Khorne>1</CF_Khorne>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_KhorneElite</defName>
+    <label>чемпион</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_KhorneFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_KhorneArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_KhorneSuit</li>
+      <li>CF_KhorneHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Khorne>1</CF_Khorne>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_KhorneFaction</defName>
+    <label>Пожиратели Миров</label>
+    <description>Боль переходит в ярость. Берсерк пренебрегает дипломатией. Вооружение: пистолет берсерка.</description>
+    <factionNameMaker>CF_KhorneName</factionNameMaker>
+    <factionIconPath>Cinder/Khorne</factionIconPath>
+    <colorSpectrum>
+      <li>(199, 68, 48)</li>
+    </colorSpectrum>
+    <pawnSingular>берсерк Кхорна</pawnSingular>
+    <pawnsPlural>Пожиратели Миров</pawnsPlural>
+    <leaderTitle>лорд черепов</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>87</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Khorne>1</CF_Khorne>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_KhorneTroop>8</CF_KhorneTroop>
+          <CF_KhorneElite>2</CF_KhorneElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_KhorneTroop>8</CF_KhorneTroop>
+          <CF_KhorneElite>2</CF_KhorneElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_KhorneTroop>8</CF_KhorneTroop>
+          <CF_KhorneElite>2</CF_KhorneElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_KhorneTroop>1</CF_KhorneTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_KhorneTroop>8</CF_KhorneTroop>
+          <CF_KhorneElite>2</CF_KhorneElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_KhorneElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_NurgleTroop</defName>
+    <label>чумной брат</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_NurgleFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_NurgleArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Nurgle>1</CF_Nurgle>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_NurgleElite</defName>
+    <label>чемпион</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_NurgleFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_NurgleArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_NurgleSuit</li>
+      <li>CF_NurgleHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Nurgle>1</CF_Nurgle>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_NurgleFaction</defName>
+    <label>Гвардия Смерти</label>
+    <description>Нечувствительные ткани сопротивляются ядам ценой подвижности. Вооружение: чумной изрыгатель.</description>
+    <factionNameMaker>CF_NurgleName</factionNameMaker>
+    <factionIconPath>Cinder/Nurgle</factionIconPath>
+    <colorSpectrum>
+      <li>(165, 172, 92)</li>
+    </colorSpectrum>
+    <pawnSingular>чумной десантник</pawnSingular>
+    <pawnsPlural>Гвардия Смерти</pawnsPlural>
+    <leaderTitle>лорд заразителей</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>88</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Nurgle>1</CF_Nurgle>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_NurgleTroop>8</CF_NurgleTroop>
+          <CF_NurgleElite>2</CF_NurgleElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_NurgleTroop>8</CF_NurgleTroop>
+          <CF_NurgleElite>2</CF_NurgleElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_NurgleTroop>8</CF_NurgleTroop>
+          <CF_NurgleElite>2</CF_NurgleElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_NurgleTroop>1</CF_NurgleTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_NurgleTroop>8</CF_NurgleTroop>
+          <CF_NurgleElite>2</CF_NurgleElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_NurgleElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_TzeentchTroop</defName>
+    <label>заклинатель</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_TzeentchFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_TzeentchArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Rubric>1</CF_Rubric>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_TzeentchElite</defName>
+    <label>экзальтированный колдун</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_TzeentchFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_TzeentchArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_TzeentchSuit</li>
+      <li>CF_TzeentchHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Tzeentch>1</CF_Tzeentch>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_TzeentchFaction</defName>
+    <label>Тысяча Сынов</label>
+    <description>Жажда тайного знания ускоряет исследования и обостряет психическую чувствительность. Вооружение: инферно-болтер.</description>
+    <factionNameMaker>CF_TzeentchName</factionNameMaker>
+    <factionIconPath>Cinder/Tzeentch</factionIconPath>
+    <colorSpectrum>
+      <li>(83, 142, 221)</li>
+    </colorSpectrum>
+    <pawnSingular>чародей Тзинча</pawnSingular>
+    <pawnsPlural>Тысяча Сынов</pawnsPlural>
+    <leaderTitle>архимаг</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>89</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Tzeentch>0.2</CF_Tzeentch>
+        <CF_Rubric>0.8</CF_Rubric>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_TzeentchTroop>8</CF_TzeentchTroop>
+          <CF_TzeentchElite>2</CF_TzeentchElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_TzeentchTroop>8</CF_TzeentchTroop>
+          <CF_TzeentchElite>2</CF_TzeentchElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_TzeentchTroop>8</CF_TzeentchTroop>
+          <CF_TzeentchElite>2</CF_TzeentchElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_TzeentchTroop>1</CF_TzeentchTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_TzeentchTroop>8</CF_TzeentchTroop>
+          <CF_TzeentchElite>2</CF_TzeentchElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_TzeentchElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_SlaaneshTroop</defName>
+    <label>шумовик</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_SlaaneshFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_SlaaneshArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Slaanesh>1</CF_Slaanesh>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_SlaaneshElite</defName>
+    <label>чемпион</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_SlaaneshFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_SlaaneshArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_SlaaneshSuit</li>
+      <li>CF_SlaaneshHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Slaanesh>1</CF_Slaanesh>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_SlaaneshFaction</defName>
+    <label>Дети Императора</label>
+    <description>Тонкое восприятие интонаций помогает влиять на окружающих. Боль ощущается острее. Вооружение: звуковой бластер.</description>
+    <factionNameMaker>CF_SlaaneshName</factionNameMaker>
+    <factionIconPath>Cinder/Slaanesh</factionIconPath>
+    <colorSpectrum>
+      <li>(224, 99, 156)</li>
+    </colorSpectrum>
+    <pawnSingular>шумовой десантник</pawnSingular>
+    <pawnsPlural>Дети Императора</pawnsPlural>
+    <leaderTitle>маэстро</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>90</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Slaanesh>1</CF_Slaanesh>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_SlaaneshTroop>8</CF_SlaaneshTroop>
+          <CF_SlaaneshElite>2</CF_SlaaneshElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_SlaaneshTroop>8</CF_SlaaneshTroop>
+          <CF_SlaaneshElite>2</CF_SlaaneshElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_SlaaneshTroop>8</CF_SlaaneshTroop>
+          <CF_SlaaneshElite>2</CF_SlaaneshElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_SlaaneshTroop>1</CF_SlaaneshTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_SlaaneshTroop>8</CF_SlaaneshTroop>
+          <CF_SlaaneshElite>2</CF_SlaaneshElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_SlaaneshElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_DaemonTroop</defName>
+    <label>низший демон</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_DaemonFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_DaemonArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Daemon>0.2</CF_Daemon>
+        <CF_DaemonKhorne>0.2</CF_DaemonKhorne>
+        <CF_DaemonNurgle>0.2</CF_DaemonNurgle>
+        <CF_DaemonTzeentch>0.2</CF_DaemonTzeentch>
+        <CF_DaemonSlaanesh>0.2</CF_DaemonSlaanesh>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_DaemonElite</defName>
+    <label>князь</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_DaemonFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_DaemonArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_DaemonSuit</li>
+      <li>CF_DaemonHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Daemon>0.2</CF_Daemon>
+        <CF_DaemonKhorne>0.2</CF_DaemonKhorne>
+        <CF_DaemonNurgle>0.2</CF_DaemonNurgle>
+        <CF_DaemonTzeentch>0.2</CF_DaemonTzeentch>
+        <CF_DaemonSlaanesh>0.2</CF_DaemonSlaanesh>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_DaemonFaction</defName>
+    <label>Демоны Хаоса</label>
+    <description>Материальная оболочка устойчива к пламени, но резонирует с психическими волнами. Вооружение: излучатель варпа.</description>
+    <factionNameMaker>CF_DaemonName</factionNameMaker>
+    <factionIconPath>Cinder/Daemon</factionIconPath>
+    <colorSpectrum>
+      <li>(255, 96, 57)</li>
+    </colorSpectrum>
+    <pawnSingular>демон варпа</pawnSingular>
+    <pawnsPlural>Демоны Хаоса</pawnsPlural>
+    <leaderTitle>высший демон</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>91</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Daemon>0.2</CF_Daemon>
+        <CF_DaemonKhorne>0.2</CF_DaemonKhorne>
+        <CF_DaemonNurgle>0.2</CF_DaemonNurgle>
+        <CF_DaemonTzeentch>0.2</CF_DaemonTzeentch>
+        <CF_DaemonSlaanesh>0.2</CF_DaemonSlaanesh>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_DaemonTroop>8</CF_DaemonTroop>
+          <CF_DaemonElite>2</CF_DaemonElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_DaemonTroop>8</CF_DaemonTroop>
+          <CF_DaemonElite>2</CF_DaemonElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_DaemonTroop>8</CF_DaemonTroop>
+          <CF_DaemonElite>2</CF_DaemonElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_DaemonTroop>1</CF_DaemonTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_DaemonTroop>8</CF_DaemonTroop>
+          <CF_DaemonElite>2</CF_DaemonElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_DaemonElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_OgrynTroop</defName>
+    <label>огрин</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_OgrynFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_OgrynArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ogryn>1</CF_Ogryn>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_OgrynElite</defName>
+    <label>костолом</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_OgrynFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_OgrynArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_OgrynSuit</li>
+      <li>CF_OgrynHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ogryn>1</CF_Ogryn>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_OgrynFaction</defName>
+    <label>Ауксилия абхуманов</label>
+    <description>Массивный скелет выдерживает тяжесть штурмового снаряжения. Огрины предпочитают бой накоротке. Вооружение: рипперган.</description>
+    <factionNameMaker>CF_OgrynName</factionNameMaker>
+    <factionIconPath>Cinder/Ogryn</factionIconPath>
+    <colorSpectrum>
+      <li>(131, 123, 88)</li>
+    </colorSpectrum>
+    <pawnSingular>огрин</pawnSingular>
+    <pawnsPlural>Ауксилия абхуманов</pawnsPlural>
+    <leaderTitle>костоголовый</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>92</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ogryn>1</CF_Ogryn>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_OgrynTroop>8</CF_OgrynTroop>
+          <CF_OgrynElite>2</CF_OgrynElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_OgrynTroop>8</CF_OgrynTroop>
+          <CF_OgrynElite>2</CF_OgrynElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_OgrynTroop>8</CF_OgrynTroop>
+          <CF_OgrynElite>2</CF_OgrynElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_OgrynTroop>1</CF_OgrynTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_OgrynTroop>8</CF_OgrynTroop>
+          <CF_OgrynElite>2</CF_OgrynElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_OgrynElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_RatlingTroop</defName>
+    <label>дозорный</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_RatlingFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_RatlingArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ratling>1</CF_Ratling>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_RatlingElite</defName>
+    <label>снайпер</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_RatlingFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_RatlingArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_RatlingSuit</li>
+      <li>CF_RatlingHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ratling>1</CF_Ratling>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_RatlingFaction</defName>
+    <label>Разведчики-ратлинги</label>
+    <description>Наблюдатели и повара полка. Хорошо стреляют из засад и избегают открытых схваток. Вооружение: игольчатый карабин.</description>
+    <factionNameMaker>CF_RatlingName</factionNameMaker>
+    <factionIconPath>Cinder/Ratling</factionIconPath>
+    <colorSpectrum>
+      <li>(174, 183, 119)</li>
+    </colorSpectrum>
+    <pawnSingular>ратлинг</pawnSingular>
+    <pawnsPlural>Разведчики-ратлинги</pawnsPlural>
+    <leaderTitle>старший следопыт</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>93</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ratling>1</CF_Ratling>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_RatlingTroop>8</CF_RatlingTroop>
+          <CF_RatlingElite>2</CF_RatlingElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_RatlingTroop>8</CF_RatlingTroop>
+          <CF_RatlingElite>2</CF_RatlingElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_RatlingTroop>8</CF_RatlingTroop>
+          <CF_RatlingElite>2</CF_RatlingElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_RatlingTroop>1</CF_RatlingTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_RatlingTroop>8</CF_RatlingTroop>
+          <CF_RatlingElite>2</CF_RatlingElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_RatlingElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_VespidTroop</defName>
+    <label>жало</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_VespidFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_VespidArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Vespid>1</CF_Vespid>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_VespidElite</defName>
+    <label>вожак</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_VespidFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_VespidArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_VespidSuit</li>
+      <li>CF_VespidHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Vespid>1</CF_Vespid>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_VespidFaction</defName>
+    <label>Рои веспидов</label>
+    <description>Лёгкие пластины панциря вибрируют при движении. Веспиды обгоняют пехоту, но плохо переносят холод. Вооружение: нейтронный бластер.</description>
+    <factionNameMaker>CF_VespidName</factionNameMaker>
+    <factionIconPath>Cinder/Vespid</factionIconPath>
+    <colorSpectrum>
+      <li>(97, 158, 215)</li>
+    </colorSpectrum>
+    <pawnSingular>веспид</pawnSingular>
+    <pawnsPlural>Рои веспидов</pawnsPlural>
+    <leaderTitle>старейшина роя</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>94</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Vespid>1</CF_Vespid>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_VespidTroop>8</CF_VespidTroop>
+          <CF_VespidElite>2</CF_VespidElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_VespidTroop>8</CF_VespidTroop>
+          <CF_VespidElite>2</CF_VespidElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_VespidTroop>8</CF_VespidTroop>
+          <CF_VespidElite>2</CF_VespidElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_VespidTroop>1</CF_VespidTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_VespidTroop>8</CF_VespidTroop>
+          <CF_VespidElite>2</CF_VespidElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_VespidElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_ExoditeTroop</defName>
+    <label>следопыт</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_ExoditeFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_ExoditeArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Exodite>1</CF_Exodite>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_ExoditeElite</defName>
+    <label>рыцарь дракона</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_ExoditeFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_ExoditeArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_ExoditeSuit</li>
+      <li>CF_ExoditeHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Exodite>1</CF_Exodite>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_ExoditeFaction</defName>
+    <label>Миры экзодитов</label>
+    <description>Всадники диких миров умеют обращаться с животными и защищают поселения от захватчиков. Вооружение: лазерное копьё.</description>
+    <factionNameMaker>CF_ExoditeName</factionNameMaker>
+    <factionIconPath>Cinder/Exodite</factionIconPath>
+    <colorSpectrum>
+      <li>(79, 149, 104)</li>
+    </colorSpectrum>
+    <pawnSingular>экзодит</pawnSingular>
+    <pawnsPlural>Миры экзодитов</pawnsPlural>
+    <leaderTitle>владыка стада</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>95</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Exodite>1</CF_Exodite>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_ExoditeTroop>8</CF_ExoditeTroop>
+          <CF_ExoditeElite>2</CF_ExoditeElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_ExoditeTroop>8</CF_ExoditeTroop>
+          <CF_ExoditeElite>2</CF_ExoditeElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_ExoditeTroop>8</CF_ExoditeTroop>
+          <CF_ExoditeElite>2</CF_ExoditeElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_ExoditeTroop>1</CF_ExoditeTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_ExoditeTroop>8</CF_ExoditeTroop>
+          <CF_ExoditeElite>2</CF_ExoditeElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_ExoditeElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_YnnariTroop</defName>
+    <label>обращённый</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_YnnariFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_YnnariArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ynnari>1</CF_Ynnari>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_YnnariElite</defName>
+    <label>провидец</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_YnnariFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_YnnariArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_YnnariSuit</li>
+      <li>CF_YnnariHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ynnari>1</CF_Ynnari>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_YnnariFaction</defName>
+    <label>Последователи Иннеада</label>
+    <description>Эти аэльдари слышат отголоски памяти павших и быстро учатся. Вооружение: пистолет душ.</description>
+    <factionNameMaker>CF_YnnariName</factionNameMaker>
+    <factionIconPath>Cinder/Ynnari</factionIconPath>
+    <colorSpectrum>
+      <li>(199, 73, 102)</li>
+    </colorSpectrum>
+    <pawnSingular>иннари</pawnSingular>
+    <pawnsPlural>Последователи Иннеада</pawnsPlural>
+    <leaderTitle>эмиссар</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>96</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Ynnari>1</CF_Ynnari>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_YnnariTroop>8</CF_YnnariTroop>
+          <CF_YnnariElite>2</CF_YnnariElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_YnnariTroop>8</CF_YnnariTroop>
+          <CF_YnnariElite>2</CF_YnnariElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_YnnariTroop>8</CF_YnnariTroop>
+          <CF_YnnariElite>2</CF_YnnariElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_YnnariTroop>1</CF_YnnariTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_YnnariTroop>8</CF_YnnariTroop>
+          <CF_YnnariElite>2</CF_YnnariElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_YnnariElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_GreyTroop</defName>
+    <label>рыцарь</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_GreyFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_GreyArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Grey>1</CF_Grey>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_GreyElite</defName>
+    <label>брат-капитан</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_GreyFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_GreyArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_GreySuit</li>
+      <li>CF_GreyHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Grey>1</CF_Grey>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_GreyFaction</defName>
+    <label>Серые Рыцари</label>
+    <description>Психическая подготовка и закалённый разум позволяют охотиться на сущностей варпа. Вооружение: псипушка.</description>
+    <factionNameMaker>CF_GreyName</factionNameMaker>
+    <factionIconPath>Cinder/Grey</factionIconPath>
+    <colorSpectrum>
+      <li>(173, 191, 216)</li>
+    </colorSpectrum>
+    <pawnSingular>серый рыцарь</pawnSingular>
+    <pawnsPlural>Серые Рыцари</pawnsPlural>
+    <leaderTitle>великий магистр</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>97</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Grey>1</CF_Grey>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_GreyTroop>8</CF_GreyTroop>
+          <CF_GreyElite>2</CF_GreyElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_GreyTroop>8</CF_GreyTroop>
+          <CF_GreyElite>2</CF_GreyElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_GreyTroop>8</CF_GreyTroop>
+          <CF_GreyElite>2</CF_GreyElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_GreyTroop>1</CF_GreyTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_GreyTroop>8</CF_GreyTroop>
+          <CF_GreyElite>2</CF_GreyElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_GreyElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_InquisitionTroop</defName>
+    <label>аколит</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_InquisitionFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_InquisitionArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Inquisition>1</CF_Inquisition>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_InquisitionElite</defName>
+    <label>инквизитор</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_InquisitionFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_InquisitionArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_InquisitionSuit</li>
+      <li>CF_InquisitionHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Inquisition>1</CF_Inquisition>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_InquisitionFaction</defName>
+    <label>Инквизиция</label>
+    <description>Подготовленные дознаватели влияют на собеседников и разоблачают культы. Вооружение: инферно-пистолет.</description>
+    <factionNameMaker>CF_InquisitionName</factionNameMaker>
+    <factionIconPath>Cinder/Inquisition</factionIconPath>
+    <colorSpectrum>
+      <li>(182, 82, 69)</li>
+    </colorSpectrum>
+    <pawnSingular>агент Трона</pawnSingular>
+    <pawnsPlural>Инквизиция</pawnsPlural>
+    <leaderTitle>лорд-инквизитор</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>98</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Inquisition>1</CF_Inquisition>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_InquisitionTroop>8</CF_InquisitionTroop>
+          <CF_InquisitionElite>2</CF_InquisitionElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_InquisitionTroop>8</CF_InquisitionTroop>
+          <CF_InquisitionElite>2</CF_InquisitionElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_InquisitionTroop>8</CF_InquisitionTroop>
+          <CF_InquisitionElite>2</CF_InquisitionElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_InquisitionTroop>1</CF_InquisitionTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_InquisitionTroop>8</CF_InquisitionTroop>
+          <CF_InquisitionElite>2</CF_InquisitionElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_InquisitionElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_KnightTroop</defName>
+    <label>пилот</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_KnightFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_KnightArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Knight>1</CF_Knight>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_KnightElite</defName>
+    <label>барон</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_KnightFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_KnightArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_KnightSuit</li>
+      <li>CF_KnightHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Knight>1</CF_Knight>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_KnightFaction</defName>
+    <label>Дома имперских рыцарей</label>
+    <description>Нейросвязь с командным троном прививает понимание механизмов. Здесь пилоты сражаются пешими. Вооружение: штурмовая пушка.</description>
+    <factionNameMaker>CF_KnightName</factionNameMaker>
+    <factionIconPath>Cinder/Knight</factionIconPath>
+    <colorSpectrum>
+      <li>(167, 132, 85)</li>
+    </colorSpectrum>
+    <pawnSingular>рыцарь-пилот</pawnSingular>
+    <pawnsPlural>Дома имперских рыцарей</pawnsPlural>
+    <leaderTitle>сенешаль</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>99</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Knight>1</CF_Knight>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_KnightTroop>8</CF_KnightTroop>
+          <CF_KnightElite>2</CF_KnightElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_KnightTroop>8</CF_KnightTroop>
+          <CF_KnightElite>2</CF_KnightElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_KnightTroop>8</CF_KnightTroop>
+          <CF_KnightElite>2</CF_KnightElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_KnightTroop>1</CF_KnightTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_KnightTroop>8</CF_KnightTroop>
+          <CF_KnightElite>2</CF_KnightElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_KnightElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_WordTroop</defName>
+    <label>легионер</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_WordFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_WordArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Word>1</CF_Word>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_WordElite</defName>
+    <label>первый послушник</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_WordFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_WordArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_WordSuit</li>
+      <li>CF_WordHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Word>1</CF_Word>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_WordFaction</defName>
+    <label>Несущие Слово</label>
+    <description>Проповеди тёмных апостолов подчиняют чужую волю. Вооружение: болтер проповедника.</description>
+    <factionNameMaker>CF_WordName</factionNameMaker>
+    <factionIconPath>Cinder/Word</factionIconPath>
+    <colorSpectrum>
+      <li>(146, 57, 68)</li>
+    </colorSpectrum>
+    <pawnSingular>несущий слово</pawnSingular>
+    <pawnsPlural>Несущие Слово</pawnsPlural>
+    <leaderTitle>тёмный апостол</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>100</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Word>1</CF_Word>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_WordTroop>8</CF_WordTroop>
+          <CF_WordElite>2</CF_WordElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_WordTroop>8</CF_WordTroop>
+          <CF_WordElite>2</CF_WordElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_WordTroop>8</CF_WordTroop>
+          <CF_WordElite>2</CF_WordElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_WordTroop>1</CF_WordTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_WordTroop>8</CF_WordTroop>
+          <CF_WordElite>2</CF_WordElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_WordElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_NightTroop</defName>
+    <label>легионер</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_NightFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_NightArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Night>1</CF_Night>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_NightElite</defName>
+    <label>коготь</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_NightFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_NightArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_NightSuit</li>
+      <li>CF_NightHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Night>1</CF_Night>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_NightFaction</defName>
+    <label>Повелители Ночи</label>
+    <description>Воины Нострамо предпочитают темноту и внезапную атаку. Вооружение: карабин раптора.</description>
+    <factionNameMaker>CF_NightName</factionNameMaker>
+    <factionIconPath>Cinder/Night</factionIconPath>
+    <colorSpectrum>
+      <li>(51, 79, 151)</li>
+    </colorSpectrum>
+    <pawnSingular>повелитель ночи</pawnSingular>
+    <pawnsPlural>Повелители Ночи</pawnsPlural>
+    <leaderTitle>владыка ночи</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>101</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Night>1</CF_Night>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_NightTroop>8</CF_NightTroop>
+          <CF_NightElite>2</CF_NightElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_NightTroop>8</CF_NightTroop>
+          <CF_NightElite>2</CF_NightElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_NightTroop>8</CF_NightTroop>
+          <CF_NightElite>2</CF_NightElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_NightTroop>1</CF_NightTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_NightTroop>8</CF_NightTroop>
+          <CF_NightElite>2</CF_NightElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_NightElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_WarriorTroop</defName>
+    <label>осадник</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_WarriorFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_WarriorArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Warrior>1</CF_Warrior>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_WarriorElite</defName>
+    <label>кузнец войны</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_WarriorFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_WarriorArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_WarriorSuit</li>
+      <li>CF_WarriorHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Warrior>1</CF_Warrior>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_WarriorFaction</defName>
+    <label>Железные Воины</label>
+    <description>Осадные специалисты быстро возводят полевые укрепления. Вооружение: осадный автоканон.</description>
+    <factionNameMaker>CF_WarriorName</factionNameMaker>
+    <factionIconPath>Cinder/Warrior</factionIconPath>
+    <colorSpectrum>
+      <li>(153, 150, 136)</li>
+    </colorSpectrum>
+    <pawnSingular>железный воин</pawnSingular>
+    <pawnsPlural>Железные Воины</pawnsPlural>
+    <leaderTitle>железный владыка</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>102</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Warrior>1</CF_Warrior>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_WarriorTroop>8</CF_WarriorTroop>
+          <CF_WarriorElite>2</CF_WarriorElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_WarriorTroop>8</CF_WarriorTroop>
+          <CF_WarriorElite>2</CF_WarriorElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_WarriorTroop>8</CF_WarriorTroop>
+          <CF_WarriorElite>2</CF_WarriorElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_WarriorTroop>1</CF_WarriorTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_WarriorTroop>8</CF_WarriorTroop>
+          <CF_WarriorElite>2</CF_WarriorElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_WarriorElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_AlphaTroop</defName>
+    <label>оперативник</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_AlphaFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_AlphaArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Alpha>1</CF_Alpha>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_AlphaElite</defName>
+    <label>диверсант</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_AlphaFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_AlphaArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_AlphaSuit</li>
+      <li>CF_AlphaHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Alpha>1</CF_Alpha>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_AlphaFaction</defName>
+    <label>Альфа-Легион</label>
+    <description>Внедрённые агенты используют двойные личности и связи с контрабандистами. Вооружение: винтовка Гидры.</description>
+    <factionNameMaker>CF_AlphaName</factionNameMaker>
+    <factionIconPath>Cinder/Alpha</factionIconPath>
+    <colorSpectrum>
+      <li>(57, 141, 156)</li>
+    </colorSpectrum>
+    <pawnSingular>легионер Альфа</pawnSingular>
+    <pawnsPlural>Альфа-Легион</pawnsPlural>
+    <leaderTitle>глава ячейки</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>103</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Alpha>1</CF_Alpha>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_AlphaTroop>8</CF_AlphaTroop>
+          <CF_AlphaElite>2</CF_AlphaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_AlphaTroop>8</CF_AlphaTroop>
+          <CF_AlphaElite>2</CF_AlphaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_AlphaTroop>8</CF_AlphaTroop>
+          <CF_AlphaElite>2</CF_AlphaElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_AlphaTroop>1</CF_AlphaTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_AlphaTroop>8</CF_AlphaTroop>
+          <CF_AlphaElite>2</CF_AlphaElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_AlphaElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_BeastTroop</defName>
+    <label>гончий</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_BeastFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_BeastArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Beast>1</CF_Beast>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_BeastElite</defName>
+    <label>чемпион</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_BeastFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_BeastArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_BeastSuit</li>
+      <li>CF_BeastHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Beast>1</CF_Beast>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_BeastFaction</defName>
+    <label>Стада отверженных</label>
+    <description>Рогатые мутанты берут врага натиском и легко переживают лишения. Вооружение: обрез стада.</description>
+    <factionNameMaker>CF_BeastName</factionNameMaker>
+    <factionIconPath>Cinder/Beast</factionIconPath>
+    <colorSpectrum>
+      <li>(172, 114, 74)</li>
+    </colorSpectrum>
+    <pawnSingular>зверолюд</pawnSingular>
+    <pawnsPlural>Стада отверженных</pawnsPlural>
+    <leaderTitle>вожак стада</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>104</configurationListOrderPriority>
+    <permanentEnemy>true</permanentEnemy>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Beast>1</CF_Beast>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_BeastTroop>8</CF_BeastTroop>
+          <CF_BeastElite>2</CF_BeastElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_BeastTroop>8</CF_BeastTroop>
+          <CF_BeastElite>2</CF_BeastElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_BeastTroop>8</CF_BeastTroop>
+          <CF_BeastElite>2</CF_BeastElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_BeastTroop>1</CF_BeastTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_BeastTroop>8</CF_BeastTroop>
+          <CF_BeastElite>2</CF_BeastElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_BeastElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_HrudTroop</defName>
+    <label>сборщик</label>
+    <initialResistanceRange>6~10</initialResistanceRange>
+    <defaultFactionDef>CF_HrudFaction</defaultFactionDef>
+    <combatPower>95</combatPower>
+    <apparelMoney>400~700</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_HrudArms</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Hrud>1</CF_Hrud>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_HrudElite</defName>
+    <label>хранитель</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_HrudFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_HrudArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_HrudSuit</li>
+      <li>CF_HrudHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Hrud>1</CF_Hrud>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>CF_HrudFaction</defName>
+    <label>Миграции хрудов</label>
+    <description>Искажённое время вокруг тела смягчает удары. Хруды селятся в тёмных тоннелях. Вооружение: фузил хрудов.</description>
+    <factionNameMaker>CF_HrudName</factionNameMaker>
+    <factionIconPath>Cinder/Hrud</factionIconPath>
+    <colorSpectrum>
+      <li>(145, 134, 112)</li>
+    </colorSpectrum>
+    <pawnSingular>хруд</pawnSingular>
+    <pawnsPlural>Миграции хрудов</pawnsPlural>
+    <leaderTitle>патриарх миграции</leaderTitle>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>105</configurationListOrderPriority>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Hrud>1</CF_Hrud>
+      </xenotypeChances>
+    </xenotypeSet>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <CF_HrudTroop>8</CF_HrudTroop>
+          <CF_HrudElite>2</CF_HrudElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <CF_HrudTroop>8</CF_HrudTroop>
+          <CF_HrudElite>2</CF_HrudElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <CF_HrudTroop>8</CF_HrudTroop>
+          <CF_HrudElite>2</CF_HrudElite>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <CF_HrudTroop>1</CF_HrudTroop>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+        </carriers>
+        <guards>
+          <CF_HrudTroop>8</CF_HrudTroop>
+          <CF_HrudElite>2</CF_HrudElite>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+    <fixedLeaderKinds Inherit="False">
+      <li>CF_HrudElite</li>
+    </fixedLeaderKinds>
+  </FactionDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_PrimarisPawn</defName>
+    <label>ультрамарин-примарис</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_MarineFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_MarineSuit</li>
+      <li>CF_MarineHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_Primaris>1</CF_Primaris>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_AngelsPrimarisPawn</defName>
+    <label>Астартес: Кровавые Ангелы — Примарис</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_MarineFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_MarineSuit</li>
+      <li>CF_MarineHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_AngelsPrimaris>1</CF_AngelsPrimaris>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_WolvesPrimarisPawn</defName>
+    <label>Астартес: Космические Волки — Примарис</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_MarineFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_MarineSuit</li>
+      <li>CF_MarineHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_WolvesPrimaris>1</CF_WolvesPrimaris>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_FistsPrimarisPawn</defName>
+    <label>Астартес: Имперские Кулаки — Примарис</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_MarineFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_MarineSuit</li>
+      <li>CF_MarineHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_FistsPrimaris>1</CF_FistsPrimaris>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_SalamandersPrimarisPawn</defName>
+    <label>Астартес: Саламандры — Примарис</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_MarineFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_MarineSuit</li>
+      <li>CF_MarineHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_SalamandersPrimaris>1</CF_SalamandersPrimaris>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_RavenPrimarisPawn</defName>
+    <label>Астартес: Гвардия Ворона — Примарис</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_MarineFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_MarineSuit</li>
+      <li>CF_MarineHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_RavenPrimaris>1</CF_RavenPrimaris>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_IronPrimarisPawn</defName>
+    <label>Астартес: Железные Руки — Примарис</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_MarineFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_MarineSuit</li>
+      <li>CF_MarineHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_IronPrimaris>1</CF_IronPrimaris>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_ScarsPrimarisPawn</defName>
+    <label>Астартес: Белые Шрамы — Примарис</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_MarineFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_MarineSuit</li>
+      <li>CF_MarineHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_ScarsPrimaris>1</CF_ScarsPrimaris>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+  <PawnKindDef ParentName="MercenaryGunnerBase">
+    <defName>CF_FirstPrimarisPawn</defName>
+    <label>Астартес: Тёмные Ангелы — Примарис</label>
+    <initialResistanceRange>12~21</initialResistanceRange>
+    <defaultFactionDef>CF_MarineFaction</defaultFactionDef>
+    <combatPower>210</combatPower>
+    <apparelMoney>3500~5000</apparelMoney>
+    <weaponMoney>2000~3000</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>CF_MarineArms</li>
+    </weaponTags>
+    <apparelRequired>
+      <li>CF_MarineSuit</li>
+      <li>CF_MarineHelm</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <CF_FirstPrimaris>1</CF_FirstPrimaris>
+      </xenotypeChances>
+    </xenotypeSet>
+    <fixedGender>Male</fixedGender>
+    <minGenerationAge>18</minGenerationAge>
+  </PawnKindDef>
+</Defs>

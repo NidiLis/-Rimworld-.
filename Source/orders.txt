@@ -1,0 +1,44 @@
+Guard|Держать строй|ShootingAccuracyPawn .22|Точность стрельбы +0,22
+Marine|Тактическая доктрина|AimingDelayFactor -.35|Время прицеливания −35%
+Tech|Литания сборки|GeneralLaborSpeed .55|Скорость общего труда +55%
+Sister|Акт веры|IncomingDamageFactor -.25|Входящий урон −25%
+Gold|Золотая стража|MeleeDodgeChance .22|Уклонение в бою +22 п. п.
+Ork|Вааагх!|MeleeDamageFactor .5|Урон в ближнем бою +50%
+Grot|Тащи всё!|CarryingCapacity 45|Грузоподъёмность +45
+Tau|Метка цели|ShootingAccuracyPawn .35|Точность стрельбы +0,35
+Kroot|Бросок охотника|MoveSpeed 1.8|Скорость +1,8 клетки/с
+Eldar|Боевой фокус|MoveSpeed 2|Скорость +2 клетки/с
+Dark|Вкус боли|MeleeCooldownFactor -.28|Пауза между ударами −28%
+Masque|Танец теней|MeleeDodgeChance .24|Уклонение в бою +24 п. п.
+Votann|Глубокая проходка|MiningSpeed .85|Скорость добычи +85%
+Necron|Протоколы реанимации|ArmorRating_Sharp .3|Защита от острых атак +30 п. п. и восстановление 6 единиц здоровья одной свежей раны
+Hive|Синаптический импульс|MeleeHitChance .27|Точность рукопашных атак +27 п. п.
+Cult|Зов патриарха|WorkSpeedGlobal .3|Общая скорость работы +30%
+Chaos|Ветераны Долгой войны|MeleeHitChance .23|Точность рукопашных атак +23 п. п.
+Khorne|Кровь для бога крови|MeleeDamageFactor .6|Урон в ближнем бою +60%
+Nurgle|Несокрушимая плоть|IncomingDamageFactor -.3|Входящий урон −30%
+Tzeentch|Запретные истины|ResearchSpeed .8|Скорость исследований +80%
+Slaanesh|Сверхчувства|AimingDelayFactor -.38|Время прицеливания −38%
+Daemon|Завеса варпа|ArmorRating_Sharp .48|Защита от острых атак +48 п. п.
+Angels|Красная жажда|MeleeDamageFactor .55|Урон в ближнем бою +55%
+Wolves|Стая Русса|MeleeHitChance .25|Точность рукопашных атак +25 п. п.
+Fists|Рубеж Дорна|ConstructionSpeed .8|Скорость строительства +80%
+Salamanders|Горн Вулкана|GeneralLaborSpeed .65|Скорость общего труда +65%
+Raven|Удар из тени|MeleeDodgeChance .23|Уклонение в бою +23 п. п.
+Iron|Плоть слаба|IncomingDamageFactor -.28|Входящий урон −28%
+Scars|Молния хана|MoveSpeed 2.2|Скорость +2,2 клетки/с
+First|Несломленная линия|ShootingAccuracyPawn .32|Точность стрельбы +0,32
+Ogryn|Живой щит|IncomingDamageFactor -.26|Входящий урон −26%
+Ratling|Один выстрел|ShootingAccuracyPawn .32|Точность стрельбы +0,32
+Vespid|Рывок роя|MoveSpeed 2.1|Скорость +2,1 клетки/с
+Exodite|Охотничий зов|HuntingStealth .55|Скрытность на охоте +55 п. п.
+Ynnari|Память павших|MeleeCooldownFactor -.28|Пауза между ударами −28%
+Grey|Эгида разума|IncomingDamageFactor -.25|Входящий урон −25%
+Inquisition|Власть розетты|NegotiationAbility .48|Переговоры +48 п. п.
+Knight|Клятва дома|ArmorRating_Sharp .4|Защита от острых атак +40 п. п.
+Word|Тёмная проповедь|SocialImpact .55|Влияние +55%
+Night|Ночной налёт|MoveSpeed 1.8|Скорость +1,8 клетки/с
+Warrior|Железо внутри|ConstructionSpeed .85|Скорость строительства +85%
+Alpha|Засада Гидры|AimingDelayFactor -.33|Время прицеливания −33%
+Beast|Натиск стада|MeleeDamageFactor .5|Урон в ближнем бою +50%
+Hrud|Сдвиг времени|MeleeDodgeChance .23|Уклонение в бою +23 п. п.

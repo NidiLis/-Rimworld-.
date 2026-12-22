@@ -1,0 +1,54 @@
+<LanguageData>
+  <CF_CancelRestoration>Отменить восстановление</CF_CancelRestoration>
+  <CF_QueueReanimation>Выбрать корпус для реанимации</CF_QueueReanimation>
+  <CF_QueueRepair>Назначить восстановление корпуса</CF_QueueRepair>
+  <CF_QueueSalvage>Выбрать корпус для переработки</CF_QueueSalvage>
+  <CF_QueueSalvageDesc>Разобрать корпус и извлечь некродермис.</CF_QueueSalvageDesc>
+  <CF_SalvageOption>{0} (выход некродермиса: {1})</CF_SalvageOption>
+  <CF_SalvageConfirm>Необратимо разобрать {0}? Оставшиеся попытки реанимации будут потеряны.</CF_SalvageConfirm>
+  <CF_PatchPatient>Ремонт: {0}</CF_PatchPatient>
+  <CF_InstallPatient>{0}: установить модуль «{2}» в узел «{1}»</CF_InstallPatient>
+  <CF_NoEligibleTarget>Подходящих целей нет</CF_NoEligibleTarget>
+  <CF_RestoreInvalid>Корпус недоступен</CF_RestoreInvalid>
+  <CF_RestoreNoPower>Нет электропитания</CF_RestoreNoPower>
+  <CF_RestoreStaff>Ожидание исполнителя или материалов</CF_RestoreStaff>
+  <CF_RestoreActive>Операция выполняется</CF_RestoreActive>
+  <CF_RestoreInspect>{0} · {1} · {2}\n{3}</CF_RestoreInspect>
+  <CF_OperationPatch>Ремонт корпуса</CF_OperationPatch>
+  <CF_OperationInstall>Установка модуля</CF_OperationInstall>
+  <CF_OperationReanimate>Внешняя реанимация</CF_OperationReanimate>
+  <CF_OperationSalvage>Переработка</CF_OperationSalvage>
+  <CF_ComplexCost>Расход: 15 некродермиса, 1 компонент. Бонус комплекса: +20 п. п. (до 95%).</CF_ComplexCost>
+  <CF_FieldChance>Фактический шанс успеха: {0}</CF_FieldChance>
+  <CF_ModuleCost>Требуемый модуль: {0} ×1</CF_ModuleCost>
+  <CF_StationRepairCost>Требуется некродермиса: {0}</CF_StationRepairCost>
+  <CF_FieldCost>Внешняя полевая реанимация: 5 некродермиса.</CF_FieldCost>
+  <CF_MetalIntegrity>Физическая прочность останков: {0}</CF_MetalIntegrity>
+  <CF_CriticalLost>Уничтоженные критические компоненты: {0}</CF_CriticalLost>
+  <CF_CancelRestorationDesc>Отменить выбранную операцию.</CF_CancelRestorationDesc>
+  <CF_QueueReanimationDesc>Выбрать ремонтируемый корпус после неудачной самореанимации.</CF_QueueReanimationDesc>
+  <CF_QueueRepairDesc>Назначить живому некрону последовательный ремонт корпуса и замену доступных модулей.</CF_QueueRepairDesc>
+  <CF_RestoreReady>Готово к восстановлению</CF_RestoreReady>
+  <CF_RestoreSupplies>Ожидание материалов или свободного прохода к корпусу</CF_RestoreSupplies>
+  <CF_RestoreNoStaff>Нет подходящего исполнителя с включённым восстановлением</CF_RestoreNoStaff>
+  <CF_OperationNone>Ожидание восстановления корпуса</CF_OperationNone>
+  <CF_RestoreModulesPending>Модули к замене: {0}</CF_RestoreModulesPending>
+  <CF_ShellDamageMissing>утрата модуля</CF_ShellDamageMissing>
+  <CF_ShellDamagePermanent>остаточный дефект корпуса</CF_ShellDamagePermanent>
+  <CF_ShellDamageCrush>деформация корпуса</CF_ShellDamageCrush>
+  <CF_ShellDamageCut>рассечение некродермиса</CF_ShellDamageCut>
+  <CF_ShellDamageBruise>вмятина</CF_ShellDamageBruise>
+  <CF_ShellDamageFracture>разрушение каркаса</CF_ShellDamageFracture>
+  <CF_ShellDamageGunshot>баллистическое пробитие</CF_ShellDamageGunshot>
+  <CF_ShellDamageBurn>термическое повреждение</CF_ShellDamageBurn>
+  <CF_ShellDamageFrostbite>холодовое повреждение</CF_ShellDamageFrostbite>
+  <CF_ShellDamageElectrical>электрическое повреждение</CF_ShellDamageElectrical>
+  <CF_ShellDamageCorrosion>коррозия</CF_ShellDamageCorrosion>
+  <CF_ShellDamageScratch>царапина покрытия</CF_ShellDamageScratch>
+  <CF_ShellDamageStab>прокол корпуса</CF_ShellDamageStab>
+  <CF_ShellDamageTear>разрыв некродермиса</CF_ShellDamageTear>
+  <CF_ShellDamageGeneric>повреждение корпуса</CF_ShellDamageGeneric>
+  <CF_FieldSuppliesUnavailable>Нет доступного некродермиса</CF_FieldSuppliesUnavailable>
+  <CF_ModuleResearchRequired>Требуется исследование «Производство сменных модулей»</CF_ModuleResearchRequired>
+  <CF_ModuleSpecialistRequired>Нужен техник или криптек с включённым восстановлением</CF_ModuleSpecialistRequired>
+</LanguageData>

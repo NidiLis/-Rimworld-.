@@ -1,0 +1,628 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchTabDef>
+    <defName>CF_NecronTech</defName>
+    <label>Necron technology</label>
+  </ResearchTabDef>
+  <ResearchProjectDef>
+    <defName>CF_SynthesisResearch</defName>
+    <label>Necrodermis synthesis</label>
+    <description>Unlocks the necrodermis synthesizer.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>CF_NecronTech</tab>
+    <researchViewX>0</researchViewX>
+    <researchViewY>1</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_BodyResearch</defName>
+    <label>Chassis restoration</label>
+    <description>Unlocks the repair station.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>CF_NecronTech</tab>
+    <researchViewX>1</researchViewX>
+    <researchViewY>1</researchViewY>
+    <prerequisites>
+      <li>CF_SynthesisResearch</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_ModuleResearch</defName>
+    <label>Replacement modules</label>
+    <description>Unlocks manufacture and installation of replacement modules.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>CF_NecronTech</tab>
+    <researchViewX>2</researchViewX>
+    <researchViewY>1</researchViewY>
+    <prerequisites>
+      <li>CF_BodyResearch</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_ComplexResearch</defName>
+    <label>Advanced reanimation</label>
+    <description>Unlocks the reanimation complex.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>CF_NecronTech</tab>
+    <researchViewX>3</researchViewX>
+    <researchViewY>1</researchViewY>
+    <prerequisites>
+      <li>CF_ModuleResearch</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>CF_Necrodermis</defName>
+    <label>necrodermis</label>
+    <description>A self-ordering metallic material used to build and restore Necron chassis.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/Steel</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(124,162,148)</color>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>12</MarketValue>
+      <Mass>0.5</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>CF_ModuleGrip</defName>
+    <label>manipulator</label>
+    <description>A replacement for a compatible Necron chassis component.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/ComponentIndustrial</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>212</MarketValue>
+      <Mass>0.5</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>CF_ModuleSupport</defName>
+    <label>support assembly</label>
+    <description>A replacement for a compatible Necron chassis component.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/ComponentIndustrial</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>272</MarketValue>
+      <Mass>0.5</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>CF_ModuleAudio</defName>
+    <label>audio sensor</label>
+    <description>A replacement for a compatible Necron chassis component.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/ComponentIndustrial</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>128</MarketValue>
+      <Mass>0.5</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>CF_ModuleVoice</defName>
+    <label>voice module</label>
+    <description>A replacement for a compatible Necron chassis component.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/ComponentIndustrial</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>152</MarketValue>
+      <Mass>0.5</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>CF_ModuleOptic</defName>
+    <label>optic sensor</label>
+    <description>A replacement for a compatible Necron chassis component.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/ComponentIndustrial</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <stackLimit>25</stackLimit>
+    <thingCategories>
+      <li>ResourcesRaw</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>128</MarketValue>
+      <Mass>0.5</Mass>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BenchBase">
+    <defName>CF_NecronSynthesizer</defName>
+    <label>necrodermis synthesizer</label>
+    <description>Synthesizes necrodermis, makes modules and dismantles fallen chassis.</description>
+    <thingClass>CinderForge.Building_NecrodermisSynthesizer</thingClass>
+    <inspectorTabs>
+      <li>ITab_Bills</li>
+    </inspectorTabs>
+    <surfaceType>Item</surfaceType>
+    <graphicData>
+      <texPath>Things/Building/Production/TableSmithingElectric</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>180</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <size>(3,2)</size>
+    <designationCategory>Production</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <fillPercent>0.5</fillPercent>
+    <pathCost>50</pathCost>
+    <passability>PassThroughOnly</passability>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <statBases>
+      <WorkToBuild>3000</WorkToBuild>
+      <MaxHitPoints>220</MaxHitPoints>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <researchPrerequisites>
+      <li>CF_SynthesisResearch</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>600</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BenchBase">
+    <defName>CF_NecronStation</defName>
+    <label>Necron repair station</label>
+    <description>Repairs living Necrons and installs replacement modules.</description>
+    <thingClass>CinderForge.Building_NecronRestoration</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/TableSmithingElectric</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>100</Steel>
+      <CF_Necrodermis>40</CF_Necrodermis>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <size>(2,2)</size>
+    <designationCategory>Production</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <fillPercent>0.5</fillPercent>
+    <pathCost>50</pathCost>
+    <passability>PassThroughOnly</passability>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <statBases>
+      <WorkToBuild>3000</WorkToBuild>
+      <MaxHitPoints>220</MaxHitPoints>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <researchPrerequisites>
+      <li>CF_BodyResearch</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>250</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BenchBase">
+    <defName>CF_NecronComplex</defName>
+    <label>Necron reanimation complex</label>
+    <description>Performs one assisted reanimation with improved odds.</description>
+    <thingClass>CinderForge.Building_NecronRestoration</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Production/TableSmithingElectric</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+    </graphicData>
+    <costList>
+      <Steel>150</Steel>
+      <CF_Necrodermis>80</CF_Necrodermis>
+      <ComponentIndustrial>8</ComponentIndustrial>
+      <Plasteel>20</Plasteel>
+    </costList>
+    <size>(3,2)</size>
+    <designationCategory>Production</designationCategory>
+    <altitudeLayer>Building</altitudeLayer>
+    <fillPercent>0.5</fillPercent>
+    <pathCost>50</pathCost>
+    <passability>PassThroughOnly</passability>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <statBases>
+      <WorkToBuild>3000</WorkToBuild>
+      <MaxHitPoints>220</MaxHitPoints>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <researchPrerequisites>
+      <li>CF_ComplexResearch</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>750</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+    </comps>
+  </ThingDef>
+  <RecipeDef>
+    <defName>CF_MakeNecrodermis</defName>
+    <label>synthesize necrodermis</label>
+    <jobString>synthesize necrodermis.</jobString>
+    <workAmount>2000</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>40</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Plasteel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <CF_Necrodermis>25</CF_Necrodermis>
+    </products>
+    <recipeUsers>
+      <li>CF_NecronSynthesizer</li>
+    </recipeUsers>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>CF_MakeModuleGrip</defName>
+    <label>manufacture manipulator</label>
+    <jobString>manufacture manipulator.</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>CF_Necrodermis</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>CF_Necrodermis</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <CF_ModuleGrip>1</CF_ModuleGrip>
+    </products>
+    <recipeUsers>
+      <li>CF_NecronSynthesizer</li>
+    </recipeUsers>
+    <researchPrerequisite>CF_ModuleResearch</researchPrerequisite>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>CF_MakeModuleSupport</defName>
+    <label>manufacture support assembly</label>
+    <jobString>manufacture support assembly.</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>CF_Necrodermis</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>CF_Necrodermis</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <CF_ModuleSupport>1</CF_ModuleSupport>
+    </products>
+    <recipeUsers>
+      <li>CF_NecronSynthesizer</li>
+    </recipeUsers>
+    <researchPrerequisite>CF_ModuleResearch</researchPrerequisite>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>CF_MakeModuleAudio</defName>
+    <label>manufacture audio sensor</label>
+    <jobString>manufacture audio sensor.</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>CF_Necrodermis</li>
+          </thingDefs>
+        </filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>CF_Necrodermis</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <CF_ModuleAudio>1</CF_ModuleAudio>
+    </products>
+    <recipeUsers>
+      <li>CF_NecronSynthesizer</li>
+    </recipeUsers>
+    <researchPrerequisite>CF_ModuleResearch</researchPrerequisite>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>CF_MakeModuleVoice</defName>
+    <label>manufacture voice module</label>
+    <jobString>manufacture voice module.</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>CF_Necrodermis</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>CF_Necrodermis</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <CF_ModuleVoice>1</CF_ModuleVoice>
+    </products>
+    <recipeUsers>
+      <li>CF_NecronSynthesizer</li>
+    </recipeUsers>
+    <researchPrerequisite>CF_ModuleResearch</researchPrerequisite>
+  </RecipeDef>
+  <RecipeDef>
+    <defName>CF_MakeModuleOptic</defName>
+    <label>manufacture optic sensor</label>
+    <jobString>manufacture optic sensor.</jobString>
+    <workAmount>1200</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>CF_Necrodermis</li>
+          </thingDefs>
+        </filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>CF_Necrodermis</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <CF_ModuleOptic>1</CF_ModuleOptic>
+    </products>
+    <recipeUsers>
+      <li>CF_NecronSynthesizer</li>
+    </recipeUsers>
+    <researchPrerequisite>CF_ModuleResearch</researchPrerequisite>
+  </RecipeDef>
+  <WorkTypeDef>
+    <defName>CF_NecronRestoration</defName>
+    <labelShort>Restoration</labelShort>
+    <pawnLabel>Restorer</pawnLabel>
+    <gerundLabel>restoring Necrons</gerundLabel>
+    <verb>restore</verb>
+    <description>Repair living Necrons and restore or salvage fallen chassis.</description>
+    <naturalPriority>965</naturalPriority>
+    <alwaysStartActive>true</alwaysStartActive>
+    <relevantSkills>
+      <li>Crafting</li>
+    </relevantSkills>
+  </WorkTypeDef>
+  <WorkGiverDef>
+    <defName>CF_MaintainNecron</defName>
+    <label>maintain Necron chassis</label>
+    <giverClass>CinderForge.WorkGiver_NecronMaintenance</giverClass>
+    <workType>CF_NecronRestoration</workType>
+    <verb>repair</verb>
+    <gerund>repairing</gerund>
+    <priorityInType>90</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+  <JobDef>
+    <defName>CF_MaintainNecron</defName>
+    <driverClass>CinderForge.JobDriver_NecronMaintenance</driverClass>
+    <reportString>Servicing TargetB.</reportString>
+  </JobDef>
+  <ThoughtDef>
+    <defName>CF_UnitDown</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>3</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>an allied unit was disabled</label>
+        <description>an allied unit was disabled.</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>CF_MatrixLostMemory</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>3</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>an allied cognitive matrix was destroyed</label>
+        <description>an allied cognitive matrix was destroyed.</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>CF_RestoredMemory</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>3</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>reanimation protocols succeeded</label>
+        <description>reanimation protocols succeeded.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>CF_AllyRestored</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>3</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>an ally has returned to service</label>
+        <description>an ally has returned to service.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <WorkGiverDef>
+    <defName>CF_SynthesizeNecronMaterials</defName>
+    <label>produce Necron materials</label>
+    <giverClass>CinderForge.WorkGiver_NecronSynthesis</giverClass>
+    <workType>CF_NecronRestoration</workType>
+    <priorityInType>75</priorityInType>
+    <fixedBillGiverDefs>
+      <li>CF_NecronSynthesizer</li>
+    </fixedBillGiverDefs>
+    <verb>fabricate at</verb>
+    <gerund>fabricating at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+</Defs>

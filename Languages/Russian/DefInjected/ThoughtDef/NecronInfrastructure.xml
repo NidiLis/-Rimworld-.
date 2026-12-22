@@ -1,0 +1,10 @@
+<LanguageData>
+  <CF_UnitDown.stages.0.label>союзная боевая единица выведена из строя</CF_UnitDown.stages.0.label>
+  <CF_UnitDown.stages.0.description>союзная боевая единица выведена из строя.</CF_UnitDown.stages.0.description>
+  <CF_MatrixLostMemory.stages.0.label>когнитивная матрица союзника уничтожена</CF_MatrixLostMemory.stages.0.label>
+  <CF_MatrixLostMemory.stages.0.description>когнитивная матрица союзника уничтожена.</CF_MatrixLostMemory.stages.0.description>
+  <CF_RestoredMemory.stages.0.label>протоколы реанимации успешны</CF_RestoredMemory.stages.0.label>
+  <CF_RestoredMemory.stages.0.description>протоколы реанимации успешны.</CF_RestoredMemory.stages.0.description>
+  <CF_AllyRestored.stages.0.label>союзник возвращён в строй</CF_AllyRestored.stages.0.label>
+  <CF_AllyRestored.stages.0.description>союзник возвращён в строй.</CF_AllyRestored.stages.0.description>
+</LanguageData>

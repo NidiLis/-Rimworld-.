@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CF_NecronTalk0>{0} и {1} сверили хроники Войны в Небесах.</CF_NecronTalk0>
+  <CF_NecronTalk1>{0} напомнил {1}, какие победы Войны в Небесах стёрли из архивов.</CF_NecronTalk1>
+  <CF_NecronTalk2>{0} спросил у {1}, какие воспоминания пережили Великий сон.</CF_NecronTalk2>
+  <CF_NecronTalk3>{0} и {1} сравнили пробелы в памяти после Великого сна.</CF_NecronTalk3>
+  <CF_NecronTalk4>{0} и {1} обсудили очерёдность пробуждения гробниц.</CF_NecronTalk4>
+  <CF_NecronTalk5>{0} и {1} изучили последний сигнал спящей гробницы.</CF_NecronTalk5>
+  <CF_NecronTalk6>{0} и {1} сравнили схемы устройства, построенного до Великого сна.</CF_NecronTalk6>
+  <CF_NecronTalk7>{0} спросил у {1}, удастся ли восстановить древний механизм.</CF_NecronTalk7>
+  <CF_NecronTalk8>{0} и {1} обсудили признаки напряжения в некродермисе.</CF_NecronTalk8>
+  <CF_NecronTalk9>{0} и {1} сравнили, как корпуса затянули недавние трещины.</CF_NecronTalk9>
+  <CF_NecronTalk10>{0} и {1} разобрали расстановку сил в последней кампании.</CF_NecronTalk10>
+  <CF_NecronTalk11>{0} и {1} обсудили, какой фланг решил исход давнего сражения.</CF_NecronTalk11>
+  <CF_NecronTalk12>{0} и {1} вспомнили, какими владениями некогда правила их династия.</CF_NecronTalk12>
+  <CF_NecronTalk13>{0} и {1} обсудили, какое деяние достойно чести династии.</CF_NecronTalk13>
+  <CF_NecronTalk14>{0} и {1} пересказали притязания соперничающих некронских лордов.</CF_NecronTalk14>
+  <CF_NecronTalk15>{0} спросил у {1}, кто из лордов возьмёт верх в споре за гробницу.</CF_NecronTalk15>
+  <CF_NecronTalk16>{0} и {1} сопоставили обрывки воспоминаний о некронтир.</CF_NecronTalk16>
+  <CF_NecronTalk17>{0} и {1} попытались припомнить старое имя некронтир.</CF_NecronTalk17>
+  <CF_NecronTalk18>{0} и {1} с презрением отозвались о короткой памяти органических видов.</CF_NecronTalk18>
+  <CF_NecronTalk19>{0} и {1} отвергли притязания органиков на древние земли династии.</CF_NecronTalk19>
+  <CF_NecronTalk20>{0} и {1} обсудили, какие установки нужно поднять ради восстановления былого могущества.</CF_NecronTalk20>
+  <CF_NecronTalk21>{0} и {1} перечислили архивы, которые стоит вернуть династии.</CF_NecronTalk21>
+  <CF_NecronTalk22>{0} и {1} сравнили трактовки действующего командного протокола.</CF_NecronTalk22>
+  <CF_NecronTalk23>{0} и {1} сверили приоритет приказов, полученных после пробуждения.</CF_NecronTalk23>
+  <CF_NecronDispute0>{0} упрекнул {1} в нарушении протокола династии.</CF_NecronDispute0>
+  <CF_NecronDispute1>{0} потребовал от {1} обосновать приказ из давней кампании.</CF_NecronDispute1>
+  <CF_NecronDispute2>{0} оспорил право {1} говорить от имени династии.</CF_NecronDispute2>
+  <CF_Rapport0>{0} сверил протоколы лояльности с {1}.</CF_Rapport0>
+  <CF_Rapport1>{0} разъяснил {1} порядок подчинения командованию.</CF_Rapport1>
+  <CF_Rapport2>{0} обсудил с {1} признание власти лорда.</CF_Rapport2>
+  <CF_RecruitOffer0>{0} предложил {1} признать действующее командование.</CF_RecruitOffer0>
+  <CF_RecruitOffer1>{0} предложил восстановить протоколы лояльности {1}.</CF_RecruitOffer1>
+  <CF_RecruitOffer2>{0} призвал {1} признать власть лорда.</CF_RecruitOffer2>
+  <CF_RecruitAccepted>{1} принял условия командования, переданные через {0}. Протоколы лояльности восстановлены.</CF_RecruitAccepted>
+  <CF_RecruitRejected>{1} отказался признать командование, представленное через {0}.</CF_RecruitRejected>
+  <CF_RecruitLetterTitle>Протоколы лояльности восстановлены</CF_RecruitLetterTitle>
+  <CF_RecruitLetterText>{0} признал новое командование и присоединился к колонии.</CF_RecruitLetterText>
+  <CF_AssignGuard>Назначить личгвардейцем</CF_AssignGuard>
+  <CF_RestoreSpecialty>Вернуть роль</CF_RestoreSpecialty>
+  <CF_GuardDescription>Изменяет рабочую специальность этого элитного некрона. Корпус, служебный ранг и сохранность сознания остаются прежними.</CF_GuardDescription>
+  <CF_DynastyStatFactor>Множитель династии {0} ×{1}</CF_DynastyStatFactor>
+  <CF_MephritHitTip>Множитель попадания династии {0} ×104%, в пределах 12 клеток ×112%. Применяется при расчёте выстрела.</CF_MephritHitTip>
+  <CF_NovokhHitTip>Множитель попадания династии {0} ×92%. Применяется при расчёте выстрела.</CF_NovokhHitTip>
+  <CF_StabilityTooltip>Стабильность сознания {0}. Равновесие {1}.\n\nБаза сохранности личности {2}\nНастроение {3} п. п.\nПовреждения корпуса {4} п. п.\nСознание {5} п. п.\nДинастия {6} п. п.\n\nНиже 30% у активных колонистов возможны нарушение протоколов, деградация матрицы или приступ агрессии Майнарх.</CF_StabilityTooltip>
+  <CF_LoadNecrodermis>Взять некродермис в инвентарь</CF_LoadNecrodermis>
+  <CF_LoadNecrodermisDesc>Выберите доступную стопку. Некрон заберёт одну единицу штатным заданием.</CF_LoadNecrodermisDesc>
+</LanguageData>

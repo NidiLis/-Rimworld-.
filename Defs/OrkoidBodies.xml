@@ -1,0 +1,1195 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <HediffGiverSetDef>
+    <defName>CF_OrkoidOrganic</defName>
+    <hediffGivers>
+      <li Class="HediffGiver_Bleeding">
+        <hediff>BloodLoss</hediff>
+      </li>
+      <li Class="HediffGiver_Hypothermia">
+        <hediff>Hypothermia</hediff>
+        <hediffInsectoid>HypothermicSlowdown</hediffInsectoid>
+      </li>
+      <li Class="HediffGiver_Heat">
+        <hediff>Heatstroke</hediff>
+      </li>
+      <li Class="HediffGiver_Terrain" />
+      <li Class="HediffGiver_VacuumBurn" MayRequire="Ludeon.RimWorld.Odyssey">
+        <hediff>Hypothermia</hediff>
+      </li>
+    </hediffGivers>
+  </HediffGiverSetDef>
+  <HediffDef>
+    <defName>CF_OrkMature</defName>
+    <label>зрелый орк</label>
+    <description>Развитая мускулатура взрослого бойца позволяет наносить более сильные удары, выдерживать ранения и переносить больший вес.</description>
+    <hediffClass>Hediff</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeDamageFactor>0.25</MeleeDamageFactor>
+          <CarryingCapacity>20</CarryingCapacity>
+          <IncomingDamageFactor>-0.10</IncomingDamageFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThingDef ParentName="Human">
+    <defName>CF_OrkRace</defName>
+    <label>орк</label>
+    <description>Организм орка сочетает животные ткани с грибковым симбионтом пищеварительного тракта. Нуждается в пище, сне и медицинской помощи при ранениях.</description>
+    <ingredient Inherit="False">
+      <mergeCompatibilityTags>
+        <li>CF_OrkMeat</li>
+      </mergeCompatibilityTags>
+    </ingredient>
+    <recipes Inherit="False">
+      <li>ExciseCarcinoma</li>
+      <li>AdministerMechSerumHealer</li>
+      <li>RemoveBodyPart</li>
+      <li>Euthanize</li>
+      <li>Anesthetize</li>
+      <li>CureScaria</li>
+      <li MayRequire="Ludeon.RimWorld.Royalty">CureBloodRot</li>
+      <li MayRequire="Ludeon.RimWorld.Royalty">CureAbasia</li>
+      <li MayRequire="Ludeon.RimWorld.Biotech">ExtractHemogenPack</li>
+      <li MayRequire="Ludeon.RimWorld.Biotech">BloodTransfusion</li>
+      <li MayRequire="Ludeon.RimWorld.Anomaly">SurgicalInspection</li>
+      <li MayRequire="Ludeon.RimWorld.Anomaly">BlissLobotomy</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">RemovePorcupineQuill</li>
+    </recipes>
+    <race>
+      <body>CF_OrkBody</body>
+      <baseBodySize>1</baseBodySize>
+      <lifeStageAges Inherit="False">
+        <li>
+          <def>HumanlikeAdult</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+      <hediffGiverSets Inherit="False">
+        <li>CF_OrkoidOrganic</li>
+        <li>Human</li>
+      </hediffGiverSets>
+      <ageGenerationCurve Inherit="False">
+        <points>
+          <li>(18,0)</li>
+          <li>(20,1)</li>
+          <li>(40,0)</li>
+        </points>
+      </ageGenerationCurve>
+      <leatherDef>Leather_Plain</leatherDef>
+    </race>
+  </ThingDef>
+  <BodyPartDef>
+    <defName>CF_OrkGut</defName>
+    <label>желудок орка с грибницей</label>
+    <hitPoints>25</hitPoints>
+    <bleedRate>1</bleedRate>
+    <tags>
+      <li>MetabolismSource</li>
+    </tags>
+  </BodyPartDef>
+  <BodyDef>
+    <defName>CF_OrkBody</defName>
+    <label>тело орка</label>
+    <corePart>
+      <def>Torso</def>
+      <height>Middle</height>
+      <groups>
+        <li>Torso</li>
+      </groups>
+      <parts>
+        <li>
+          <coverage>0.05</coverage>
+          <def>Ribcage</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.03</coverage>
+          <def>Spine</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.03</coverage>
+          <def>Pelvis</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Waist</li>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.025</coverage>
+          <def>Heart</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.035</coverage>
+          <def>Liver</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.05</coverage>
+          <def>CF_OrkGut</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.15</coverage>
+          <def>Neck</def>
+          <height>Top</height>
+          <groups>
+            <li>Neck</li>
+          </groups>
+          <parts>
+            <li>
+              <coverage>0.84</coverage>
+              <def>Head</def>
+              <height>Top</height>
+              <groups>
+                <li>FullHead</li>
+                <li>UpperHead</li>
+                <li>HeadAttackTool</li>
+              </groups>
+              <parts>
+                <li>
+                  <coverage>0.13</coverage>
+                  <def>Skull</def>
+                  <height>Top</height>
+                  <depth>Inside</depth>
+                  <groups>
+                    <li>FullHead</li>
+                    <li>UpperHead</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.11</coverage>
+                  <def>Brain</def>
+                  <height>Top</height>
+                  <depth>Inside</depth>
+                  <groups>
+                    <li>FullHead</li>
+                    <li>UpperHead</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.18</coverage>
+                  <def>Jaw</def>
+                  <height>Top</height>
+                  <groups>
+                    <li>FullHead</li>
+                    <li>Mouth</li>
+                    <li>Teeth</li>
+                  </groups>
+                  <parts>
+                    <li>
+                      <coverage>0.25</coverage>
+                      <def>Tongue</def>
+                      <height>Top</height>
+                      <depth>Inside</depth>
+                      <groups>
+                        <li>FullHead</li>
+                        <li>Mouth</li>
+                      </groups>
+                    </li>
+                  </parts>
+                </li>
+                <li>
+                  <coverage>0.05</coverage>
+                  <def>Nose</def>
+                  <height>Top</height>
+                  <groups>
+                    <li>FullHead</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.055</coverage>
+                  <def>Ear</def>
+                  <height>Top</height>
+                  <customLabel>ухо (Л)</customLabel>
+                  <groups>
+                    <li>FullHead</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.065</coverage>
+                  <def>Eye</def>
+                  <height>Top</height>
+                  <customLabel>глаз (Л)</customLabel>
+                  <groups>
+                    <li>FullHead</li>
+                    <li>UpperHead</li>
+                    <li>Eyes</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.055</coverage>
+                  <def>Ear</def>
+                  <height>Top</height>
+                  <customLabel>ухо (П)</customLabel>
+                  <groups>
+                    <li>FullHead</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.065</coverage>
+                  <def>Eye</def>
+                  <height>Top</height>
+                  <customLabel>глаз (П)</customLabel>
+                  <groups>
+                    <li>FullHead</li>
+                    <li>UpperHead</li>
+                    <li>Eyes</li>
+                  </groups>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <coverage>0.035</coverage>
+          <def>Lung</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <customLabel>лёгкое (Л)</customLabel>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.02</coverage>
+          <def>Kidney</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <customLabel>почка (Л)</customLabel>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.115</coverage>
+          <def>Shoulder</def>
+          <height>Middle</height>
+          <customLabel>плечо (Л)</customLabel>
+          <groups>
+            <li>Shoulders</li>
+          </groups>
+          <parts>
+            <li>
+              <coverage>0.83</coverage>
+              <def>Arm</def>
+              <height>Middle</height>
+              <customLabel>рука (Л)</customLabel>
+              <groups>
+                <li>Arms</li>
+              </groups>
+              <parts>
+                <li>
+                  <coverage>0.32</coverage>
+                  <def>Hand</def>
+                  <height>Middle</height>
+                  <customLabel>кисть (Л)</customLabel>
+                  <groups>
+                    <li>Hands</li>
+                    <li>LeftHand</li>
+                  </groups>
+                  <parts>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 1 (Л)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>LeftHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 2 (Л)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>LeftHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 3 (Л)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>MiddleFingers</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 4 (Л)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>LeftHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 5 (Л)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>LeftHand</li>
+                      </groups>
+                    </li>
+                  </parts>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <coverage>0.11</coverage>
+          <def>Leg</def>
+          <height>Bottom</height>
+          <customLabel>нога (Л)</customLabel>
+          <groups>
+            <li>Legs</li>
+          </groups>
+          <parts>
+            <li>
+              <coverage>0.29</coverage>
+              <def>Foot</def>
+              <height>Bottom</height>
+              <customLabel>стопа (Л)</customLabel>
+              <groups>
+                <li>Feet</li>
+              </groups>
+              <parts>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 1 (Л)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 2 (Л)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 3 (Л)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 4 (Л)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 5 (Л)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <coverage>0.035</coverage>
+          <def>Lung</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <customLabel>лёгкое (П)</customLabel>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.02</coverage>
+          <def>Kidney</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <customLabel>почка (П)</customLabel>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.115</coverage>
+          <def>Shoulder</def>
+          <height>Middle</height>
+          <customLabel>плечо (П)</customLabel>
+          <groups>
+            <li>Shoulders</li>
+          </groups>
+          <parts>
+            <li>
+              <coverage>0.83</coverage>
+              <def>Arm</def>
+              <height>Middle</height>
+              <customLabel>рука (П)</customLabel>
+              <groups>
+                <li>Arms</li>
+              </groups>
+              <parts>
+                <li>
+                  <coverage>0.32</coverage>
+                  <def>Hand</def>
+                  <height>Middle</height>
+                  <customLabel>кисть (П)</customLabel>
+                  <groups>
+                    <li>Hands</li>
+                    <li>RightHand</li>
+                  </groups>
+                  <parts>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 1 (П)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>RightHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 2 (П)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>RightHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 3 (П)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>MiddleFingers</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 4 (П)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>RightHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 5 (П)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>RightHand</li>
+                      </groups>
+                    </li>
+                  </parts>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <coverage>0.11</coverage>
+          <def>Leg</def>
+          <height>Bottom</height>
+          <customLabel>нога (П)</customLabel>
+          <groups>
+            <li>Legs</li>
+          </groups>
+          <parts>
+            <li>
+              <coverage>0.29</coverage>
+              <def>Foot</def>
+              <height>Bottom</height>
+              <customLabel>стопа (П)</customLabel>
+              <groups>
+                <li>Feet</li>
+              </groups>
+              <parts>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 1 (П)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 2 (П)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 3 (П)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 4 (П)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 5 (П)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+  <ThingDef ParentName="Human">
+    <defName>CF_GrotRace</defName>
+    <label>гретчин</label>
+    <description>Организм гретчина сочетает животные ткани с грибковым симбионтом пищеварительного тракта. Нуждается в пище, сне и медицинской помощи при ранениях.</description>
+    <ingredient Inherit="False">
+      <mergeCompatibilityTags>
+        <li>CF_GrotMeat</li>
+      </mergeCompatibilityTags>
+    </ingredient>
+    <recipes Inherit="False">
+      <li>ExciseCarcinoma</li>
+      <li>AdministerMechSerumHealer</li>
+      <li>RemoveBodyPart</li>
+      <li>Euthanize</li>
+      <li>Anesthetize</li>
+      <li>CureScaria</li>
+      <li MayRequire="Ludeon.RimWorld.Royalty">CureBloodRot</li>
+      <li MayRequire="Ludeon.RimWorld.Royalty">CureAbasia</li>
+      <li MayRequire="Ludeon.RimWorld.Biotech">ExtractHemogenPack</li>
+      <li MayRequire="Ludeon.RimWorld.Biotech">BloodTransfusion</li>
+      <li MayRequire="Ludeon.RimWorld.Anomaly">SurgicalInspection</li>
+      <li MayRequire="Ludeon.RimWorld.Anomaly">BlissLobotomy</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">RemovePorcupineQuill</li>
+    </recipes>
+    <race>
+      <body>CF_GrotBody</body>
+      <baseBodySize>1</baseBodySize>
+      <lifeStageAges Inherit="False">
+        <li>
+          <def>HumanlikeAdult</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+      <hediffGiverSets Inherit="False">
+        <li>CF_OrkoidOrganic</li>
+        <li>Human</li>
+      </hediffGiverSets>
+      <ageGenerationCurve Inherit="False">
+        <points>
+          <li>(18,0)</li>
+          <li>(20,1)</li>
+          <li>(40,0)</li>
+        </points>
+      </ageGenerationCurve>
+      <leatherDef>Leather_Plain</leatherDef>
+    </race>
+  </ThingDef>
+  <BodyPartDef>
+    <defName>CF_GrotGut</defName>
+    <label>желудок гретчина с грибницей</label>
+    <hitPoints>16</hitPoints>
+    <bleedRate>1</bleedRate>
+    <tags>
+      <li>MetabolismSource</li>
+    </tags>
+  </BodyPartDef>
+  <BodyDef>
+    <defName>CF_GrotBody</defName>
+    <label>тело гретчина</label>
+    <corePart>
+      <def>Torso</def>
+      <height>Middle</height>
+      <groups>
+        <li>Torso</li>
+      </groups>
+      <parts>
+        <li>
+          <coverage>0.05</coverage>
+          <def>Ribcage</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.03</coverage>
+          <def>Spine</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.03</coverage>
+          <def>Pelvis</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Waist</li>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.025</coverage>
+          <def>Heart</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.035</coverage>
+          <def>Liver</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.05</coverage>
+          <def>CF_GrotGut</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.18</coverage>
+          <def>Neck</def>
+          <height>Top</height>
+          <groups>
+            <li>Neck</li>
+          </groups>
+          <parts>
+            <li>
+              <coverage>0.84</coverage>
+              <def>Head</def>
+              <height>Top</height>
+              <groups>
+                <li>FullHead</li>
+                <li>UpperHead</li>
+                <li>HeadAttackTool</li>
+              </groups>
+              <parts>
+                <li>
+                  <coverage>0.13</coverage>
+                  <def>Skull</def>
+                  <height>Top</height>
+                  <depth>Inside</depth>
+                  <groups>
+                    <li>FullHead</li>
+                    <li>UpperHead</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.11</coverage>
+                  <def>Brain</def>
+                  <height>Top</height>
+                  <depth>Inside</depth>
+                  <groups>
+                    <li>FullHead</li>
+                    <li>UpperHead</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.18</coverage>
+                  <def>Jaw</def>
+                  <height>Top</height>
+                  <groups>
+                    <li>FullHead</li>
+                    <li>Mouth</li>
+                    <li>Teeth</li>
+                  </groups>
+                  <parts>
+                    <li>
+                      <coverage>0.25</coverage>
+                      <def>Tongue</def>
+                      <height>Top</height>
+                      <depth>Inside</depth>
+                      <groups>
+                        <li>FullHead</li>
+                        <li>Mouth</li>
+                      </groups>
+                    </li>
+                  </parts>
+                </li>
+                <li>
+                  <coverage>0.05</coverage>
+                  <def>Nose</def>
+                  <height>Top</height>
+                  <groups>
+                    <li>FullHead</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.085</coverage>
+                  <def>Ear</def>
+                  <height>Top</height>
+                  <customLabel>ухо (Л)</customLabel>
+                  <groups>
+                    <li>FullHead</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.065</coverage>
+                  <def>Eye</def>
+                  <height>Top</height>
+                  <customLabel>глаз (Л)</customLabel>
+                  <groups>
+                    <li>FullHead</li>
+                    <li>UpperHead</li>
+                    <li>Eyes</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.085</coverage>
+                  <def>Ear</def>
+                  <height>Top</height>
+                  <customLabel>ухо (П)</customLabel>
+                  <groups>
+                    <li>FullHead</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.065</coverage>
+                  <def>Eye</def>
+                  <height>Top</height>
+                  <customLabel>глаз (П)</customLabel>
+                  <groups>
+                    <li>FullHead</li>
+                    <li>UpperHead</li>
+                    <li>Eyes</li>
+                  </groups>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <coverage>0.035</coverage>
+          <def>Lung</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <customLabel>лёгкое (Л)</customLabel>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.02</coverage>
+          <def>Kidney</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <customLabel>почка (Л)</customLabel>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.095</coverage>
+          <def>Shoulder</def>
+          <height>Middle</height>
+          <customLabel>плечо (Л)</customLabel>
+          <groups>
+            <li>Shoulders</li>
+          </groups>
+          <parts>
+            <li>
+              <coverage>0.83</coverage>
+              <def>Arm</def>
+              <height>Middle</height>
+              <customLabel>рука (Л)</customLabel>
+              <groups>
+                <li>Arms</li>
+              </groups>
+              <parts>
+                <li>
+                  <coverage>0.32</coverage>
+                  <def>Hand</def>
+                  <height>Middle</height>
+                  <customLabel>кисть (Л)</customLabel>
+                  <groups>
+                    <li>Hands</li>
+                    <li>LeftHand</li>
+                  </groups>
+                  <parts>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 1 (Л)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>LeftHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 2 (Л)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>LeftHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 3 (Л)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>MiddleFingers</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 4 (Л)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>LeftHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 5 (Л)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>LeftHand</li>
+                      </groups>
+                    </li>
+                  </parts>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <coverage>0.11</coverage>
+          <def>Leg</def>
+          <height>Bottom</height>
+          <customLabel>нога (Л)</customLabel>
+          <groups>
+            <li>Legs</li>
+          </groups>
+          <parts>
+            <li>
+              <coverage>0.29</coverage>
+              <def>Foot</def>
+              <height>Bottom</height>
+              <customLabel>стопа (Л)</customLabel>
+              <groups>
+                <li>Feet</li>
+              </groups>
+              <parts>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 1 (Л)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 2 (Л)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 3 (Л)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 4 (Л)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 5 (Л)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <coverage>0.035</coverage>
+          <def>Lung</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <customLabel>лёгкое (П)</customLabel>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.02</coverage>
+          <def>Kidney</def>
+          <height>Middle</height>
+          <depth>Inside</depth>
+          <customLabel>почка (П)</customLabel>
+          <groups>
+            <li>Torso</li>
+          </groups>
+        </li>
+        <li>
+          <coverage>0.095</coverage>
+          <def>Shoulder</def>
+          <height>Middle</height>
+          <customLabel>плечо (П)</customLabel>
+          <groups>
+            <li>Shoulders</li>
+          </groups>
+          <parts>
+            <li>
+              <coverage>0.83</coverage>
+              <def>Arm</def>
+              <height>Middle</height>
+              <customLabel>рука (П)</customLabel>
+              <groups>
+                <li>Arms</li>
+              </groups>
+              <parts>
+                <li>
+                  <coverage>0.32</coverage>
+                  <def>Hand</def>
+                  <height>Middle</height>
+                  <customLabel>кисть (П)</customLabel>
+                  <groups>
+                    <li>Hands</li>
+                    <li>RightHand</li>
+                  </groups>
+                  <parts>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 1 (П)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>RightHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 2 (П)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>RightHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 3 (П)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>MiddleFingers</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 4 (П)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>RightHand</li>
+                      </groups>
+                    </li>
+                    <li>
+                      <coverage>0.09</coverage>
+                      <def>Finger</def>
+                      <height>Middle</height>
+                      <customLabel>палец руки 5 (П)</customLabel>
+                      <groups>
+                        <li>Hands</li>
+                        <li>RightHand</li>
+                      </groups>
+                    </li>
+                  </parts>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <coverage>0.11</coverage>
+          <def>Leg</def>
+          <height>Bottom</height>
+          <customLabel>нога (П)</customLabel>
+          <groups>
+            <li>Legs</li>
+          </groups>
+          <parts>
+            <li>
+              <coverage>0.29</coverage>
+              <def>Foot</def>
+              <height>Bottom</height>
+              <customLabel>стопа (П)</customLabel>
+              <groups>
+                <li>Feet</li>
+              </groups>
+              <parts>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 1 (П)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 2 (П)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 3 (П)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 4 (П)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+                <li>
+                  <coverage>0.08</coverage>
+                  <def>Toe</def>
+                  <height>Bottom</height>
+                  <customLabel>палец ноги 5 (П)</customLabel>
+                  <groups>
+                    <li>Feet</li>
+                  </groups>
+                </li>
+              </parts>
+            </li>
+          </parts>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+</Defs>

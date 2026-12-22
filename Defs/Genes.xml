@@ -1,0 +1,2311 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <GeneDef>
+    <defName>CF_GuardGene</defName>
+    <label>кадийская закалка</label>
+    <description>Окопная дисциплина и меткость позволяют держать длинную линию фронта. Обычный человек Империума. Военная подготовка, дисциплина и массовое вооружение важнее врождённой силы.</description>
+    <iconPath>Cinder/Guard</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ShootingAccuracyPawn>.06</ShootingAccuracyPawn>
+      <ConstructionSpeed>0.08</ConstructionSpeed>
+      <CarryingCapacity>5</CarryingCapacity>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Guard</defName>
+    <label>имперец</label>
+    <description>Обычный человек Империума. Военная подготовка, дисциплина и массовое вооружение важнее врождённой силы. Окопная дисциплина и меткость позволяют держать длинную линию фронта. Звания: новобранец, гвардеец, сержант, лейтенант, полковник.</description>
+    <descriptionShort>Обычный человек Империума. Военная подготовка, дисциплина и массовое вооружение важнее врождённой силы.</descriptionShort>
+    <iconPath>Cinder/Guard</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>AptitudeStrong_Shooting</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>Immunity_Strong</li>
+      <li>CF_GuardGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_MarineGene</defName>
+    <label>геносемя Жиллимана</label>
+    <description>Кодекс Астартес учит командовать и сохранять строй даже под огнём. Ультрамарин — генетически преобразованный Астартес линии Жиллимана. Сверхчеловеческая сила и реакция сочетаются с доктриной Кодекса Астартес.</description>
+    <iconPath>Cinder/Marine</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <SocialImpact>.18</SocialImpact>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Marine</defName>
+    <label>ультрамарин</label>
+    <description>Ультрамарин — генетически преобразованный Астартес линии Жиллимана. Сверхчеловеческая сила и реакция сочетаются с доктриной Кодекса Астартес. Кодекс Астартес учит командовать и сохранять строй даже под огнём. Звания: неофит, боевой брат, сержант, ветеран, капитан.</description>
+    <descriptionShort>Ультрамарин — генетически преобразованный Астартес линии Жиллимана. Сверхчеловеческая сила и реакция сочетаются с доктриной Кодекса Астартес.</descriptionShort>
+    <iconPath>Cinder/Marine</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudeStrong_Shooting</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>CF_MarineGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_TechGene</defName>
+    <label>нейросеть ноосферы</label>
+    <description>Нейронные реле ускоряют точную работу, но подавляют эмоциональные реакции. Скитарий — аугментированный солдат Адептус Механикус, не отдельный биологический вид и не техножрец. Ноосферная связь и импланты поддерживают службу.</description>
+    <iconPath>Cinder/Tech</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <GeneralLaborSpeed>.18</GeneralLaborSpeed>
+      <ResearchSpeed>0.08</ResearchSpeed>
+      <SocialImpact>-0.08</SocialImpact>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Tech</defName>
+    <label>скитарий</label>
+    <description>Скитарий — аугментированный солдат Адептус Механикус, не отдельный биологический вид и не техножрец. Ноосферная связь и импланты поддерживают службу. Нейронные реле ускоряют точную работу, но подавляют эмоциональные реакции. Звания: послушник, скитарий, альфа, маршал, магос.</description>
+    <descriptionShort>Скитарий — аугментированный солдат Адептус Механикус, не отдельный биологический вид и не техножрец. Ноосферная связь и импланты поддерживают службу.</descriptionShort>
+    <iconPath>Cinder/Tech</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Hair_BaldOnly</li>
+      <li>Eyes_Red</li>
+      <li>DarkVision</li>
+      <li>AptitudeStrong_Crafting</li>
+      <li>AptitudePoor_Social</li>
+      <li>PsychicAbility_Dull</li>
+      <li>CF_TechGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_SisterGene</defName>
+    <label>печать веры</label>
+    <description>Служение в госпиталях и огненные испытания закалили иммунитет. Сестра Битвы — человек, прошедший подготовку Адепта Сороритас. Её сила основана на вере, дисциплине и экипировке, а не геносемени.</description>
+    <iconPath>Cinder/Sister</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ImmunityGainSpeed>.16</ImmunityGainSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Sister</defName>
+    <label>сестра битвы</label>
+    <description>Сестра Битвы — человек, прошедший подготовку Адепта Сороритас. Её сила основана на вере, дисциплине и экипировке, а не геносемени. Служение в госпиталях и огненные испытания закалили иммунитет. Звания: послушница, сестра, целестианка, сестра-настоятельница, канонисса.</description>
+    <descriptionShort>Сестра Битвы — человек, прошедший подготовку Адепта Сороритас. Её сила основана на вере, дисциплине и экипировке, а не геносемени.</descriptionShort>
+    <iconPath>Cinder/Sister</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Hair_SnowWhite</li>
+      <li>FireResistant</li>
+      <li>AptitudeStrong_Medicine</li>
+      <li>AptitudePoor_Mining</li>
+      <li>CF_SisterGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_GoldGene</defName>
+    <label>терранская алхимия</label>
+    <description>Индивидуальная перестройка нервов помогает уклоняться от ударов. Кустодианец создаётся индивидуальной терранской генетической алхимией, отличной от геносемени Астартес. Исключительная реакция, сила и стойкость; будущая система создания должна ограничивать доступность.</description>
+    <iconPath>Cinder/Gold</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeDodgeChance>0.4</MeleeDodgeChance>
+      <IncomingDamageFactor>-0.48</IncomingDamageFactor>
+      <CarryingCapacity>120</CarryingCapacity>
+      <MeleeHitChance>0.4</MeleeHitChance>
+      <MeleeDamageFactor>1.15</MeleeDamageFactor>
+      <MoveSpeed>1.0</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Gold</defName>
+    <label>кустодий</label>
+    <description>Кустодианец создаётся индивидуальной терранской генетической алхимией, отличной от геносемени Астартес. Исключительная реакция, сила и стойкость; будущая система создания должна ограничивать доступность. Индивидуальная перестройка нервов помогает уклоняться от ударов. Звания: страж, хранитель, гетайрон, щит-капитан, генерал-капитан.</description>
+    <descriptionShort>Кустодианец создаётся индивидуальной терранской генетической алхимией, отличной от геносемени Астартес. Исключительная реакция, сила и стойкость; будущая система создания должна ограничивать доступность.</descriptionShort>
+    <iconPath>Cinder/Gold</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>MeleeDamage_Strong</li>
+      <li>AptitudeStrong_Melee</li>
+      <li>Sleepy</li>
+      <li>AptitudeTerrible_Plants</li>
+      <li>AptitudeTerrible_Animals</li>
+      <li>CF_GoldGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_OrkGene</defName>
+    <label>споровый симбиоз</label>
+    <description>Грибные ткани наращивают мышцы. Вблизи орк опасен, на дистанции полагается на плотность огня. Оркоидный боец с грибоподобной физиологией. Силен и вынослив, предпочитает ближний бой и плотность огня. Рост через сражения пока не реализован.</description>
+    <iconPath>Cinder/Ork</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeDamageFactor>.15</MeleeDamageFactor>
+      <CarryingCapacity>15</CarryingCapacity>
+      <IncomingDamageFactor>-.05</IncomingDamageFactor>
+      <ShootingAccuracyPawn>-0.2</ShootingAccuracyPawn>
+      <MoveSpeed>-0.25</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+    <forcedHeadTypes>
+      <li>CF_OrkHead</li>
+    </forcedHeadTypes>
+    <statFactors>
+      <Fertility>0</Fertility>
+    </statFactors>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Ork</defName>
+    <label>орк</label>
+    <description>Оркоидный боец с грибоподобной физиологией. Силен и вынослив, предпочитает ближний бой и плотность огня. Рост через сражения пока не реализован. Грибные ткани наращивают мышцы. Вблизи орк опасен, на дистанции полагается на плотность огня. Звания: йуф, бойз, ноб, меганоб, варбосс.</description>
+    <descriptionShort>Оркоидный боец с грибоподобной физиологией. Силен и вынослив, предпочитает ближний бой и плотность огня. Рост через сражения пока не реализован.</descriptionShort>
+    <iconPath>Cinder/Ork</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>VoiceRoar</li>
+      <li>Robust</li>
+      <li>MeleeDamage_Strong</li>
+      <li>Aggression_Aggressive</li>
+      <li>AptitudePoor_Shooting</li>
+      <li>AptitudeTerrible_Intellectual</li>
+      <li>CF_OrkGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_GrotGene</defName>
+    <label>гротовская хватка</label>
+    <description>Проворные сборщики лома легко прокладывают ходы и плохо переносят ранения. Гретчин — отдельный вид оркоидов, не молодая стадия орка. Проворный сборщик лома, уступающий орку в силе.</description>
+    <iconPath>Cinder/Grot</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MiningSpeed>0.28</MiningSpeed>
+      <MoveSpeed>0.18</MoveSpeed>
+      <IncomingDamageFactor>0.1</IncomingDamageFactor>
+      <GeneralLaborSpeed>0.15</GeneralLaborSpeed>
+      <CarryingCapacity>-15</CarryingCapacity>
+      <MeleeDamageFactor>-0.25</MeleeDamageFactor>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+    <forcedHeadTypes>
+      <li>CF_GrotHead</li>
+    </forcedHeadTypes>
+    <statFactors>
+      <Fertility>0</Fertility>
+    </statFactors>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Grot</defName>
+    <label>гретчин</label>
+    <description>Гретчин — отдельный вид оркоидов, не молодая стадия орка. Проворный сборщик лома, уступающий орку в силе. Проворные сборщики лома легко прокладывают ходы и плохо переносят ранения. Звания: шнырь, сборщик, стрелок, старшой, главарь.</description>
+    <descriptionShort>Гретчин — отдельный вид оркоидов, не молодая стадия орка. Проворный сборщик лома, уступающий орку в силе.</descriptionShort>
+    <iconPath>Cinder/Grot</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Delicate</li>
+      <li>MoveSpeed_Quick</li>
+      <li>AptitudeStrong_Mining</li>
+      <li>AptitudePoor_Melee</li>
+      <li>CF_GrotGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_TauGene</defName>
+    <label>нейроузел касты Огня</label>
+    <description>Обмен целеуказаниями ускоряет прицеливание. В ближнем бою воины Огня уязвимы. Представитель касты Огня Тау, обученный координированному дистанционному бою. Другие касты требуют отдельных специализаций.</description>
+    <iconPath>Cinder/Tau</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <AimingDelayFactor>-.14</AimingDelayFactor>
+      <ShootingAccuracyPawn>0.15</ShootingAccuracyPawn>
+      <MeleeHitChance>-0.15</MeleeHitChance>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Tau</defName>
+    <label>тау</label>
+    <description>Представитель касты Огня Тау, обученный координированному дистанционному бою. Другие касты требуют отдельных специализаций. Обмен целеуказаниями ускоряет прицеливание. В ближнем бою воины Огня уязвимы. Звания: шас’саал, шас’ла, шас’уи, шас’эль, шас’о.</description>
+    <descriptionShort>Представитель касты Огня Тау, обученный координированному дистанционному бою. Другие касты требуют отдельных специализаций.</descriptionShort>
+    <iconPath>Cinder/Tau</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Skin_Blue</li>
+      <li>Hair_BaldOnly</li>
+      <li>Beard_NoBeardOnly</li>
+      <li>MeleeDamage_Weak</li>
+      <li>AptitudeStrong_Shooting</li>
+      <li>AptitudeStrong_Intellectual</li>
+      <li>AptitudePoor_Melee</li>
+      <li>CF_TauGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_KrootGene</defName>
+    <label>пищевая адаптация</label>
+    <description>Обострённый нюх позволяет охотникам незаметно преследовать добычу. Крут — союзный Тау вид хищных гуманоидов. Пищевая адаптация и охота определяют его культуру; управляемая эволюция пока не реализована.</description>
+    <iconPath>Cinder/Kroot</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <HuntingStealth>.25</HuntingStealth>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Kroot</defName>
+    <label>крут</label>
+    <description>Крут — союзный Тау вид хищных гуманоидов. Пищевая адаптация и охота определяют его культуру; управляемая эволюция пока не реализована. Обострённый нюх позволяет охотникам незаметно преследовать добычу. Звания: птенец, охотник, следопыт, формирователь, старший формирователь.</description>
+    <descriptionShort>Крут — союзный Тау вид хищных гуманоидов. Пищевая адаптация и охота определяют его культуру; управляемая эволюция пока не реализована.</descriptionShort>
+    <iconPath>Cinder/Kroot</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Skin_Green</li>
+      <li>Head_Gaunt</li>
+      <li>Hair_BaldOnly</li>
+      <li>StrongStomach</li>
+      <li>RobustDigestion</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Intellectual</li>
+      <li>CF_KrootGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_EldarGene</defName>
+    <label>руническое зрение</label>
+    <description>Предчувствие опасности помогает быстро менять позицию. Тонкие кости плохо держат удар. Асуриани миров-кораблей обладают высокой реакцией и психическим потенциалом. Дисциплина Путей направляет их долгую жизнь; смена Пути пока не реализована.</description>
+    <iconPath>Cinder/Eldar</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MoveSpeed>1.05</MoveSpeed>
+      <MeleeDodgeChance>0.35</MeleeDodgeChance>
+      <IncomingDamageFactor>0.12</IncomingDamageFactor>
+      <MeleeCooldownFactor>-0.2</MeleeCooldownFactor>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Eldar</defName>
+    <label>асуриани</label>
+    <description>Асуриани миров-кораблей обладают высокой реакцией и психическим потенциалом. Дисциплина Путей направляет их долгую жизнь; смена Пути пока не реализована. Предчувствие опасности помогает быстро менять позицию. Тонкие кости плохо держат удар. Звания: ученик, страж, воин аспекта, экзарх, автарх.</description>
+    <descriptionShort>Асуриани миров-кораблей обладают высокой реакцией и психическим потенциалом. Дисциплина Путей направляет их долгую жизнь; смена Пути пока не реализована.</descriptionShort>
+    <iconPath>Cinder/Eldar</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Body_Thin</li>
+      <li>Ears_Pointed</li>
+      <li>PsychicAbility_Enhanced</li>
+      <li>MoveSpeed_Quick</li>
+      <li>Delicate</li>
+      <li>AptitudeStrong_Artistic</li>
+      <li>Pain_Extra</li>
+      <li>CF_EldarGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_DarkGene</defName>
+    <label>рефлекс мучителя</label>
+    <description>Нервные импульсы проходят быстрее, сокращая паузы между ударами. Друкхари Комморры — ветвь аэльдари, специализирующаяся на стремительных рейдах. Не следует автоматически приписывать им Пути миров-кораблей.</description>
+    <iconPath>Cinder/Dark</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeCooldownFactor>-0.25</MeleeCooldownFactor>
+      <MeleeDodgeChance>0.3</MeleeDodgeChance>
+      <MoveSpeed>0.85</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Dark</defName>
+    <label>друкхари</label>
+    <description>Друкхари Комморры — ветвь аэльдари, специализирующаяся на стремительных рейдах. Не следует автоматически приписывать им Пути миров-кораблей. Нервные импульсы проходят быстрее, сокращая паузы между ударами. Звания: налётчик, кабалит, сибарит, иерарх, архонт.</description>
+    <descriptionShort>Друкхари Комморры — ветвь аэльдари, специализирующаяся на стремительных рейдах. Не следует автоматически приписывать им Пути миров-кораблей.</descriptionShort>
+    <iconPath>Cinder/Dark</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Body_Thin</li>
+      <li>Ears_Pointed</li>
+      <li>Skin_LightGray</li>
+      <li>DarkVision</li>
+      <li>MoveSpeed_Quick</li>
+      <li>Aggression_Aggressive</li>
+      <li>AptitudePoor_Plants</li>
+      <li>CF_DarkGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_MasqueGene</defName>
+    <label>танец паутины</label>
+    <description>Отточенная моторика превращает уклонение в непрерывный танец. Арлекин — последователь Цегораха, мастер акробатики, сценического искусства и боя. Это культурная принадлежность аэльдари.</description>
+    <iconPath>Cinder/Masque</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeDodgeChance>0.42</MeleeDodgeChance>
+      <MoveSpeed>1.1</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Masque</defName>
+    <label>арлекин</label>
+    <description>Арлекин — последователь Цегораха, мастер акробатики, сценического искусства и боя. Это культурная принадлежность аэльдари. Отточенная моторика превращает уклонение в непрерывный танец. Звания: мим, труппер, первый артист, мастер труппы, великий арлекин.</description>
+    <descriptionShort>Арлекин — последователь Цегораха, мастер акробатики, сценического искусства и боя. Это культурная принадлежность аэльдари.</descriptionShort>
+    <iconPath>Cinder/Masque</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Ears_Pointed</li>
+      <li>Body_Thin</li>
+      <li>MoveSpeed_VeryQuick</li>
+      <li>AptitudeStrong_Melee</li>
+      <li>Delicate</li>
+      <li>AptitudePoor_Mining</li>
+      <li>CF_MasqueGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_VotannGene</defName>
+    <label>клоновый узор</label>
+    <description>Развитые мышцы спины позволяют переносить тяжёлые грузы в глубоких шахтах. Родич Лиг Вотанна — представитель клонированных линий с устойчивой физиологией и технологической культурой.</description>
+    <iconPath>Cinder/Votann</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <CarryingCapacity>18</CarryingCapacity>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Votann</defName>
+    <label>родич Вотанна</label>
+    <description>Родич Лиг Вотанна — представитель клонированных линий с устойчивой физиологией и технологической культурой. Развитые мышцы спины позволяют переносить тяжёлые грузы в глубоких шахтах. Звания: рудокоп, воин очага, тейн, кал, верховный кал.</description>
+    <descriptionShort>Родич Лиг Вотанна — представитель клонированных линий с устойчивой физиологией и технологической культурой.</descriptionShort>
+    <iconPath>Cinder/Votann</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Body_Fat</li>
+      <li>DarkVision</li>
+      <li>MoveSpeed_Slow</li>
+      <li>AptitudeStrong_Mining</li>
+      <li>AptitudeStrong_Crafting</li>
+      <li>PsychicAbility_Dull</li>
+      <li>CF_VotannGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_NecronGene</defName>
+    <label>живая сталь</label>
+    <description>Древнее сознание в металлическом корпусе. Не нуждается в пище, сне и воздухе. Некродермис затягивает повреждения, но не восстанавливает утраченные модули. Разрушение энергоядра или матрицы фатально.</description>
+    <iconPath>Cinder/Necron</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <statOffsets>
+      <ArmorRating_Sharp>0.45</ArmorRating_Sharp>
+      <IncomingDamageFactor>-0.35</IncomingDamageFactor>
+      <CarryingCapacity>55</CarryingCapacity>
+      <MoveSpeed>-0.45</MoveSpeed>
+    </statOffsets>
+    <statFactors>
+      <Fertility>0</Fertility>
+      <Flammability>0.25</Flammability>
+    </statFactors>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+    <forcedHeadTypes>
+      <li>CF_NecronHead</li>
+    </forcedHeadTypes>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Necron</defName>
+    <label>некрон</label>
+    <description>Древнее сознание в металлическом корпусе. Не нуждается в пище, сне и воздухе. Некродермис затягивает повреждения, но не восстанавливает утраченные модули. Разрушение энергоядра или матрицы фатально.</description>
+    <descriptionShort>Древнее сознание в металлическом корпусе. Не нуждается в пище, сне и воздухе.</descriptionShort>
+    <iconPath>Cinder/Necron</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>CF_NecronGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_HiveGene</defName>
+    <label>синаптическая связь</label>
+    <description>Синаптические сигналы управляют иммунным ответом. Эта форма приспособлена к автономной жизни. Тиранический биоморф флота-улья, не заражённый человек. Текущий гуманоидный спрайт временный; биомасса, выращивание биоформ и синаптическая сеть ещё не реализованы.</description>
+    <iconPath>Cinder/Hive</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ImmunityGainSpeed>.3</ImmunityGainSpeed>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <CarryingCapacity>35</CarryingCapacity>
+      <NegotiationAbility>-0.35</NegotiationAbility>
+      <MeleeDamageFactor>0.45</MeleeDamageFactor>
+      <IncomingDamageFactor>-0.18</IncomingDamageFactor>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Hive</defName>
+    <label>тиранический биоморф</label>
+    <description>Тиранический биоморф флота-улья, не заражённый человек. Текущий гуманоидный спрайт временный; биомасса, выращивание биоформ и синаптическая сеть ещё не реализованы. Синаптические сигналы управляют иммунным ответом. Эта форма приспособлена к автономной жизни. Звания: гаунт, воин, прайм, тиран, повелитель роя.</description>
+    <descriptionShort>Тиранический биоморф флота-улья, не заражённый человек. Текущий гуманоидный спрайт временный; биомасса, выращивание биоформ и синаптическая сеть ещё не реализованы.</descriptionShort>
+    <iconPath>Cinder/Hive</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Skin_Purple</li>
+      <li>Headbone_CenterHorn</li>
+      <li>Hair_BaldOnly</li>
+      <li>Jaw_Heavy</li>
+      <li>StrongStomach</li>
+      <li>Immunity_Strong</li>
+      <li>WoundHealing_Fast</li>
+      <li>Aggression_Aggressive</li>
+      <li>AptitudeTerrible_Social</li>
+      <li>CF_HiveGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_CultGene</defName>
+    <label>гипноз выводка</label>
+    <description>Ментальное влияние помогает вербовать сторонников в шахтёрских поселениях. Гибрид генокрада — результат заражения и поколений гибридизации. Отличается от настоящей биоформы флота-улья; скрытый культ пока не моделируется.</description>
+    <iconPath>Cinder/Cult</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <NegotiationAbility>.2</NegotiationAbility>
+      <MiningSpeed>0.12</MiningSpeed>
+      <MeleeHitChance>0.04</MeleeHitChance>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Cult</defName>
+    <label>гибрид генокрада</label>
+    <description>Гибрид генокрада — результат заражения и поколений гибридизации. Отличается от настоящей биоформы флота-улья; скрытый культ пока не моделируется. Ментальное влияние помогает вербовать сторонников в шахтёрских поселениях. Звания: новообращённый, неофит, аколит, примус, патриарх.</description>
+    <descriptionShort>Гибрид генокрада — результат заражения и поколений гибридизации. Отличается от настоящей биоформы флота-улья; скрытый культ пока не моделируется.</descriptionShort>
+    <iconPath>Cinder/Cult</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Skin_PaleRed</li>
+      <li>Hair_BaldOnly</li>
+      <li>Brow_Heavy</li>
+      <li>PsychicAbility_Enhanced</li>
+      <li>AptitudeStrong_Mining</li>
+      <li>AptitudePoor_Animals</li>
+      <li>CF_CultGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_ChaosGene</defName>
+    <label>метка Неделимого</label>
+    <description>Искажённое геносемя усиливает координацию в рукопашной. Астартес Чёрного легиона, служащий Хаосу Неделимому. Сохраняет сверхчеловеческую физиологию космодесантника.</description>
+    <iconPath>Cinder/Chaos</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Chaos</defName>
+    <label>еретик Астартес</label>
+    <description>Астартес Чёрного легиона, служащий Хаосу Неделимому. Сохраняет сверхчеловеческую физиологию космодесантника. Искажённое геносемя усиливает координацию в рукопашной. Звания: отступник, легионер, избранный, чемпион, владыка Хаоса.</description>
+    <descriptionShort>Астартес Чёрного легиона, служащий Хаосу Неделимому. Сохраняет сверхчеловеческую физиологию космодесантника.</descriptionShort>
+    <iconPath>Cinder/Chaos</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Eyes_Red</li>
+      <li>Robust</li>
+      <li>Aggression_Aggressive</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Social</li>
+      <li>CF_ChaosGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_KhorneGene</defName>
+    <label>гвозди мясника</label>
+    <description>Боль переходит в ярость. Берсерк пренебрегает дипломатией. Берсерк Пожирателей Миров — Астартес, а не демон Кхорна. Гвозди Мясника относятся к соответствующим воинам, а не всем последователям бога.</description>
+    <iconPath>Cinder/Khorne</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeDamageFactor>1.0</MeleeDamageFactor>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MoveSpeed>0.65</MoveSpeed>
+      <ResearchSpeed>-0.25</ResearchSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Khorne</defName>
+    <label>берсерк Кхорна</label>
+    <description>Берсерк Пожирателей Миров — Астартес, а не демон Кхорна. Гвозди Мясника относятся к соответствующим воинам, а не всем последователям бога. Боль переходит в ярость. Берсерк пренебрегает дипломатией. Звания: кровник, берсерк, палач, чемпион, лорд черепов.</description>
+    <descriptionShort>Берсерк Пожирателей Миров — Астартес, а не демон Кхорна. Гвозди Мясника относятся к соответствующим воинам, а не всем последователям бога.</descriptionShort>
+    <iconPath>Cinder/Khorne</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>MeleeDamage_Strong</li>
+      <li>Aggression_HyperAggressive</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudeTerrible_Social</li>
+      <li>CF_KhorneGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_NurgleGene</defName>
+    <label>дары Нургла</label>
+    <description>Нечувствительные ткани сопротивляются ядам ценой подвижности. Чумной десантник Гвардии Смерти — изменённый дарами Нургла Астартес, не демон. Исключительная стойкость сочетается с меньшей подвижностью.</description>
+    <iconPath>Cinder/Nurgle</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ToxicResistance>1.0</ToxicResistance>
+      <IncomingDamageFactor>-0.48</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>-0.35</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Nurgle</defName>
+    <label>чумной десантник</label>
+    <description>Чумной десантник Гвардии Смерти — изменённый дарами Нургла Астартес, не демон. Исключительная стойкость сочетается с меньшей подвижностью. Нечувствительные ткани сопротивляются ядам ценой подвижности. Звания: носитель, чумной брат, терминатор, чемпион, лорд заразителей.</description>
+    <descriptionShort>Чумной десантник Гвардии Смерти — изменённый дарами Нургла Астартес, не демон. Исключительная стойкость сочетается с меньшей подвижностью.</descriptionShort>
+    <iconPath>Cinder/Nurgle</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Skin_Green</li>
+      <li>Body_Fat</li>
+      <li>MoveSpeed_Slow</li>
+      <li>Robust</li>
+      <li>Immunity_SuperStrong</li>
+      <li>Beauty_Ugly</li>
+      <li>CF_NurgleGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_TzeentchGene</defName>
+    <label>око перемен</label>
+    <description>Жажда тайного знания ускоряет исследования и обостряет психическую чувствительность. Чародей Тысячи Сынов — Астартес, изучающий Варп. Психический потенциал и исследования важнее универсальной устойчивости; собственная магия ещё не реализована.</description>
+    <iconPath>Cinder/Tzeentch</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ResearchSpeed>0.45</ResearchSpeed>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+      <PsychicSensitivity>0.35</PsychicSensitivity>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Tzeentch</defName>
+    <label>чародей Тзинча</label>
+    <description>Чародей Тысячи Сынов — Астартес, изучающий Варп. Психический потенциал и исследования важнее универсальной устойчивости; собственная магия ещё не реализована. Жажда тайного знания ускоряет исследования и обостряет психическую чувствительность. Звания: ученик, заклинатель, колдун, экзальтированный колдун, архимаг.</description>
+    <descriptionShort>Чародей Тысячи Сынов — Астартес, изучающий Варп. Психический потенциал и исследования важнее универсальной устойчивости; собственная магия ещё не реализована.</descriptionShort>
+    <iconPath>Cinder/Tzeentch</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>PsychicAbility_Extreme</li>
+      <li>AptitudeStrong_Intellectual</li>
+      <li>Pain_Extra</li>
+      <li>AptitudePoor_Animals</li>
+      <li>CF_TzeentchGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_SlaaneshGene</defName>
+    <label>абсолютный слух</label>
+    <description>Тонкое восприятие интонаций помогает влиять на окружающих. Боль ощущается острее. Шумовой десантник Детей Императора — Астартес, ищущий предельные ощущения. Не демон Слаанеш.</description>
+    <iconPath>Cinder/Slaanesh</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <SocialImpact>.23</SocialImpact>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.9</MoveSpeed>
+      <MeleeCooldownFactor>-0.25</MeleeCooldownFactor>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Slaanesh</defName>
+    <label>шумовой десантник</label>
+    <description>Шумовой десантник Детей Императора — Астартес, ищущий предельные ощущения. Не демон Слаанеш. Тонкое восприятие интонаций помогает влиять на окружающих. Боль ощущается острее. Звания: искатель, шумовик, виртуоз, чемпион, маэстро.</description>
+    <descriptionShort>Шумовой десантник Детей Императора — Астартес, ищущий предельные ощущения. Не демон Слаанеш.</descriptionShort>
+    <iconPath>Cinder/Slaanesh</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Skin_PaleRed</li>
+      <li>Beauty_Pretty</li>
+      <li>MoveSpeed_Quick</li>
+      <li>Pain_Extra</li>
+      <li>AptitudeStrong_Artistic</li>
+      <li>CF_SlaaneshGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_DaemonGene</defName>
+    <label>варп-плоть</label>
+    <description>Материальная оболочка устойчива к пламени, но резонирует с психическими волнами. Материализованная сущность Варпа. Текущий общий ксенотип временный; отдельные демонические виды, нестабильность и материализация ещё не реализованы.</description>
+    <iconPath>Cinder/Daemon</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeDamageFactor>0.55</MeleeDamageFactor>
+      <IncomingDamageFactor>-0.2</IncomingDamageFactor>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Daemon</defName>
+    <label>демон варпа</label>
+    <description>Материализованная сущность Варпа. Текущий общий ксенотип временный; отдельные демонические виды, нестабильность и материализация ещё не реализованы. Материальная оболочка устойчива к пламени, но резонирует с психическими волнами. Звания: искра, низший демон, вестник, князь, высший демон.</description>
+    <descriptionShort>Материализованная сущность Варпа. Текущий общий ксенотип временный; отдельные демонические виды, нестабильность и материализация ещё не реализованы.</descriptionShort>
+    <iconPath>Cinder/Daemon</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Skin_DeepRed</li>
+      <li>Headbone_MiniHorns</li>
+      <li>Eyes_Red</li>
+      <li>FireResistant</li>
+      <li>FireSpew</li>
+      <li>Aggression_Aggressive</li>
+      <li>AptitudeTerrible_Social</li>
+      <li>CF_DaemonGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_OgrynGene</defName>
+    <label>костный каркас</label>
+    <description>Массивный скелет выдерживает тяжесть штурмового снаряжения. Огрины предпочитают бой накоротке. Огрин — крупный имперский абхуман с огромной физической силой и ограниченной сложной подготовкой.</description>
+    <iconPath>Cinder/Ogryn</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <CarryingCapacity>35</CarryingCapacity>
+      <MeleeDamageFactor>0.45</MeleeDamageFactor>
+      <ResearchSpeed>-0.35</ResearchSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Ogryn</defName>
+    <label>огрин</label>
+    <description>Огрин — крупный имперский абхуман с огромной физической силой и ограниченной сложной подготовкой. Массивный скелет выдерживает тяжесть штурмового снаряжения. Огрины предпочитают бой накоротке. Звания: новобранец, огрин, буллгрин, костолом, костоголовый.</description>
+    <descriptionShort>Огрин — крупный имперский абхуман с огромной физической силой и ограниченной сложной подготовкой.</descriptionShort>
+    <iconPath>Cinder/Ogryn</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Jaw_Heavy</li>
+      <li>Brow_Heavy</li>
+      <li>Robust</li>
+      <li>MeleeDamage_Strong</li>
+      <li>AptitudeTerrible_Intellectual</li>
+      <li>Nearsighted</li>
+      <li>CF_OgrynGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_RatlingGene</defName>
+    <label>зоркий глаз</label>
+    <description>Наблюдатели и повара полка. Хорошо стреляют из засад и избегают открытых схваток. Ратлинг — низкорослый абхуман, известный меткостью и скрытностью.</description>
+    <iconPath>Cinder/Ratling</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ShootingAccuracyPawn>.12</ShootingAccuracyPawn>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Ratling</defName>
+    <label>ратлинг</label>
+    <description>Ратлинг — низкорослый абхуман, известный меткостью и скрытностью. Наблюдатели и повара полка. Хорошо стреляют из засад и избегают открытых схваток. Звания: рекрут, дозорный, стрелок, снайпер, старший следопыт.</description>
+    <descriptionShort>Ратлинг — низкорослый абхуман, известный меткостью и скрытностью.</descriptionShort>
+    <iconPath>Cinder/Ratling</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Body_Thin</li>
+      <li>AptitudeStrong_Shooting</li>
+      <li>AptitudeStrong_Cooking</li>
+      <li>Delicate</li>
+      <li>MeleeDamage_Weak</li>
+      <li>CF_RatlingGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_VespidGene</defName>
+    <label>резонанс хитина</label>
+    <description>Лёгкие пластины панциря вибрируют при движении. Веспиды обгоняют пехоту, но плохо переносят холод. Веспид — крылатый насекомоподобный союзник Тау. Настоящая анатомия и полёт пока не реализованы.</description>
+    <iconPath>Cinder/Vespid</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MoveSpeed>.55</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Vespid</defName>
+    <label>веспид</label>
+    <description>Веспид — крылатый насекомоподобный союзник Тау. Настоящая анатомия и полёт пока не реализованы. Лёгкие пластины панциря вибрируют при движении. Веспиды обгоняют пехоту, но плохо переносят холод. Звания: нимфа, жало, страж роя, вожак, старейшина роя.</description>
+    <descriptionShort>Веспид — крылатый насекомоподобный союзник Тау. Настоящая анатомия и полёт пока не реализованы.</descriptionShort>
+    <iconPath>Cinder/Vespid</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Skin_Blue</li>
+      <li>Hair_BaldOnly</li>
+      <li>FacialRidges</li>
+      <li>MinTemp_SmallIncrease</li>
+      <li>MoveSpeed_Quick</li>
+      <li>AptitudePoor_Social</li>
+      <li>CF_VespidGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_ExoditeGene</defName>
+    <label>родство со зверем</label>
+    <description>Всадники диких миров умеют обращаться с животными и защищают поселения от захватчиков. Экзодит — аэльдари, живущий на мирах девственного типа и сохраняющий связь с природой.</description>
+    <iconPath>Cinder/Exodite</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <AnimalGatherSpeed>.35</AnimalGatherSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Exodite</defName>
+    <label>экзодит</label>
+    <description>Экзодит — аэльдари, живущий на мирах девственного типа и сохраняющий связь с природой. Всадники диких миров умеют обращаться с животными и защищают поселения от захватчиков. Звания: пастух, следопыт, всадник, рыцарь дракона, владыка стада.</description>
+    <descriptionShort>Экзодит — аэльдари, живущий на мирах девственного типа и сохраняющий связь с природой.</descriptionShort>
+    <iconPath>Cinder/Exodite</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Ears_Pointed</li>
+      <li>Body_Thin</li>
+      <li>AnimalWarcall</li>
+      <li>AptitudeStrong_Animals</li>
+      <li>AptitudePoor_Intellectual</li>
+      <li>Delicate</li>
+      <li>CF_ExoditeGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_YnnariGene</defName>
+    <label>шёпот душ</label>
+    <description>Эти аэльдари слышат отголоски памяти павших и быстро учатся. Иннари — движение последователей Иннеада среди аэльдари, а не отдельный биологический вид.</description>
+    <iconPath>Cinder/Ynnari</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <PsychicSensitivity>.24</PsychicSensitivity>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Ynnari</defName>
+    <label>иннари</label>
+    <description>Иннари — движение последователей Иннеада среди аэльдари, а не отдельный биологический вид. Эти аэльдари слышат отголоски памяти павших и быстро учатся. Звания: странник, обращённый, клинок, провидец, эмиссар.</description>
+    <descriptionShort>Иннари — движение последователей Иннеада среди аэльдари, а не отдельный биологический вид.</descriptionShort>
+    <iconPath>Cinder/Ynnari</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Ears_Pointed</li>
+      <li>Body_Thin</li>
+      <li>Learning_Fast</li>
+      <li>PsychicAbility_Enhanced</li>
+      <li>Delicate</li>
+      <li>Pain_Extra</li>
+      <li>CF_YnnariGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_GreyGene</defName>
+    <label>геносемя Титана</label>
+    <description>Психическая подготовка и закалённый разум позволяют охотиться на сущностей варпа. Серый Рыцарь — специально отобранный Астартес-псайкер, обученный противостоянию демонам.</description>
+    <iconPath>Cinder/Grey</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <PsychicSensitivity>.32</PsychicSensitivity>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Grey</defName>
+    <label>серый рыцарь</label>
+    <description>Серый Рыцарь — специально отобранный Астартес-псайкер, обученный противостоянию демонам. Психическая подготовка и закалённый разум позволяют охотиться на сущностей варпа. Звания: неофит, рыцарь, юстикар, брат-капитан, великий магистр.</description>
+    <descriptionShort>Серый Рыцарь — специально отобранный Астартес-псайкер, обученный противостоянию демонам.</descriptionShort>
+    <iconPath>Cinder/Grey</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>PsychicAbility_Enhanced</li>
+      <li>AptitudeStrong_Melee</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudeTerrible_Plants</li>
+      <li>CF_GreyGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_InquisitionGene</defName>
+    <label>мнемокод дознания</label>
+    <description>Подготовленные дознаватели влияют на собеседников и разоблачают культы. Агент Инквизиции — человеческая служебная специализация, а не отдельная раса.</description>
+    <iconPath>Cinder/Inquisition</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <NegotiationAbility>.26</NegotiationAbility>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Inquisition</defName>
+    <label>агент Трона</label>
+    <description>Агент Инквизиции — человеческая служебная специализация, а не отдельная раса. Подготовленные дознаватели влияют на собеседников и разоблачают культы. Звания: осведомитель, аколит, дознаватель, инквизитор, лорд-инквизитор.</description>
+    <descriptionShort>Агент Инквизиции — человеческая служебная специализация, а не отдельная раса.</descriptionShort>
+    <iconPath>Cinder/Inquisition</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>AptitudeStrong_Social</li>
+      <li>AptitudeStrong_Intellectual</li>
+      <li>AptitudePoor_Plants</li>
+      <li>Pain_Extra</li>
+      <li>CF_InquisitionGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_KnightGene</defName>
+    <label>связь с троном</label>
+    <description>Нейросвязь с командным троном прививает понимание механизмов. Здесь пилоты сражаются пешими. Пилот имперского рыцаря — человек, связанный с Троном Механикум. Управляемый рыцарь пока не реализован.</description>
+    <iconPath>Cinder/Knight</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ShootingAccuracyPawn>.06</ShootingAccuracyPawn>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Knight</defName>
+    <label>рыцарь-пилот</label>
+    <description>Пилот имперского рыцаря — человек, связанный с Троном Механикум. Управляемый рыцарь пока не реализован. Нейросвязь с командным троном прививает понимание механизмов. Здесь пилоты сражаются пешими. Звания: оруженосец, пилот, рыцарь, барон, сенешаль.</description>
+    <descriptionShort>Пилот имперского рыцаря — человек, связанный с Троном Механикум. Управляемый рыцарь пока не реализован.</descriptionShort>
+    <iconPath>Cinder/Knight</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>AptitudeStrong_Shooting</li>
+      <li>PsychicAbility_Dull</li>
+      <li>AptitudePoor_Mining</li>
+      <li>CF_KnightGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_WordGene</defName>
+    <label>геносемя Лоргара</label>
+    <description>Проповеди тёмных апостолов подчиняют чужую волю. Астартес Несущих Слово, связанный с культом Хаоса и линией Лоргара.</description>
+    <iconPath>Cinder/Word</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <SocialImpact>.3</SocialImpact>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Word</defName>
+    <label>несущий слово</label>
+    <description>Астартес Несущих Слово, связанный с культом Хаоса и линией Лоргара. Проповеди тёмных апостолов подчиняют чужую волю. Звания: прозелит, легионер, икононосец, первый послушник, тёмный апостол.</description>
+    <descriptionShort>Астартес Несущих Слово, связанный с культом Хаоса и линией Лоргара.</descriptionShort>
+    <iconPath>Cinder/Word</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Eyes_Red</li>
+      <li>AptitudeStrong_Social</li>
+      <li>Pain_Reduced</li>
+      <li>Aggression_Aggressive</li>
+      <li>CF_WordGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_NightGene</defName>
+    <label>геносемя Кёрза</label>
+    <description>Воины Нострамо предпочитают темноту и внезапную атаку. Астартес Повелителей Ночи линии Кёрза, применяющий террор и скрытные атаки.</description>
+    <iconPath>Cinder/Night</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <HuntingStealth>0.32</HuntingStealth>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Night</defName>
+    <label>повелитель ночи</label>
+    <description>Астартес Повелителей Ночи линии Кёрза, применяющий террор и скрытные атаки. Воины Нострамо предпочитают темноту и внезапную атаку. Звания: новик, легионер, раптор, коготь, владыка ночи.</description>
+    <descriptionShort>Астартес Повелителей Ночи линии Кёрза, применяющий террор и скрытные атаки.</descriptionShort>
+    <iconPath>Cinder/Night</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Skin_SheerWhite</li>
+      <li>DarkVision</li>
+      <li>MoveSpeed_Quick</li>
+      <li>UVSensitivity_Mild</li>
+      <li>Aggression_Aggressive</li>
+      <li>CF_NightGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_WarriorGene</defName>
+    <label>геносемя Пертурабо</label>
+    <description>Осадные специалисты быстро возводят полевые укрепления. Астартес Железных Воинов линии Пертурабо, специалист осадной войны.</description>
+    <iconPath>Cinder/Warrior</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ConstructionSpeed>.3</ConstructionSpeed>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Warrior</defName>
+    <label>железный воин</label>
+    <description>Астартес Железных Воинов линии Пертурабо, специалист осадной войны. Осадные специалисты быстро возводят полевые укрепления. Звания: новобранец, осадник, разрушитель, кузнец войны, железный владыка.</description>
+    <descriptionShort>Астартес Железных Воинов линии Пертурабо, специалист осадной войны.</descriptionShort>
+    <iconPath>Cinder/Warrior</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>AptitudeStrong_Construction</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>Mood_Pessimist</li>
+      <li>CF_WarriorGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_AlphaGene</defName>
+    <label>геносемя Альфария</label>
+    <description>Внедрённые агенты используют двойные личности и связи с контрабандистами. Астартес Альфа-Легиона, использующий скрытность, дезинформацию и проникновение.</description>
+    <iconPath>Cinder/Alpha</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <TradePriceImprovement>.08</TradePriceImprovement>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Alpha</defName>
+    <label>легионер Альфа</label>
+    <description>Астартес Альфа-Легиона, использующий скрытность, дезинформацию и проникновение. Внедрённые агенты используют двойные личности и связи с контрабандистами. Звания: агент, оперативник, легионер, диверсант, глава ячейки.</description>
+    <descriptionShort>Астартес Альфа-Легиона, использующий скрытность, дезинформацию и проникновение.</descriptionShort>
+    <iconPath>Cinder/Alpha</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>AptitudeStrong_Social</li>
+      <li>AptitudeStrong_Shooting</li>
+      <li>Hair_BaldOnly</li>
+      <li>AptitudePoor_Mining</li>
+      <li>CF_AlphaGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_BeastGene</defName>
+    <label>звериная ярость</label>
+    <description>Рогатые мутанты берут врага натиском и легко переживают лишения. Зверолюд — мутировавший гуманоид, не обязательно последователь Хаоса.</description>
+    <iconPath>Cinder/Beast</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeHitChance>.12</MeleeHitChance>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Beast</defName>
+    <label>зверолюд</label>
+    <description>Зверолюд — мутировавший гуманоид, не обязательно последователь Хаоса. Рогатые мутанты берут врага натиском и легко переживают лишения. Звания: изгой, гончий, гор, чемпион, вожак стада.</description>
+    <descriptionShort>Зверолюд — мутировавший гуманоид, не обязательно последователь Хаоса.</descriptionShort>
+    <iconPath>Cinder/Beast</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Headbone_MiniHorns</li>
+      <li>Jaw_Heavy</li>
+      <li>VoiceRoar</li>
+      <li>StrongStomach</li>
+      <li>MeleeDamage_Strong</li>
+      <li>Aggression_Aggressive</li>
+      <li>AptitudePoor_Intellectual</li>
+      <li>CF_BeastGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_HrudGene</defName>
+    <label>энтропийная оболочка</label>
+    <description>Искажённое время вокруг тела смягчает удары. Хруды селятся в тёмных тоннелях. Хруд — чужеродный вид, связанный с энтропийными эффектами; полноценная механика старения пока отсутствует.</description>
+    <iconPath>Cinder/Hrud</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <IncomingDamageFactor>-.12</IncomingDamageFactor>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Hrud</defName>
+    <label>хруд</label>
+    <description>Хруд — чужеродный вид, связанный с энтропийными эффектами; полноценная механика старения пока отсутствует. Искажённое время вокруг тела смягчает удары. Хруды селятся в тёмных тоннелях. Звания: бродяга, сборщик, сталкер, хранитель, патриарх миграции.</description>
+    <descriptionShort>Хруд — чужеродный вид, связанный с энтропийными эффектами; полноценная механика старения пока отсутствует.</descriptionShort>
+    <iconPath>Cinder/Hrud</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Skin_SlateGray</li>
+      <li>Body_Thin</li>
+      <li>DarkVision</li>
+      <li>CaveDweller</li>
+      <li>UVSensitivity_Intense</li>
+      <li>AptitudeStrong_Mining</li>
+      <li>CF_HrudGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_AngelsGene</defName>
+    <label>геносемя Сангвиния</label>
+    <description>Орден «Кровавые Ангелы». Линия примарха Сангвиния меняет боевые и трудовые качества носителя. Астартес ордена «Кровавые Ангелы», линия примарха Сангвиния. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/Angels</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Angels</defName>
+    <label>Астартес: Кровавые Ангелы</label>
+    <description>Астартес ордена «Кровавые Ангелы», линия примарха Сангвиния. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Кровавые Ангелы». Линия примарха Сангвиния меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан.</description>
+    <descriptionShort>Астартес ордена «Кровавые Ангелы», линия примарха Сангвиния. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</descriptionShort>
+    <iconPath>Cinder/Angels</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>Aggression_Aggressive</li>
+      <li>Beauty_Pretty</li>
+      <li>CF_AngelsGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_WolvesGene</defName>
+    <label>геносемя Русса</label>
+    <description>Орден «Космические Волки». Линия примарха Русса меняет боевые и трудовые качества носителя. Астартес ордена «Космические Волки», линия примарха Русса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/Wolves</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <HuntingStealth>.22</HuntingStealth>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Wolves</defName>
+    <label>Астартес: Космические Волки</label>
+    <description>Астартес ордена «Космические Волки», линия примарха Русса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Космические Волки». Линия примарха Русса меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан.</description>
+    <descriptionShort>Астартес ордена «Космические Волки», линия примарха Русса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</descriptionShort>
+    <iconPath>Cinder/Wolves</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>MinTemp_SmallDecrease</li>
+      <li>AptitudeStrong_Melee</li>
+      <li>CF_WolvesGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_FistsGene</defName>
+    <label>геносемя Дорна</label>
+    <description>Орден «Имперские Кулаки». Линия примарха Дорна меняет боевые и трудовые качества носителя. Астартес ордена «Имперские Кулаки», линия примарха Дорна. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/Fists</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ConstructionSpeed>.28</ConstructionSpeed>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Fists</defName>
+    <label>Астартес: Имперские Кулаки</label>
+    <description>Астартес ордена «Имперские Кулаки», линия примарха Дорна. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Имперские Кулаки». Линия примарха Дорна меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан.</description>
+    <descriptionShort>Астартес ордена «Имперские Кулаки», линия примарха Дорна. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</descriptionShort>
+    <iconPath>Cinder/Fists</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>AptitudeStrong_Construction</li>
+      <li>CF_FistsGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_SalamandersGene</defName>
+    <label>геносемя Вулкана</label>
+    <description>Орден «Саламандры». Линия примарха Вулкана меняет боевые и трудовые качества носителя. Астартес ордена «Саламандры», линия примарха Вулкана. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/Salamanders</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <GeneralLaborSpeed>.15</GeneralLaborSpeed>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Salamanders</defName>
+    <label>Астартес: Саламандры</label>
+    <description>Астартес ордена «Саламандры», линия примарха Вулкана. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Саламандры». Линия примарха Вулкана меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан.</description>
+    <descriptionShort>Астартес ордена «Саламандры», линия примарха Вулкана. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</descriptionShort>
+    <iconPath>Cinder/Salamanders</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>Skin_InkBlack</li>
+      <li>Eyes_Red</li>
+      <li>FireResistant</li>
+      <li>CF_SalamandersGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_RavenGene</defName>
+    <label>геносемя Коракса</label>
+    <description>Орден «Гвардия Ворона». Линия примарха Коракса меняет боевые и трудовые качества носителя. Астартес ордена «Гвардия Ворона», линия примарха Коракса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/Raven</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Raven</defName>
+    <label>Астартес: Гвардия Ворона</label>
+    <description>Астартес ордена «Гвардия Ворона», линия примарха Коракса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Гвардия Ворона». Линия примарха Коракса меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан.</description>
+    <descriptionShort>Астартес ордена «Гвардия Ворона», линия примарха Коракса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</descriptionShort>
+    <iconPath>Cinder/Raven</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>Skin_SheerWhite</li>
+      <li>DarkVision</li>
+      <li>CF_RavenGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_IronGene</defName>
+    <label>геносемя Мануса</label>
+    <description>Орден «Железные Руки». Линия примарха Мануса меняет боевые и трудовые качества носителя. Астартес ордена «Железные Руки», линия примарха Мануса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/Iron</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ArmorRating_Sharp>.13</ArmorRating_Sharp>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Iron</defName>
+    <label>Астартес: Железные Руки</label>
+    <description>Астартес ордена «Железные Руки», линия примарха Мануса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Железные Руки». Линия примарха Мануса меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан.</description>
+    <descriptionShort>Астартес ордена «Железные Руки», линия примарха Мануса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</descriptionShort>
+    <iconPath>Cinder/Iron</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>AptitudeStrong_Crafting</li>
+      <li>PsychicAbility_Dull</li>
+      <li>CF_IronGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_ScarsGene</defName>
+    <label>геносемя Джагатая</label>
+    <description>Орден «Белые Шрамы». Линия примарха Джагатая меняет боевые и трудовые качества носителя. Астартес ордена «Белые Шрамы», линия примарха Джагатая. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/Scars</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MoveSpeed>0.65</MoveSpeed>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Scars</defName>
+    <label>Астартес: Белые Шрамы</label>
+    <description>Астартес ордена «Белые Шрамы», линия примарха Джагатая. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Белые Шрамы». Линия примарха Джагатая меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан.</description>
+    <descriptionShort>Астартес ордена «Белые Шрамы», линия примарха Джагатая. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</descriptionShort>
+    <iconPath>Cinder/Scars</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>MoveSpeed_Quick</li>
+      <li>AptitudePoor_Mining</li>
+      <li>CF_ScarsGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_FirstGene</defName>
+    <label>геносемя Льва</label>
+    <description>Орден «Тёмные Ангелы». Линия примарха Льва меняет боевые и трудовые качества носителя. Астартес ордена «Тёмные Ангелы», линия примарха Льва. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/First</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <AimingDelayFactor>-.13</AimingDelayFactor>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_First</defName>
+    <label>Астартес: Тёмные Ангелы</label>
+    <description>Астартес ордена «Тёмные Ангелы», линия примарха Льва. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Тёмные Ангелы». Линия примарха Льва меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан.</description>
+    <descriptionShort>Астартес ордена «Тёмные Ангелы», линия примарха Льва. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</descriptionShort>
+    <iconPath>Cinder/First</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>AptitudeStrong_Intellectual</li>
+      <li>CF_FirstGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_PrimarisGene</defName>
+    <label>геносемя Жиллимана (Примарис)</label>
+    <description>Астартес линии Жиллимана с дополнительными органами Примарис. Пока органы представлены характеристиками, без отдельных имплантов.</description>
+    <iconPath>Cinder/Primaris014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <SocialImpact>.18</SocialImpact>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Primaris</defName>
+    <label>ультрамарин-примарис</label>
+    <description>Астартес линии Жиллимана с дополнительными органами Примарис. Пока органы представлены характеристиками, без отдельных имплантов.</description>
+    <descriptionShort>Астартес линии Жиллимана с дополнительными органами Примарис. Пока органы представлены характеристиками, без отдельных имплантов.</descriptionShort>
+    <iconPath>Cinder/Primaris014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudeStrong_Shooting</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>CF_PrimarisGene</li>
+      <li>CF_PrimarisOrgans</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_RubricGene</defName>
+    <label>прах в доспехе</label>
+    <description>Душа Астартес заключена в доспехе. В этой версии используется человеческое тело и обычные потребности; управление чародеем ещё не реализовано.</description>
+    <iconPath>Cinder/Rubric014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <IncomingDamageFactor>-0.35</IncomingDamageFactor>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MoveSpeed>-0.35</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_Rubric</defName>
+    <label>рубрика Тысячи Сынов</label>
+    <description>Душа Астартес заключена в доспехе. В этой версии используется человеческое тело и обычные потребности; управление чародеем ещё не реализовано.</description>
+    <descriptionShort>Душа Астартес заключена в доспехе. В этой версии используется человеческое тело и обычные потребности; управление чародеем ещё не реализовано.</descriptionShort>
+    <iconPath>Cinder/Rubric014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>AptitudePoor_Animals</li>
+      <li>CF_RubricGene</li>
+      <li>PsychicAbility_Deaf</li>
+      <li>AptitudeTerrible_Intellectual</li>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_TauEarthGene</defName>
+    <label>инженерная подготовка</label>
+    <description>Инженеры и производственники Империи Тау.</description>
+    <iconPath>Cinder/TauEarth014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <GeneralLaborSpeed>0.18</GeneralLaborSpeed>
+      <ResearchSpeed>0.15</ResearchSpeed>
+      <ConstructionSpeed>0.2</ConstructionSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_TauEarth</defName>
+    <label>тау касты Земли</label>
+    <description>Инженеры и производственники Империи Тау.</description>
+    <descriptionShort>Инженеры и производственники Империи Тау.</descriptionShort>
+    <iconPath>Cinder/TauEarth014</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Skin_Blue</li>
+      <li>Hair_BaldOnly</li>
+      <li>Beard_NoBeardOnly</li>
+      <li>MeleeDamage_Weak</li>
+      <li>AptitudePoor_Melee</li>
+      <li>CF_TauEarthGene</li>
+      <li>AptitudeStrong_Crafting</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_TauAirGene</defName>
+    <label>лётная подготовка</label>
+    <description>Пилоты авиации и космических кораблей. Управляемая техника пока не реализована.</description>
+    <iconPath>Cinder/TauAir014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MoveSpeed>0.15</MoveSpeed>
+      <MeleeHitChance>-0.15</MeleeHitChance>
+      <CarryingCapacity>-10</CarryingCapacity>
+      <MeleeDodgeChance>0.08</MeleeDodgeChance>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_TauAir</defName>
+    <label>тау касты Воздуха</label>
+    <description>Пилоты авиации и космических кораблей. Управляемая техника пока не реализована.</description>
+    <descriptionShort>Пилоты авиации и космических кораблей. Управляемая техника пока не реализована.</descriptionShort>
+    <iconPath>Cinder/TauAir014</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Skin_Blue</li>
+      <li>Hair_BaldOnly</li>
+      <li>Beard_NoBeardOnly</li>
+      <li>MeleeDamage_Weak</li>
+      <li>AptitudePoor_Melee</li>
+      <li>CF_TauAirGene</li>
+      <li>Body_Thin</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_TauWaterGene</defName>
+    <label>дипломатическая подготовка</label>
+    <description>Дипломаты, торговцы и посредники Империи Тау.</description>
+    <iconPath>Cinder/TauWater014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <NegotiationAbility>0.25</NegotiationAbility>
+      <SocialImpact>0.2</SocialImpact>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_TauWater</defName>
+    <label>тау касты Воды</label>
+    <description>Дипломаты, торговцы и посредники Империи Тау.</description>
+    <descriptionShort>Дипломаты, торговцы и посредники Империи Тау.</descriptionShort>
+    <iconPath>Cinder/TauWater014</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Skin_Blue</li>
+      <li>Hair_BaldOnly</li>
+      <li>Beard_NoBeardOnly</li>
+      <li>MeleeDamage_Weak</li>
+      <li>AptitudePoor_Melee</li>
+      <li>CF_TauWaterGene</li>
+      <li>AptitudeStrong_Social</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_TauEtherealGene</defName>
+    <label>авторитет эфирного</label>
+    <description>Руководитель общества Тау. Ауры командования пока не реализованы.</description>
+    <iconPath>Cinder/TauEthereal014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <SocialImpact>0.3</SocialImpact>
+      <NegotiationAbility>0.15</NegotiationAbility>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_TauEthereal</defName>
+    <label>эфирный тау</label>
+    <description>Руководитель общества Тау. Ауры командования пока не реализованы.</description>
+    <descriptionShort>Руководитель общества Тау. Ауры командования пока не реализованы.</descriptionShort>
+    <iconPath>Cinder/TauEthereal014</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>Skin_Blue</li>
+      <li>Hair_BaldOnly</li>
+      <li>Beard_NoBeardOnly</li>
+      <li>MeleeDamage_Weak</li>
+      <li>AptitudePoor_Melee</li>
+      <li>CF_TauEtherealGene</li>
+      <li>AptitudeStrong_Social</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_GueVesaGene</defName>
+    <label>подготовка вспомогательных войск</label>
+    <description>Человек на службе Империи Тау, не биологическая каста тау.</description>
+    <iconPath>Cinder/Guard</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ShootingAccuracyPawn>0.06</ShootingAccuracyPawn>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_GueVesa</defName>
+    <label>гувеса</label>
+    <description>Человек на службе Империи Тау, не биологическая каста тау.</description>
+    <descriptionShort>Человек на службе Империи Тау, не биологическая каста тау.</descriptionShort>
+    <iconPath>Cinder/Guard</iconPath>
+    <inheritable>true</inheritable>
+    <genes>
+      <li>AptitudeStrong_Shooting</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>CF_GueVesaGene</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_DaemonKhorneGene</defName>
+    <label>кровавая сущность</label>
+    <description>Воплощение ярости Кхорна, без Гвоздей Мясника. Пока используется человеческая анатомия; уникальные способности не реализованы.</description>
+    <iconPath>Cinder/DaemonKhorne014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeDamageFactor>0.8</MeleeDamageFactor>
+      <MeleeHitChance>0.2</MeleeHitChance>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_DaemonKhorne</defName>
+    <label>демон Кхорна</label>
+    <description>Воплощение ярости Кхорна, без Гвоздей Мясника. Пока используется человеческая анатомия; уникальные способности не реализованы.</description>
+    <descriptionShort>Воплощение ярости Кхорна, без Гвоздей Мясника. Пока используется человеческая анатомия; уникальные способности не реализованы.</descriptionShort>
+    <iconPath>Cinder/DaemonKhorne014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Skin_DeepRed</li>
+      <li>Headbone_MiniHorns</li>
+      <li>Eyes_Red</li>
+      <li>FireResistant</li>
+      <li>Aggression_Aggressive</li>
+      <li>AptitudeTerrible_Social</li>
+      <li>CF_DaemonKhorneGene</li>
+      <li>PsychicAbility_Deaf</li>
+      <li>Pain_Reduced</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_DaemonNurgleGene</defName>
+    <label>плоть разложения</label>
+    <description>Демон разложения и болезней. Пока используется человеческая анатомия; уникальные способности не реализованы.</description>
+    <iconPath>Cinder/DaemonNurgle014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <IncomingDamageFactor>-0.35</IncomingDamageFactor>
+      <ToxicResistance>1</ToxicResistance>
+      <MoveSpeed>-0.4</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_DaemonNurgle</defName>
+    <label>демон Нургла</label>
+    <description>Демон разложения и болезней. Пока используется человеческая анатомия; уникальные способности не реализованы.</description>
+    <descriptionShort>Демон разложения и болезней. Пока используется человеческая анатомия; уникальные способности не реализованы.</descriptionShort>
+    <iconPath>Cinder/DaemonNurgle014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Headbone_MiniHorns</li>
+      <li>Eyes_Red</li>
+      <li>AptitudeTerrible_Social</li>
+      <li>CF_DaemonNurgleGene</li>
+      <li>Skin_Green</li>
+      <li>Body_Fat</li>
+      <li>Immunity_SuperStrong</li>
+      <li>Pain_Reduced</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_DaemonTzeentchGene</defName>
+    <label>сущность перемен</label>
+    <description>Варп-сущность перемен и колдовства. Пока используется человеческая анатомия; уникальные способности не реализованы.</description>
+    <iconPath>Cinder/DaemonTzeentch014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <PsychicSensitivity>0.35</PsychicSensitivity>
+      <ResearchSpeed>0.2</ResearchSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_DaemonTzeentch</defName>
+    <label>демон Тзинча</label>
+    <description>Варп-сущность перемен и колдовства. Пока используется человеческая анатомия; уникальные способности не реализованы.</description>
+    <descriptionShort>Варп-сущность перемен и колдовства. Пока используется человеческая анатомия; уникальные способности не реализованы.</descriptionShort>
+    <iconPath>Cinder/DaemonTzeentch014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Headbone_MiniHorns</li>
+      <li>Eyes_Red</li>
+      <li>FireResistant</li>
+      <li>FireSpew</li>
+      <li>CF_DaemonTzeentchGene</li>
+      <li>Skin_Blue</li>
+      <li>PsychicAbility_Extreme</li>
+      <li>AptitudeStrong_Intellectual</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_DaemonSlaaneshGene</defName>
+    <label>сущность совершенства</label>
+    <description>Варп-сущность скорости и одержимости. Пока используется человеческая анатомия; уникальные способности не реализованы.</description>
+    <iconPath>Cinder/DaemonSlaanesh014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MoveSpeed>0.8</MoveSpeed>
+      <MeleeDodgeChance>0.25</MeleeDodgeChance>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_DaemonSlaanesh</defName>
+    <label>демон Слаанеш</label>
+    <description>Варп-сущность скорости и одержимости. Пока используется человеческая анатомия; уникальные способности не реализованы.</description>
+    <descriptionShort>Варп-сущность скорости и одержимости. Пока используется человеческая анатомия; уникальные способности не реализованы.</descriptionShort>
+    <iconPath>Cinder/DaemonSlaanesh014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Headbone_MiniHorns</li>
+      <li>Eyes_Red</li>
+      <li>CF_DaemonSlaaneshGene</li>
+      <li>Skin_Purple</li>
+      <li>Body_Thin</li>
+      <li>Beauty_Pretty</li>
+      <li>MoveSpeed_Quick</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_PrimarisOrgans</defName>
+    <label>органы Примарис</label>
+    <description>Дополнительная физиология Примарис: сухожильные спирали, Магнификат и Белизариева печь. Пока представлены только характеристиками.</description>
+    <iconPath>Cinder/Primaris014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <CarryingCapacity>20</CarryingCapacity>
+      <IncomingDamageFactor>-0.06</IncomingDamageFactor>
+      <MeleeDamageFactor>0.2</MeleeDamageFactor>
+      <MeleeHitChance>0.04</MeleeHitChance>
+      <MeleeDodgeChance>0.05</MeleeDodgeChance>
+      <MoveSpeed>0.15</MoveSpeed>
+    </statOffsets>
+  </GeneDef>
+  <GeneDef>
+    <defName>CF_AngelsPrimarisGene</defName>
+    <label>геносемя Сангвиния — Примарис</label>
+    <description>Орден «Кровавые Ангелы». Линия примарха Сангвиния меняет боевые и трудовые качества носителя. Астартес ордена «Кровавые Ангелы», линия примарха Сангвиния. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/AngelsPrimaris014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_AngelsPrimaris</defName>
+    <label>Астартес: Кровавые Ангелы — Примарис</label>
+    <description>Астартес ордена «Кровавые Ангелы», линия примарха Сангвиния. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Кровавые Ангелы». Линия примарха Сангвиния меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан. Дополнительные органы Примарис пока представлены характеристиками.</description>
+    <descriptionShort>Астартес ордена «Кровавые Ангелы», линия примарха Сангвиния. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Дополнительные органы Примарис пока представлены характеристиками.</descriptionShort>
+    <iconPath>Cinder/AngelsPrimaris014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>Aggression_Aggressive</li>
+      <li>Beauty_Pretty</li>
+      <li>CF_AngelsPrimarisGene</li>
+      <li>CF_PrimarisOrgans</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_WolvesPrimarisGene</defName>
+    <label>геносемя Русса — Примарис</label>
+    <description>Орден «Космические Волки». Линия примарха Русса меняет боевые и трудовые качества носителя. Астартес ордена «Космические Волки», линия примарха Русса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/WolvesPrimaris014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <HuntingStealth>.22</HuntingStealth>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_WolvesPrimaris</defName>
+    <label>Астартес: Космические Волки — Примарис</label>
+    <description>Астартес ордена «Космические Волки», линия примарха Русса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Космические Волки». Линия примарха Русса меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан. Дополнительные органы Примарис пока представлены характеристиками.</description>
+    <descriptionShort>Астартес ордена «Космические Волки», линия примарха Русса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Дополнительные органы Примарис пока представлены характеристиками.</descriptionShort>
+    <iconPath>Cinder/WolvesPrimaris014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>MinTemp_SmallDecrease</li>
+      <li>AptitudeStrong_Melee</li>
+      <li>CF_WolvesPrimarisGene</li>
+      <li>CF_PrimarisOrgans</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_FistsPrimarisGene</defName>
+    <label>геносемя Дорна — Примарис</label>
+    <description>Орден «Имперские Кулаки». Линия примарха Дорна меняет боевые и трудовые качества носителя. Астартес ордена «Имперские Кулаки», линия примарха Дорна. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/FistsPrimaris014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ConstructionSpeed>.28</ConstructionSpeed>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_FistsPrimaris</defName>
+    <label>Астартес: Имперские Кулаки — Примарис</label>
+    <description>Астартес ордена «Имперские Кулаки», линия примарха Дорна. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Имперские Кулаки». Линия примарха Дорна меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан. Дополнительные органы Примарис пока представлены характеристиками.</description>
+    <descriptionShort>Астартес ордена «Имперские Кулаки», линия примарха Дорна. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Дополнительные органы Примарис пока представлены характеристиками.</descriptionShort>
+    <iconPath>Cinder/FistsPrimaris014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>AptitudeStrong_Construction</li>
+      <li>CF_FistsPrimarisGene</li>
+      <li>CF_PrimarisOrgans</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_SalamandersPrimarisGene</defName>
+    <label>геносемя Вулкана — Примарис</label>
+    <description>Орден «Саламандры». Линия примарха Вулкана меняет боевые и трудовые качества носителя. Астартес ордена «Саламандры», линия примарха Вулкана. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/SalamandersPrimaris014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <GeneralLaborSpeed>.15</GeneralLaborSpeed>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_SalamandersPrimaris</defName>
+    <label>Астартес: Саламандры — Примарис</label>
+    <description>Астартес ордена «Саламандры», линия примарха Вулкана. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Саламандры». Линия примарха Вулкана меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан. Дополнительные органы Примарис пока представлены характеристиками.</description>
+    <descriptionShort>Астартес ордена «Саламандры», линия примарха Вулкана. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Дополнительные органы Примарис пока представлены характеристиками.</descriptionShort>
+    <iconPath>Cinder/SalamandersPrimaris014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>Skin_InkBlack</li>
+      <li>Eyes_Red</li>
+      <li>FireResistant</li>
+      <li>CF_SalamandersPrimarisGene</li>
+      <li>CF_PrimarisOrgans</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_RavenPrimarisGene</defName>
+    <label>геносемя Коракса — Примарис</label>
+    <description>Орден «Гвардия Ворона». Линия примарха Коракса меняет боевые и трудовые качества носителя. Астартес ордена «Гвардия Ворона», линия примарха Коракса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/RavenPrimaris014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_RavenPrimaris</defName>
+    <label>Астартес: Гвардия Ворона — Примарис</label>
+    <description>Астартес ордена «Гвардия Ворона», линия примарха Коракса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Гвардия Ворона». Линия примарха Коракса меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан. Дополнительные органы Примарис пока представлены характеристиками.</description>
+    <descriptionShort>Астартес ордена «Гвардия Ворона», линия примарха Коракса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Дополнительные органы Примарис пока представлены характеристиками.</descriptionShort>
+    <iconPath>Cinder/RavenPrimaris014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>Skin_SheerWhite</li>
+      <li>DarkVision</li>
+      <li>CF_RavenPrimarisGene</li>
+      <li>CF_PrimarisOrgans</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_IronPrimarisGene</defName>
+    <label>геносемя Мануса — Примарис</label>
+    <description>Орден «Железные Руки». Линия примарха Мануса меняет боевые и трудовые качества носителя. Астартес ордена «Железные Руки», линия примарха Мануса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/IronPrimaris014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <ArmorRating_Sharp>.13</ArmorRating_Sharp>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_IronPrimaris</defName>
+    <label>Астартес: Железные Руки — Примарис</label>
+    <description>Астартес ордена «Железные Руки», линия примарха Мануса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Железные Руки». Линия примарха Мануса меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан. Дополнительные органы Примарис пока представлены характеристиками.</description>
+    <descriptionShort>Астартес ордена «Железные Руки», линия примарха Мануса. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Дополнительные органы Примарис пока представлены характеристиками.</descriptionShort>
+    <iconPath>Cinder/IronPrimaris014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>AptitudeStrong_Crafting</li>
+      <li>PsychicAbility_Dull</li>
+      <li>CF_IronPrimarisGene</li>
+      <li>CF_PrimarisOrgans</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_ScarsPrimarisGene</defName>
+    <label>геносемя Джагатая — Примарис</label>
+    <description>Орден «Белые Шрамы». Линия примарха Джагатая меняет боевые и трудовые качества носителя. Астартес ордена «Белые Шрамы», линия примарха Джагатая. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/ScarsPrimaris014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <MoveSpeed>0.65</MoveSpeed>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_ScarsPrimaris</defName>
+    <label>Астартес: Белые Шрамы — Примарис</label>
+    <description>Астартес ордена «Белые Шрамы», линия примарха Джагатая. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Белые Шрамы». Линия примарха Джагатая меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан. Дополнительные органы Примарис пока представлены характеристиками.</description>
+    <descriptionShort>Астартес ордена «Белые Шрамы», линия примарха Джагатая. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Дополнительные органы Примарис пока представлены характеристиками.</descriptionShort>
+    <iconPath>Cinder/ScarsPrimaris014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>MoveSpeed_Quick</li>
+      <li>AptitudePoor_Mining</li>
+      <li>CF_ScarsPrimarisGene</li>
+      <li>CF_PrimarisOrgans</li>
+    </genes>
+  </XenotypeDef>
+  <GeneDef>
+    <defName>CF_FirstPrimarisGene</defName>
+    <label>геносемя Льва — Примарис</label>
+    <description>Орден «Тёмные Ангелы». Линия примарха Льва меняет боевые и трудовые качества носителя. Астартес ордена «Тёмные Ангелы», линия примарха Льва. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации.</description>
+    <iconPath>Cinder/FirstPrimaris014Gene</iconPath>
+    <displayCategory>ResistanceAndWeakness</displayCategory>
+    <biostatCpx>2</biostatCpx>
+    <biostatMet>-1</biostatMet>
+    <statOffsets>
+      <AimingDelayFactor>-.13</AimingDelayFactor>
+      <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+      <CarryingCapacity>65</CarryingCapacity>
+      <MeleeHitChance>0.2</MeleeHitChance>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeDamageFactor>0.65</MeleeDamageFactor>
+      <MoveSpeed>0.65</MoveSpeed>
+    </statOffsets>
+    <exclusionTags>
+      <li>CF_Lineage</li>
+    </exclusionTags>
+  </GeneDef>
+  <XenotypeDef>
+    <defName>CF_FirstPrimaris</defName>
+    <label>Астартес: Тёмные Ангелы — Примарис</label>
+    <description>Астартес ордена «Тёмные Ангелы», линия примарха Льва. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Орден «Тёмные Ангелы». Линия примарха Льва меняет боевые и трудовые качества носителя. Звания: неофит, боевой брат, сержант, ветеран, капитан. Дополнительные органы Примарис пока представлены характеристиками.</description>
+    <descriptionShort>Астартес ордена «Тёмные Ангелы», линия примарха Льва. Сверхчеловеческая физиология сочетается с особой доктриной ордена; отдельные органы и уникальные активные механики требуют дальнейшей реализации. Дополнительные органы Примарис пока представлены характеристиками.</descriptionShort>
+    <iconPath>Cinder/FirstPrimaris014</iconPath>
+    <inheritable>false</inheritable>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Robust</li>
+      <li>WoundHealing_Fast</li>
+      <li>Pain_Reduced</li>
+      <li>AptitudePoor_Plants</li>
+      <li>AptitudePoor_Animals</li>
+      <li>AptitudePoor_Artistic</li>
+      <li>AptitudeStrong_Intellectual</li>
+      <li>CF_FirstPrimarisGene</li>
+      <li>CF_PrimarisOrgans</li>
+    </genes>
+  </XenotypeDef>
+</Defs>

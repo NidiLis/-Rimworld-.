@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CF_NecronTalk0>{0} and {1} compared records from the War in Heaven.</CF_NecronTalk0>
+  <CF_NecronTalk1>{0} reminded {1} which victories of the War in Heaven were erased from the archives.</CF_NecronTalk1>
+  <CF_NecronTalk2>{0} asked {1} which memories survived the Great Sleep.</CF_NecronTalk2>
+  <CF_NecronTalk3>{0} and {1} compared the gaps left by the Great Sleep.</CF_NecronTalk3>
+  <CF_NecronTalk4>{0} and {1} discussed the order in which the tombs should awaken.</CF_NecronTalk4>
+  <CF_NecronTalk5>{0} and {1} reviewed the last signal from a dormant tomb.</CF_NecronTalk5>
+  <CF_NecronTalk6>{0} and {1} compared schematics for a device built before the Great Sleep.</CF_NecronTalk6>
+  <CF_NecronTalk7>{0} asked {1} whether the ancient machinery could still be restored.</CF_NecronTalk7>
+  <CF_NecronTalk8>{0} and {1} discussed signs of stress in necrodermis.</CF_NecronTalk8>
+  <CF_NecronTalk9>{0} and {1} compared how their shells had repaired the latest fractures.</CF_NecronTalk9>
+  <CF_NecronTalk10>{0} and {1} reviewed the deployment of the last campaign.</CF_NecronTalk10>
+  <CF_NecronTalk11>{0} and {1} considered which flank had decided an ancient battle.</CF_NecronTalk11>
+  <CF_NecronTalk12>{0} and {1} recalled what their dynasty had once commanded.</CF_NecronTalk12>
+  <CF_NecronTalk13>{0} and {1} debated which deed would best honour the dynasty.</CF_NecronTalk13>
+  <CF_NecronTalk14>{0} and {1} recounted the claims of rival Necron lords.</CF_NecronTalk14>
+  <CF_NecronTalk15>{0} asked {1} which lord would prevail in a dispute over the tomb.</CF_NecronTalk15>
+  <CF_NecronTalk16>{0} and {1} compared fragments of their Necrontyr memories.</CF_NecronTalk16>
+  <CF_NecronTalk17>{0} and {1} searched their memory for an old Necrontyr name.</CF_NecronTalk17>
+  <CF_NecronTalk18>{0} and {1} disparaged the short memory of organic species.</CF_NecronTalk18>
+  <CF_NecronTalk19>{0} and {1} dismissed the claims of organics to ancient dynastic territory.</CF_NecronTalk19>
+  <CF_NecronTalk20>{0} and {1} discussed which installations must be repaired to restore the dynasty's power.</CF_NecronTalk20>
+  <CF_NecronTalk21>{0} and {1} listed archives worth reclaiming for the dynasty.</CF_NecronTalk21>
+  <CF_NecronTalk22>{0} and {1} compared interpretations of an active command protocol.</CF_NecronTalk22>
+  <CF_NecronTalk23>{0} and {1} verified the priority of orders received after awakening.</CF_NecronTalk23>
+  <CF_NecronDispute0>{0} accused {1} of violating dynastic protocol.</CF_NecronDispute0>
+  <CF_NecronDispute1>{0} challenged {1} to justify an old campaign order.</CF_NecronDispute1>
+  <CF_NecronDispute2>{0} contested {1}’s claim to dynastic honour.</CF_NecronDispute2>
+  <CF_Rapport0>{0} reviewed the loyalty protocols with {1}.</CF_Rapport0>
+  <CF_Rapport1>{0} explained the chain of command to {1}.</CF_Rapport1>
+  <CF_Rapport2>{0} discussed recognition of the lord’s authority with {1}.</CF_Rapport2>
+  <CF_RecruitOffer0>{0} instructed {1} to accept the current command authority.</CF_RecruitOffer0>
+  <CF_RecruitOffer1>{0} proposed restoring the loyalty protocols of {1}.</CF_RecruitOffer1>
+  <CF_RecruitOffer2>{0} asked {1} to acknowledge the lord’s authority.</CF_RecruitOffer2>
+  <CF_RecruitAccepted>{1} accepted the command authority presented by {0}. Loyalty protocols restored.</CF_RecruitAccepted>
+  <CF_RecruitRejected>{1} rejected the command authority presented by {0}.</CF_RecruitRejected>
+  <CF_RecruitLetterTitle>Loyalty protocols restored</CF_RecruitLetterTitle>
+  <CF_RecruitLetterText>{0} has recognised the new command and joined the colony.</CF_RecruitLetterText>
+  <CF_AssignGuard>Designate Lychguard</CF_AssignGuard>
+  <CF_RestoreSpecialty>Restore role</CF_RestoreSpecialty>
+  <CF_GuardDescription>Change this elite Necron’s work assignment. Chassis, service rank and preserved consciousness are unaffected.</CF_GuardDescription>
+  <CF_DynastyStatFactor>{0} dynasty multiplier ×{1}</CF_DynastyStatFactor>
+  <CF_MephritHitTip>{0} dynasty hit factor ×104%, or ×112% within 12 cells. Applied to the shot.</CF_MephritHitTip>
+  <CF_NovokhHitTip>{0} dynasty hit factor ×92%. Applied to the shot.</CF_NovokhHitTip>
+  <CF_StabilityTooltip>Consciousness stability {0}. Equilibrium {1}.\n\nPreservation baseline {2}\nMood {3} pp\nChassis damage {4} pp\nConsciousness {5} pp\nDynasty {6} pp\n\nBelow 30%, active colonists may suffer a protocol failure, matrix degradation or a Maynarkh aggression episode.</CF_StabilityTooltip>
+  <CF_LoadNecrodermis>Take necrodermis into inventory</CF_LoadNecrodermis>
+  <CF_LoadNecrodermisDesc>Select an accessible stack. The Necron will collect one unit using a normal job.</CF_LoadNecrodermisDesc>
+</LanguageData>

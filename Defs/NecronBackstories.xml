@@ -1,0 +1,14 @@
+<Defs>
+  <BackstoryDef>
+    <defName>CF_NecronAwakening</defName>
+    <title>Пробуждённый</title><titleShort>Пробуждённый</titleShort>
+    <baseDesc>Матрица сознания активирована после длительного сна в стазисе. Остатки прежней личности подчинены протоколам династии.</baseDesc>
+    <slot>Childhood</slot><spawnCategories><li>CF_NecronOnly</li></spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>CF_NecronService</defName>
+    <title>Служитель династии</title><titleShort>Служитель</titleShort>
+    <baseDesc>Исполняет приказы династии в корпусе из некродермиса. Боевые и рабочие протоколы доступны по мере необходимости.</baseDesc>
+    <slot>Adulthood</slot><spawnCategories><li>CF_NecronOnly</li></spawnCategories>
+  </BackstoryDef>
+</Defs>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CF_ReanimationActivated>Протоколы реанимации активированы — {0}.</CF_ReanimationActivated>
+  <CF_ReanimationImpossible>Восстановление корпуса невозможно — {0}.</CF_ReanimationImpossible>
+  <CF_ReanimationMatrixLost>Когнитивная матрица уничтожена — {0}.</CF_ReanimationMatrixLost>
+  <CF_ReanimationStructuralLoss>Критические компоненты корпуса уничтожены — {0}.</CF_ReanimationStructuralLoss>
+  <CF_ReanimationSuccess>Корпус некрона восстановлен — {0}.</CF_ReanimationSuccess>
+  <CF_ReanimationFailed>Самостоятельная реанимация не удалась — {0}. Требуется внешнее восстановление.</CF_ReanimationFailed>
+  <CF_RepairFailed>Внешнее восстановление не удалось — {0}. Попытки исчерпаны.</CF_RepairFailed>
+  <CF_ReanimationUnregistered>Для этих останков протокол реанимации не зарегистрирован.</CF_ReanimationUnregistered>
+  <CF_ReanimationStateWaiting>Корпус выведен из строя. Ожидается реанимация.</CF_ReanimationStateWaiting>
+  <CF_ReanimationStateAttempting>Протокол реанимации выполняется.</CF_ReanimationStateAttempting>
+  <CF_ReanimationStateFailed>Самостоятельная реанимация не удалась. Требуется внешнее восстановление.</CF_ReanimationStateFailed>
+  <CF_ReanimationStateExhausted>Попытки восстановления исчерпаны.</CF_ReanimationStateExhausted>
+  <CF_ReanimationStateIrreversible>Необратимое уничтожение.</CF_ReanimationStateIrreversible>
+  <CF_ReanimationFactors>Самостоятельная реанимация {0} (база {1}). Поправки в п. п. — раны {2}, критические детали {3}, стабильность {4}, династия {5}, недавняя реанимация {6}.</CF_ReanimationFactors>
+  <CF_ReanimationETA>Часов до попытки — {0}.</CF_ReanimationETA>
+  <CF_ReanimationGround>Для выполнения протокола положите корпус на проходимую клетку карты.</CF_ReanimationGround>
+  <CF_RepairAvailable>Доступна одна внешняя попытка. База до поправок — криптек 80%, техник 60%, допустимый ремонтник 35%.</CF_RepairAvailable>
+  <CF_NecronIdleReport>Ожидает приказа.</CF_NecronIdleReport>
+  <CF_Rapport3>{0} запросил у {1} отчёт о состоянии корпуса.</CF_Rapport3>
+  <CF_Rapport4>{0} проверил, может ли {1} принимать новые приказы.</CF_Rapport4>
+  <CF_Rapport5>{0} обсудил с {1} условия передачи командования.</CF_Rapport5>
+  <CF_Rapport6>{0} сверил с {1} коды опознавания.</CF_Rapport6>
+  <CF_Rapport7>{0} уточнил у {1}, какие прежние приказы ещё действуют.</CF_Rapport7>
+  <CF_RecruitOffer3>{0} предложил {1} место в действующем строю.</CF_RecruitOffer3>
+  <CF_RecruitOffer4>{0} запросил у {1} официальное подтверждение подчинения.</CF_RecruitOffer4>
+  <CF_RecruitOffer5>{0} передал {1} новый командный ключ.</CF_RecruitOffer5>
+  <CF_RecruitOffer6>{0} предложил {1} возобновить службу под новым командованием.</CF_RecruitOffer6>
+  <CF_RecruitOffer7>{0} предложил {1} принести новую клятву командованию.</CF_RecruitOffer7>
+  <CF_SelfReanimationChance>Самореанимация {0} (база {1})</CF_SelfReanimationChance>
+  <CF_ReanimationBreakdown>Раны {0}, критические детали {1}, стабильность {2}, повторно учтённый урон исключён {3} п. п. Династия {4}, повторная смерть {5}, ремонтник {6} п. п. Диапазон {7}–95%.</CF_ReanimationBreakdown>
+  <CF_RepairPreview>{0} — внешнее восстановление {2} (база {1}).</CF_RepairPreview>
+  <CF_DamagedShell>Повреждённый корпус — {0}</CF_DamagedShell>
+  <CF_DestroyedShell>Уничтоженный корпус — {0}</CF_DestroyedShell>
+  <CF_ShutdownTitle>Корпус выведен из строя — {0}</CF_ShutdownTitle>
+  <CF_ShutdownText>Корпус выведен из строя. Выберите останки, чтобы проверить протоколы реанимации.</CF_ShutdownText>
+</LanguageData>

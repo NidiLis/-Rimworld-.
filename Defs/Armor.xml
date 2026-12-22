@@ -1,0 +1,2521 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_GuardSuit</defName>
+    <label>карапас гвардии</label>
+    <description>Астра Милитарум. Полный комплект защиты туловища и конечностей. Усиление: кадийская закалка.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_GuardArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+      <Mass>8</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>67</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <ShootingAccuracyPawn>0.036</ShootingAccuracyPawn>
+      <MoveSpeed>-0.1</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(130, 148, 93)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_GuardUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_GuardHelm</defName>
+    <label>шлем: Астра Милитарум</label>
+    <description>Герметичная защита головы. Подходит к комплекту «карапас гвардии».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_GuardArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(130, 148, 93)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_GuardUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_MarineSuit</defName>
+    <label>силовая броня «Аквила»</label>
+    <description>Адептус Астартес. Полный комплект защиты туловища и конечностей. Усиление: геносемя Жиллимана.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_MarineArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+      <Mass>10</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>79</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <SocialImpact>0.108</SocialImpact>
+      <MoveSpeed>-0.2</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(56, 111, 194)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_MarineUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_MarineHelm</defName>
+    <label>шлем: Адептус Астартес</label>
+    <description>Герметичная защита головы. Подходит к комплекту «силовая броня «Аквила»».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_MarineArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(56, 111, 194)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_MarineUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_TechSuit</defName>
+    <label>мантия рад-защиты</label>
+    <description>Адептус Механикус. Полный комплект защиты туловища и конечностей. Усиление: нейросеть ноосферы.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_TechArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <Mass>12</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>91</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <GeneralLaborSpeed>0.108</GeneralLaborSpeed>
+      <MoveSpeed>-0.30000000000000004</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(172, 56, 49)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_TechUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_TechHelm</defName>
+    <label>шлем: Адептус Механикус</label>
+    <description>Герметичная защита головы. Подходит к комплекту «мантия рад-защиты».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_TechArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(172, 56, 49)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_TechUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_SisterSuit</defName>
+    <label>лорика Сороритас</label>
+    <description>Адепта Сороритас. Полный комплект защиты туловища и конечностей. Усиление: печать веры.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_SisterArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+      <Mass>14</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>103</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <ImmunityGainSpeed>0.096</ImmunityGainSpeed>
+      <MoveSpeed>-0.4</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(172, 119, 136)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_SisterUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_SisterHelm</defName>
+    <label>шлем: Адепта Сороритас</label>
+    <description>Герметичная защита головы. Подходит к комплекту «лорика Сороритас».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_SisterArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(172, 119, 136)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_SisterUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_GoldSuit</defName>
+    <label>аурамитовый панцирь</label>
+    <description>Адептус Кустодес. Полный комплект защиты туловища и конечностей. Усиление: терранская алхимия.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_GoldArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+      <Mass>8</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>67</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <MeleeDodgeChance>0.06</MeleeDodgeChance>
+      <MoveSpeed>-0.1</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(223, 173, 70)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_GoldUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_GoldHelm</defName>
+    <label>шлем: Адептус Кустодес</label>
+    <description>Герметичная защита головы. Подходит к комплекту «аурамитовый панцирь».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_GoldArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(223, 173, 70)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_GoldUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_OrkSuit</defName>
+    <label>мегаброня</label>
+    <description>Орочий Вааагх!. Полный комплект защиты туловища и конечностей. Усиление: споровый симбиоз.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_OrkArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+      <Mass>10</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>79</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <MeleeDamageFactor>0.102</MeleeDamageFactor>
+      <MoveSpeed>-0.2</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(137, 163, 56)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_OrkUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_OrkHelm</defName>
+    <label>шлем: Орочий Вааагх!</label>
+    <description>Герметичная защита головы. Подходит к комплекту «мегаброня».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_OrkArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(137, 163, 56)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_OrkUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_GrotSuit</defName>
+    <label>ломовой жилет</label>
+    <description>Вольные гретчины. Полный комплект защиты туловища и конечностей. Усиление: гротовская хватка.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_GrotArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <Mass>12</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>91</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <MiningSpeed>0.168</MiningSpeed>
+      <MoveSpeed>-0.30000000000000004</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(189, 186, 70)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_GrotUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_GrotHelm</defName>
+    <label>шлем: Вольные гретчины</label>
+    <description>Герметичная защита головы. Подходит к комплекту «ломовой жилет».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_GrotArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(189, 186, 70)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_GrotUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_TauSuit</defName>
+    <label>экзокостюм XV8</label>
+    <description>Империя Тау. Полный комплект защиты туловища и конечностей. Усиление: нейроузел касты Огня.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_TauArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+      <Mass>14</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>103</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <AimingDelayFactor>-0.084</AimingDelayFactor>
+      <MoveSpeed>-0.4</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(222, 149, 69)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_TauUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_TauHelm</defName>
+    <label>шлем: Империя Тау</label>
+    <description>Герметичная защита головы. Подходит к комплекту «экзокостюм XV8».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_TauArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(222, 149, 69)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_TauUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_KrootSuit</defName>
+    <label>охотничья шкура</label>
+    <description>Родичи крутов. Полный комплект защиты туловища и конечностей. Усиление: пищевая адаптация.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_KrootArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+      <Mass>8</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>67</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <HuntingStealth>0.15</HuntingStealth>
+      <MoveSpeed>-0.1</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(125, 157, 128)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_KrootUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_KrootHelm</defName>
+    <label>шлем: Родичи крутов</label>
+    <description>Герметичная защита головы. Подходит к комплекту «охотничья шкура».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_KrootArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(125, 157, 128)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_KrootUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_EldarSuit</defName>
+    <label>руническая броня</label>
+    <description>Миры-корабли аэльдари. Полный комплект защиты туловища и конечностей. Усиление: руническое зрение.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_EldarArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+      <Mass>10</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>79</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <MoveSpeed>0.192</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(71, 199, 177)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_EldarUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_EldarHelm</defName>
+    <label>шлем: Миры-корабли аэльдари</label>
+    <description>Герметичная защита головы. Подходит к комплекту «руническая броня».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_EldarArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(71, 199, 177)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_EldarUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_DarkSuit</defName>
+    <label>доспех кабалита</label>
+    <description>Кабалы Комморры. Полный комплект защиты туловища и конечностей. Усиление: рефлекс мучителя.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_DarkArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <Mass>12</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>91</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <MeleeCooldownFactor>-0.072</MeleeCooldownFactor>
+      <MoveSpeed>-0.30000000000000004</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(119, 67, 173)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_DarkUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_DarkHelm</defName>
+    <label>шлем: Кабалы Комморры</label>
+    <description>Герметичная защита головы. Подходит к комплекту «доспех кабалита».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_DarkArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(119, 67, 173)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_DarkUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_MasqueSuit</defName>
+    <label>голокостюм</label>
+    <description>Маски Цегораха. Полный комплект защиты туловища и конечностей. Усиление: танец паутины.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_MasqueArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+      <Mass>14</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>103</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <MeleeDodgeChance>0.078</MeleeDodgeChance>
+      <MoveSpeed>-0.4</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(232, 108, 182)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_MasqueUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_MasqueHelm</defName>
+    <label>шлем: Маски Цегораха</label>
+    <description>Герметичная защита головы. Подходит к комплекту «голокостюм».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_MasqueArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(232, 108, 182)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_MasqueUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_VotannSuit</defName>
+    <label>экзолаты</label>
+    <description>Лиги Вотанна. Полный комплект защиты туловища и конечностей. Усиление: клоновый узор.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_VotannArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+      <Mass>8</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>67</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <CarryingCapacity>10.8</CarryingCapacity>
+      <MoveSpeed>-0.1</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(92, 180, 188)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_VotannUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_VotannHelm</defName>
+    <label>шлем: Лиги Вотанна</label>
+    <description>Герметичная защита головы. Подходит к комплекту «экзолаты».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_VotannArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(92, 180, 188)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_VotannUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_NecronSuit</defName>
+    <label>некродермис</label>
+    <description>Династии некронов. Полный комплект защиты туловища и конечностей. Усиление: живая сталь.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_NecronArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+      <Mass>10</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>79</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <MoveSpeed>-0.2</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(135, 150, 143)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_NecronUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_NecronHelm</defName>
+    <label>шлем: Династии некронов</label>
+    <description>Герметичная защита головы. Подходит к комплекту «некродермис».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_NecronArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(135, 150, 143)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_NecronUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_HiveSuit</defName>
+    <label>хитиновый панцирь</label>
+    <description>Флот-улей. Полный комплект защиты туловища и конечностей. Усиление: синаптическая связь.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_HiveArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <Mass>12</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>91</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <ImmunityGainSpeed>0.18</ImmunityGainSpeed>
+      <MoveSpeed>-0.30000000000000004</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(179, 131, 218)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_HiveUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_HiveHelm</defName>
+    <label>шлем: Флот-улей</label>
+    <description>Герметичная защита головы. Подходит к комплекту «хитиновый панцирь».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_HiveArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(179, 131, 218)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_HiveUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_CultSuit</defName>
+    <label>панцирь аколита</label>
+    <description>Культы генокрадов. Полный комплект защиты туловища и конечностей. Усиление: гипноз выводка.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_CultArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+      <Mass>14</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>103</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <NegotiationAbility>0.12</NegotiationAbility>
+      <MoveSpeed>-0.4</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(137, 110, 175)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_CultUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_CultHelm</defName>
+    <label>шлем: Культы генокрадов</label>
+    <description>Герметичная защита головы. Подходит к комплекту «панцирь аколита».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_CultArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(137, 110, 175)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_CultUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_ChaosSuit</defName>
+    <label>латы предателя</label>
+    <description>Чёрный легион. Полный комплект защиты туловища и конечностей. Усиление: метка Неделимого.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_ChaosArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+      <Mass>8</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>67</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <MeleeHitChance>0.048</MeleeHitChance>
+      <MoveSpeed>-0.1</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(181, 144, 78)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_ChaosUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_ChaosHelm</defName>
+    <label>шлем: Чёрный легион</label>
+    <description>Герметичная защита головы. Подходит к комплекту «латы предателя».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_ChaosArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(181, 144, 78)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_ChaosUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_KhorneSuit</defName>
+    <label>латунная броня</label>
+    <description>Пожиратели Миров. Полный комплект защиты туловища и конечностей. Усиление: гвозди мясника.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_KhorneArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+      <Mass>10</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>79</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <MeleeDamageFactor>0.15</MeleeDamageFactor>
+      <MoveSpeed>-0.2</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(199, 68, 48)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_KhorneUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_KhorneHelm</defName>
+    <label>шлем: Пожиратели Миров</label>
+    <description>Герметичная защита головы. Подходит к комплекту «латунная броня».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_KhorneArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(199, 68, 48)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_KhorneUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_NurgleSuit</defName>
+    <label>латы разложения</label>
+    <description>Гвардия Смерти. Полный комплект защиты туловища и конечностей. Усиление: дары Нургла.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_NurgleArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <Mass>12</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>91</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <ToxicResistance>0.39</ToxicResistance>
+      <MoveSpeed>-0.30000000000000004</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(165, 172, 92)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_NurgleUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_NurgleHelm</defName>
+    <label>шлем: Гвардия Смерти</label>
+    <description>Герметичная защита головы. Подходит к комплекту «латы разложения».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_NurgleArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(165, 172, 92)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_NurgleUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_TzeentchSuit</defName>
+    <label>латы рубрики</label>
+    <description>Тысяча Сынов. Полный комплект защиты туловища и конечностей. Усиление: око перемен.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_TzeentchArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+      <Mass>14</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>103</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <ResearchSpeed>0.132</ResearchSpeed>
+      <MoveSpeed>-0.4</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(83, 142, 221)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_TzeentchUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_TzeentchHelm</defName>
+    <label>шлем: Тысяча Сынов</label>
+    <description>Герметичная защита головы. Подходит к комплекту «латы рубрики».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_TzeentchArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(83, 142, 221)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_TzeentchUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_SlaaneshSuit</defName>
+    <label>резонансный доспех</label>
+    <description>Дети Императора. Полный комплект защиты туловища и конечностей. Усиление: абсолютный слух.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_SlaaneshArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+      <Mass>8</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>67</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <SocialImpact>0.138</SocialImpact>
+      <MoveSpeed>-0.1</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(224, 99, 156)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_SlaaneshUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_SlaaneshHelm</defName>
+    <label>шлем: Дети Императора</label>
+    <description>Герметичная защита головы. Подходит к комплекту «резонансный доспех».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_SlaaneshArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(224, 99, 156)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_SlaaneshUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_DaemonSuit</defName>
+    <label>эфирная оболочка</label>
+    <description>Демоны Хаоса. Полный комплект защиты туловища и конечностей. Усиление: варп-плоть.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_DaemonArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+      <Mass>10</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>79</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <PsychicSensitivity>0.21</PsychicSensitivity>
+      <MoveSpeed>-0.2</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(255, 96, 57)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_DaemonUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_DaemonHelm</defName>
+    <label>шлем: Демоны Хаоса</label>
+    <description>Герметичная защита головы. Подходит к комплекту «эфирная оболочка».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_DaemonArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(255, 96, 57)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_DaemonUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_OgrynSuit</defName>
+    <label>осадный панцирь</label>
+    <description>Ауксилия абхуманов. Полный комплект защиты туловища и конечностей. Усиление: костный каркас.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_OgrynArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <Mass>12</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>91</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <CarryingCapacity>21.0</CarryingCapacity>
+      <MoveSpeed>-0.30000000000000004</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(131, 123, 88)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_OgrynUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_OgrynHelm</defName>
+    <label>шлем: Ауксилия абхуманов</label>
+    <description>Герметичная защита головы. Подходит к комплекту «осадный панцирь».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_OgrynArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(131, 123, 88)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_OgrynUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_RatlingSuit</defName>
+    <label>маскировочная кираса</label>
+    <description>Разведчики-ратлинги. Полный комплект защиты туловища и конечностей. Усиление: зоркий глаз.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_RatlingArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+      <Mass>14</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>103</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <ShootingAccuracyPawn>0.072</ShootingAccuracyPawn>
+      <MoveSpeed>-0.4</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(174, 183, 119)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_RatlingUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_RatlingHelm</defName>
+    <label>шлем: Разведчики-ратлинги</label>
+    <description>Герметичная защита головы. Подходит к комплекту «маскировочная кираса».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_RatlingArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(174, 183, 119)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_RatlingUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_VespidSuit</defName>
+    <label>кристаллическая сбруя</label>
+    <description>Рои веспидов. Полный комплект защиты туловища и конечностей. Усиление: резонанс хитина.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_VespidArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+      <Mass>8</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>67</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <MoveSpeed>0.33</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(97, 158, 215)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_VespidUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_VespidHelm</defName>
+    <label>шлем: Рои веспидов</label>
+    <description>Герметичная защита головы. Подходит к комплекту «кристаллическая сбруя».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_VespidArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(97, 158, 215)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_VespidUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_ExoditeSuit</defName>
+    <label>чешуйчатая кираса</label>
+    <description>Миры экзодитов. Полный комплект защиты туловища и конечностей. Усиление: родство со зверем.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_ExoditeArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+      <Mass>10</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>79</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <AnimalGatherSpeed>0.21</AnimalGatherSpeed>
+      <MoveSpeed>-0.2</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(79, 149, 104)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_ExoditeUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_ExoditeHelm</defName>
+    <label>шлем: Миры экзодитов</label>
+    <description>Герметичная защита головы. Подходит к комплекту «чешуйчатая кираса».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_ExoditeArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(79, 149, 104)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_ExoditeUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_YnnariSuit</defName>
+    <label>саван возрождения</label>
+    <description>Последователи Иннеада. Полный комплект защиты туловища и конечностей. Усиление: шёпот душ.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_YnnariArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <Mass>12</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>91</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <PsychicSensitivity>0.144</PsychicSensitivity>
+      <MoveSpeed>-0.30000000000000004</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(199, 73, 102)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_YnnariUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_YnnariHelm</defName>
+    <label>шлем: Последователи Иннеада</label>
+    <description>Герметичная защита головы. Подходит к комплекту «саван возрождения».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_YnnariArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeAncient</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(199, 73, 102)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_YnnariUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_GreySuit</defName>
+    <label>эгида Титана</label>
+    <description>Серые Рыцари. Полный комплект защиты туловища и конечностей. Усиление: геносемя Титана.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_GreyArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+      <Mass>14</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>103</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <PsychicSensitivity>0.192</PsychicSensitivity>
+      <MoveSpeed>-0.4</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(173, 191, 216)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_GreyUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_GreyHelm</defName>
+    <label>шлем: Серые Рыцари</label>
+    <description>Герметичная защита головы. Подходит к комплекту «эгида Титана».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_GreyArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(173, 191, 216)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_GreyUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_InquisitionSuit</defName>
+    <label>панцирь дознавателя</label>
+    <description>Инквизиция. Полный комплект защиты туловища и конечностей. Усиление: мнемокод дознания.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_InquisitionArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+      <Mass>8</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>67</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <NegotiationAbility>0.156</NegotiationAbility>
+      <MoveSpeed>-0.1</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(182, 82, 69)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_InquisitionUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_InquisitionHelm</defName>
+    <label>шлем: Инквизиция</label>
+    <description>Герметичная защита головы. Подходит к комплекту «панцирь дознавателя».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_InquisitionArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(182, 82, 69)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_InquisitionUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_KnightSuit</defName>
+    <label>панцирь пилота</label>
+    <description>Дома имперских рыцарей. Полный комплект защиты туловища и конечностей. Усиление: связь с троном.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_KnightArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+      <Mass>10</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>79</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <ShootingAccuracyPawn>0.036</ShootingAccuracyPawn>
+      <MoveSpeed>-0.2</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(167, 132, 85)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_KnightUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_KnightHelm</defName>
+    <label>шлем: Дома имперских рыцарей</label>
+    <description>Герметичная защита головы. Подходит к комплекту «панцирь пилота».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_KnightArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeCore</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(167, 132, 85)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_KnightUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_WordSuit</defName>
+    <label>доспех апостола</label>
+    <description>Несущие Слово. Полный комплект защиты туловища и конечностей. Усиление: геносемя Лоргара.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_WordArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <Mass>12</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>91</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <SocialImpact>0.18</SocialImpact>
+      <MoveSpeed>-0.30000000000000004</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(146, 57, 68)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_WordUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_WordHelm</defName>
+    <label>шлем: Несущие Слово</label>
+    <description>Герметичная защита головы. Подходит к комплекту «доспех апостола».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_WordArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(146, 57, 68)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_WordUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_NightSuit</defName>
+    <label>ночная броня</label>
+    <description>Повелители Ночи. Полный комплект защиты туловища и конечностей. Усиление: геносемя Кёрза.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_NightArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+      <Mass>14</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>103</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <HuntingStealth>0.192</HuntingStealth>
+      <MoveSpeed>-0.4</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(51, 79, 151)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_NightUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_NightHelm</defName>
+    <label>шлем: Повелители Ночи</label>
+    <description>Герметичная защита головы. Подходит к комплекту «ночная броня».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_NightArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(51, 79, 151)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_NightUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_WarriorSuit</defName>
+    <label>броня осадника</label>
+    <description>Железные Воины. Полный комплект защиты туловища и конечностей. Усиление: геносемя Пертурабо.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_WarriorArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+      <Mass>8</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>67</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <ConstructionSpeed>0.18</ConstructionSpeed>
+      <MoveSpeed>-0.1</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(153, 150, 136)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_WarriorUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_WarriorHelm</defName>
+    <label>шлем: Железные Воины</label>
+    <description>Герметичная защита головы. Подходит к комплекту «броня осадника».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_WarriorArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>0.92</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.36</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(153, 150, 136)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_WarriorUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_AlphaSuit</defName>
+    <label>маскировочный доспех</label>
+    <description>Альфа-Легион. Полный комплект защиты туловища и конечностей. Усиление: геносемя Альфария.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_AlphaArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+      <Mass>10</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>79</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <TradePriceImprovement>0.048</TradePriceImprovement>
+      <MoveSpeed>-0.2</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(57, 141, 156)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_AlphaUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_AlphaHelm</defName>
+    <label>шлем: Альфа-Легион</label>
+    <description>Герметичная защита головы. Подходит к комплекту «маскировочный доспех».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_AlphaArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(57, 141, 156)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_AlphaUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_BeastSuit</defName>
+    <label>доспех вожака</label>
+    <description>Стада отверженных. Полный комплект защиты туловища и конечностей. Усиление: звериная ярость.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_BeastArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <Mass>12</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>91</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <MeleeHitChance>0.072</MeleeHitChance>
+      <MoveSpeed>-0.30000000000000004</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(172, 114, 74)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_BeastUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_BeastHelm</defName>
+    <label>шлем: Стада отверженных</label>
+    <description>Герметичная защита головы. Подходит к комплекту «доспех вожака».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_BeastArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeWarp</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(172, 114, 74)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_BeastUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>CF_HrudSuit</defName>
+    <label>плащ мигранта</label>
+    <description>Миграции хрудов. Полный комплект защиты туловища и конечностей. Усиление: энтропийная оболочка.</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_HrudArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+      <Mass>14</Mass>
+    </statBases>
+    <costList Inherit="False">
+      <Plasteel>103</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <Steel>50</Steel>
+    </costList>
+    <equippedStatOffsets Inherit="False">
+      <IncomingDamageFactor>-0.072</IncomingDamageFactor>
+      <MoveSpeed>-0.4</MoveSpeed>
+    </equippedStatOffsets>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(145, 134, 112)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_HrudUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  <ThingDef ParentName="ApparelArmorHelmetPowerBase">
+    <defName>CF_HrudHelm</defName>
+    <label>шлем: Миграции хрудов</label>
+    <description>Герметичная защита головы. Подходит к комплекту «плащ мигранта».</description>
+    <recipeMaker>
+      <researchPrerequisite>CF_HrudArmorTech</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>CF_ForgeRim</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <workSkill>Crafting</workSkill>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    </recipeMaker>
+    <statBases>
+      <ArmorRating_Sharp>1.22</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+    </statBases>
+    <colorGenerator Class="ColorGenerator_Single" Inherit="False">
+      <color>(145, 134, 112)</color>
+    </colorGenerator>
+    <thingSetMakerTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <apparel>
+      <tags>
+        <li>CF_HrudUniform</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+</Defs>

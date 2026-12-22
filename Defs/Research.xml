@@ -1,0 +1,1529 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchTabDef>
+    <defName>CF_Archive</defName>
+    <label>Рубеж 40K</label>
+    <generalTitle>Архивы погибшего флота</generalTitle>
+    <generalDescription>Изучите станки на основной вкладке. Затем расшифруйте архивы, чтобы построить оружейную. Все ветви доступны любой колонии.</generalDescription>
+  </ResearchTabDef>
+  <ResearchProjectDef>
+    <defName>CF_Core</defName>
+    <label>архивы флота</label>
+    <description>По обломкам флота восстановите производственный комплекс «оружейная Империума».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Machining</li>
+    </prerequisites>
+    <researchViewX>0</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;архивы флота</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_Rim</defName>
+    <label>трофеи окраин</label>
+    <description>По обломкам флота восстановите производственный комплекс «цех окраин».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Machining</li>
+    </prerequisites>
+    <researchViewX>5</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;трофеи окраин</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_Ancient</defName>
+    <label>чужие миры</label>
+    <description>По обломкам флота восстановите производственный комплекс «ксенолаборатория».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Machining</li>
+    </prerequisites>
+    <researchViewX>10</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;чужие миры</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_Warp</defName>
+    <label>осколки Ока</label>
+    <description>По обломкам флота восстановите производственный комплекс «кузня Хаоса».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Machining</li>
+    </prerequisites>
+    <researchViewX>15</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;осколки Ока</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_Seed</defName>
+    <label>апотекарион</label>
+    <description>Культивируйте геносемя девяти первых оснований и Серых Рыцарей в оружейной Империума.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>3000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_MarineTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>0</researchViewX>
+    <researchViewY>0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;апотекарион</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_DarkSeed</defName>
+    <label>запретный апотекарион</label>
+    <description>Культивируйте геносемя девяти легионов предателей в кузне Хаоса.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>3000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_ChaosTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>15</researchViewX>
+    <researchViewY>0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;запретный апотекарион</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_GuardTech</defName>
+    <label>лазерные батареи</label>
+    <description>Астра Милитарум. Производство: оружейная Империума. Оружие: лазган, штыковая сабля.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Core</li>
+    </prerequisites>
+    <researchViewX>1.6</researchViewX>
+    <researchViewY>1</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;лазерные батареи</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_GuardArmorTech</defName>
+    <label>карапас гвардии</label>
+    <description>Защита для бойцов фракции «Астра Милитарум». Встроенная система усиливает признак «кадийская закалка».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_GuardTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>3.2</researchViewX>
+    <researchViewY>1</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;карапас гвардии</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_MarineTech</defName>
+    <label>гирореактивные боеприпасы</label>
+    <description>Адептус Астартес. Производство: оружейная Империума. Оружие: болтер, цепной меч.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Core</li>
+    </prerequisites>
+    <researchViewX>1.6</researchViewX>
+    <researchViewY>0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;гирореактивные боеприпасы</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_MarineArmorTech</defName>
+    <label>силовая броня «Аквила»</label>
+    <description>Защита для бойцов фракции «Адептус Астартес». Встроенная система усиливает признак «геносемя Жиллимана».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_MarineTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>3.2</researchViewX>
+    <researchViewY>0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;силовая броня «Аквила»</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_TechTech</defName>
+    <label>гальваника Марса</label>
+    <description>Адептус Механикус. Производство: оружейная Империума. Оружие: гальваническая винтовка, омниссианский топор.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1250</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Core</li>
+    </prerequisites>
+    <researchViewX>1.6</researchViewX>
+    <researchViewY>2</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;гальваника Марса</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_TechArmorTech</defName>
+    <label>мантия рад-защиты</label>
+    <description>Защита для бойцов фракции «Адептус Механикус». Встроенная система усиливает признак «нейросеть ноосферы».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_TechTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>3.2</researchViewX>
+    <researchViewY>2</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;мантия рад-защиты</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_SisterTech</defName>
+    <label>священный прометий</label>
+    <description>Адепта Сороритас. Производство: оружейная Империума. Оружие: терморужьё, эвисцератор.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Core</li>
+    </prerequisites>
+    <researchViewX>1.6</researchViewX>
+    <researchViewY>3</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;священный прометий</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_SisterArmorTech</defName>
+    <label>лорика Сороритас</label>
+    <description>Защита для бойцов фракции «Адепта Сороритас». Встроенная система усиливает признак «печать веры».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2300</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_SisterTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>3.2</researchViewX>
+    <researchViewY>3</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;лорика Сороритас</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_GoldTech</defName>
+    <label>аурамические сплавы</label>
+    <description>Адептус Кустодес. Производство: оружейная Империума. Оружие: балистус, копьё стража.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1550</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Core</li>
+    </prerequisites>
+    <researchViewX>1.6</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;аурамические сплавы</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_GoldArmorTech</defName>
+    <label>аурамитовый панцирь</label>
+    <description>Защита для бойцов фракции «Адептус Кустодес». Встроенная система усиливает признак «терранская алхимия».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_GoldTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>3.2</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;аурамитовый панцирь</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_OrkTech</defName>
+    <label>меканика дакки</label>
+    <description>Орочий Вааагх!. Производство: цех окраин. Оружие: шута, чоппа.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Rim</li>
+    </prerequisites>
+    <researchViewX>6.6</researchViewX>
+    <researchViewY>0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;меканика дакки</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_OrkArmorTech</defName>
+    <label>мегаброня</label>
+    <description>Защита для бойцов фракции «Орочий Вааагх!». Встроенная система усиливает признак «споровый симбиоз».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_OrkTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>8.2</researchViewX>
+    <researchViewY>0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;мегаброня</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_GrotTech</defName>
+    <label>пружинная артиллерия</label>
+    <description>Вольные гретчины. Производство: цех окраин. Оружие: гротобой, крюк сборщика.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Rim</li>
+    </prerequisites>
+    <researchViewX>6.6</researchViewX>
+    <researchViewY>1</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;пружинная артиллерия</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_GrotArmorTech</defName>
+    <label>ломовой жилет</label>
+    <description>Защита для бойцов фракции «Вольные гретчины». Встроенная система усиливает признак «гротовская хватка».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_GrotTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>8.2</researchViewX>
+    <researchViewY>1</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;ломовой жилет</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_TauTech</defName>
+    <label>импульсная индукция</label>
+    <description>Империя Тау. Производство: цех окраин. Оружие: импульсная винтовка, ритуальный клинок.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1250</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Rim</li>
+    </prerequisites>
+    <researchViewX>6.6</researchViewX>
+    <researchViewY>2</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;импульсная индукция</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_TauArmorTech</defName>
+    <label>экзокостюм XV8</label>
+    <description>Защита для бойцов фракции «Империя Тау». Встроенная система усиливает признак «нейроузел касты Огня».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2300</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_TauTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>8.2</researchViewX>
+    <researchViewY>2</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;экзокостюм XV8</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_KrootTech</defName>
+    <label>кинетика Печа</label>
+    <description>Родичи крутов. Производство: цех окраин. Оружие: винтовка крутов, двойное лезвие.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Rim</li>
+    </prerequisites>
+    <researchViewX>6.6</researchViewX>
+    <researchViewY>3</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;кинетика Печа</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_KrootArmorTech</defName>
+    <label>охотничья шкура</label>
+    <description>Защита для бойцов фракции «Родичи крутов». Встроенная система усиливает признак «пищевая адаптация».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_KrootTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>8.2</researchViewX>
+    <researchViewY>3</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;охотничья шкура</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_EldarTech</defName>
+    <label>психокость</label>
+    <description>Миры-корабли аэльдари. Производство: ксенолаборатория. Оружие: сюрикеновая катапульта, поющий клинок.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1550</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Ancient</li>
+    </prerequisites>
+    <researchViewX>11.6</researchViewX>
+    <researchViewY>0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;психокость</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_EldarArmorTech</defName>
+    <label>руническая броня</label>
+    <description>Защита для бойцов фракции «Миры-корабли аэльдари». Встроенная система усиливает признак «руническое зрение».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_EldarTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>13.2</researchViewX>
+    <researchViewY>0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;руническая броня</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_DarkTech</defName>
+    <label>осколочные кристаллы</label>
+    <description>Кабалы Комморры. Производство: ксенолаборатория. Оружие: осколочная винтовка, клинок инкуба.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Ancient</li>
+    </prerequisites>
+    <researchViewX>11.6</researchViewX>
+    <researchViewY>1</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;осколочные кристаллы</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_DarkArmorTech</defName>
+    <label>доспех кабалита</label>
+    <description>Защита для бойцов фракции «Кабалы Комморры». Встроенная система усиливает признак «рефлекс мучителя».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_DarkTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>13.2</researchViewX>
+    <researchViewY>1</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;доспех кабалита</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_MasqueTech</defName>
+    <label>голополя</label>
+    <description>Маски Цегораха. Производство: ксенолаборатория. Оружие: нейродезинтегратор, поцелуй арлекина.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Ancient</li>
+    </prerequisites>
+    <researchViewX>11.6</researchViewX>
+    <researchViewY>2</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;голополя</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_MasqueArmorTech</defName>
+    <label>голокостюм</label>
+    <description>Защита для бойцов фракции «Маски Цегораха». Встроенная система усиливает признак «танец паутины».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2300</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_MasqueTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>13.2</researchViewX>
+    <researchViewY>2</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;голокостюм</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_VotannTech</defName>
+    <label>магнитное ускорение</label>
+    <description>Лиги Вотанна. Производство: цех окраин. Оружие: магнорельсовая винтовка, гравитонный молот.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1250</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Rim</li>
+    </prerequisites>
+    <researchViewX>6.6</researchViewX>
+    <researchViewY>5</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;магнитное ускорение</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_VotannArmorTech</defName>
+    <label>экзолаты</label>
+    <description>Защита для бойцов фракции «Лиги Вотанна». Встроенная система усиливает признак «клоновый узор».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_VotannTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>8.2</researchViewX>
+    <researchViewY>5</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;экзолаты</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_NecronTech</defName>
+    <label>гаусс-расщепление</label>
+    <description>Династии некронов. Производство: ксенолаборатория. Оружие: гаусс-свежеватель, боевая коса.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Ancient</li>
+    </prerequisites>
+    <researchViewX>11.6</researchViewX>
+    <researchViewY>5</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;гаусс-расщепление</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_NecronArmorTech</defName>
+    <label>некродермис</label>
+    <description>Защита для бойцов фракции «Династии некронов». Встроенная система усиливает признак «живая сталь».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_NecronTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>13.2</researchViewX>
+    <researchViewY>5</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;некродермис</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_HiveTech</defName>
+    <label>живые боеприпасы</label>
+    <description>Флот-улей. Производство: ксенолаборатория. Оружие: пожиратель, костяной меч.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1550</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Ancient</li>
+    </prerequisites>
+    <researchViewX>11.6</researchViewX>
+    <researchViewY>6</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;живые боеприпасы</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_HiveArmorTech</defName>
+    <label>хитиновый панцирь</label>
+    <description>Защита для бойцов фракции «Флот-улей». Встроенная система усиливает признак «синаптическая связь».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_HiveTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>13.2</researchViewX>
+    <researchViewY>6</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;хитиновый панцирь</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_CultTech</defName>
+    <label>шахтные излучатели</label>
+    <description>Культы генокрадов. Производство: ксенолаборатория. Оружие: горный лазер, гидравлический резак.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Ancient</li>
+    </prerequisites>
+    <researchViewX>11.6</researchViewX>
+    <researchViewY>7</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;шахтные излучатели</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_CultArmorTech</defName>
+    <label>панцирь аколита</label>
+    <description>Защита для бойцов фракции «Культы генокрадов». Встроенная система усиливает признак «гипноз выводка».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2300</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_CultTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>13.2</researchViewX>
+    <researchViewY>7</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;панцирь аколита</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_ChaosTech</defName>
+    <label>кузни варпа</label>
+    <description>Чёрный легион. Производство: кузня Хаоса. Оружие: осквернённый болтер, цепной топор.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Warp</li>
+    </prerequisites>
+    <researchViewX>16.6</researchViewX>
+    <researchViewY>0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;кузни варпа</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_ChaosArmorTech</defName>
+    <label>латы предателя</label>
+    <description>Защита для бойцов фракции «Чёрный легион». Встроенная система усиливает признак «метка Неделимого».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_ChaosTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>18.200000000000003</researchViewX>
+    <researchViewY>0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;латы предателя</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_KhorneTech</defName>
+    <label>кровавая ковка</label>
+    <description>Пожиратели Миров. Производство: кузня Хаоса. Оружие: пистолет берсерка, топор ярости.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1250</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Warp</li>
+    </prerequisites>
+    <researchViewX>16.6</researchViewX>
+    <researchViewY>1</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;кровавая ковка</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_KhorneArmorTech</defName>
+    <label>латунная броня</label>
+    <description>Защита для бойцов фракции «Пожиратели Миров». Встроенная система усиливает признак «гвозди мясника».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_KhorneTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>18.200000000000003</researchViewX>
+    <researchViewY>1</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;латунная броня</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_NurgleTech</defName>
+    <label>коррозионные заряды</label>
+    <description>Гвардия Смерти. Производство: кузня Хаоса. Оружие: чумной изрыгатель, коса распада.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Warp</li>
+    </prerequisites>
+    <researchViewX>16.6</researchViewX>
+    <researchViewY>2</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;коррозионные заряды</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_NurgleArmorTech</defName>
+    <label>латы разложения</label>
+    <description>Защита для бойцов фракции «Гвардия Смерти». Встроенная система усиливает признак «дары Нургла».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_NurgleTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>18.200000000000003</researchViewX>
+    <researchViewY>2</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;латы разложения</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_TzeentchTech</defName>
+    <label>пламя варпа</label>
+    <description>Тысяча Сынов. Производство: кузня Хаоса. Оружие: инферно-болтер, посох перемен.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1550</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Warp</li>
+    </prerequisites>
+    <researchViewX>16.6</researchViewX>
+    <researchViewY>3</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;пламя варпа</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_TzeentchArmorTech</defName>
+    <label>латы рубрики</label>
+    <description>Защита для бойцов фракции «Тысяча Сынов». Встроенная система усиливает признак «око перемен».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2300</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_TzeentchTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>18.200000000000003</researchViewX>
+    <researchViewY>3</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;латы рубрики</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_SlaaneshTech</defName>
+    <label>звуковой резонанс</label>
+    <description>Дети Императора. Производство: кузня Хаоса. Оружие: звуковой бластер, хлыст агонии.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Warp</li>
+    </prerequisites>
+    <researchViewX>16.6</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;звуковой резонанс</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_SlaaneshArmorTech</defName>
+    <label>резонансный доспех</label>
+    <description>Защита для бойцов фракции «Дети Императора». Встроенная система усиливает признак «абсолютный слух».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_SlaaneshTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>18.200000000000003</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;резонансный доспех</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_DaemonTech</defName>
+    <label>разломы имматериума</label>
+    <description>Демоны Хаоса. Производство: кузня Хаоса. Оружие: излучатель варпа, адский клинок.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Warp</li>
+    </prerequisites>
+    <researchViewX>16.6</researchViewX>
+    <researchViewY>10</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;разломы имматериума</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_DaemonArmorTech</defName>
+    <label>эфирная оболочка</label>
+    <description>Защита для бойцов фракции «Демоны Хаоса». Встроенная система усиливает признак «варп-плоть».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_DaemonTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>18.200000000000003</researchViewX>
+    <researchViewY>10</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;эфирная оболочка</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_OgrynTech</defName>
+    <label>тяжёлые автозаряды</label>
+    <description>Ауксилия абхуманов. Производство: оружейная Империума. Оружие: рипперган, булава буллгрина.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1250</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Core</li>
+    </prerequisites>
+    <researchViewX>1.6</researchViewX>
+    <researchViewY>8</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;тяжёлые автозаряды</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_OgrynArmorTech</defName>
+    <label>осадный панцирь</label>
+    <description>Защита для бойцов фракции «Ауксилия абхуманов». Встроенная система усиливает признак «костный каркас».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_OgrynTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>3.2</researchViewX>
+    <researchViewY>8</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;осадный панцирь</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_RatlingTech</defName>
+    <label>дальняя оптика</label>
+    <description>Разведчики-ратлинги. Производство: оружейная Империума. Оружие: игольчатый карабин, траншейный нож.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Core</li>
+    </prerequisites>
+    <researchViewX>1.6</researchViewX>
+    <researchViewY>9</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;дальняя оптика</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_RatlingArmorTech</defName>
+    <label>маскировочная кираса</label>
+    <description>Защита для бойцов фракции «Разведчики-ратлинги». Встроенная система усиливает признак «зоркий глаз».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2300</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_RatlingTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>3.2</researchViewX>
+    <researchViewY>9</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;маскировочная кираса</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_VespidTech</defName>
+    <label>нейтронные кристаллы</label>
+    <description>Рои веспидов. Производство: цех окраин. Оружие: нейтронный бластер, жало роя.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1550</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Rim</li>
+    </prerequisites>
+    <researchViewX>6.6</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;нейтронные кристаллы</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_VespidArmorTech</defName>
+    <label>кристаллическая сбруя</label>
+    <description>Защита для бойцов фракции «Рои веспидов». Встроенная система усиливает признак «резонанс хитина».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_VespidTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>8.2</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;кристаллическая сбруя</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_ExoditeTech</defName>
+    <label>кристаллы мирового духа</label>
+    <description>Миры экзодитов. Производство: ксенолаборатория. Оружие: лазерное копьё, клинок всадника.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Ancient</li>
+    </prerequisites>
+    <researchViewX>11.6</researchViewX>
+    <researchViewY>3</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;кристаллы мирового духа</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_ExoditeArmorTech</defName>
+    <label>чешуйчатая кираса</label>
+    <description>Защита для бойцов фракции «Миры экзодитов». Встроенная система усиливает признак «родство со зверем».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_ExoditeTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>13.2</researchViewX>
+    <researchViewY>3</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;чешуйчатая кираса</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_YnnariTech</defName>
+    <label>камни душ</label>
+    <description>Последователи Иннеада. Производство: ксенолаборатория. Оружие: пистолет душ, клинок старухи.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Ancient</li>
+    </prerequisites>
+    <researchViewX>11.6</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;камни душ</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_YnnariArmorTech</defName>
+    <label>саван возрождения</label>
+    <description>Защита для бойцов фракции «Последователи Иннеада». Встроенная система усиливает признак «шёпот душ».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_YnnariTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>13.2</researchViewX>
+    <researchViewY>4</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;саван возрождения</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_GreyTech</defName>
+    <label>пси-матрицы Титана</label>
+    <description>Серые Рыцари. Производство: оружейная Империума. Оружие: псипушка, алебарда Немезида.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1250</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Core</li>
+    </prerequisites>
+    <researchViewX>1.6</researchViewX>
+    <researchViewY>5</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;пси-матрицы Титана</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_GreyArmorTech</defName>
+    <label>эгида Титана</label>
+    <description>Защита для бойцов фракции «Серые Рыцари». Встроенная система усиливает признак «геносемя Титана».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2300</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_GreyTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>3.2</researchViewX>
+    <researchViewY>5</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;эгида Титана</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_InquisitionTech</defName>
+    <label>санкционированные реликвии</label>
+    <description>Инквизиция. Производство: оружейная Империума. Оружие: инферно-пистолет, нулевой клинок.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Core</li>
+    </prerequisites>
+    <researchViewX>1.6</researchViewX>
+    <researchViewY>6</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;санкционированные реликвии</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_InquisitionArmorTech</defName>
+    <label>панцирь дознавателя</label>
+    <description>Защита для бойцов фракции «Инквизиция». Встроенная система усиливает признак «мнемокод дознания».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_InquisitionTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>3.2</researchViewX>
+    <researchViewY>6</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;панцирь дознавателя</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_KnightTech</defName>
+    <label>уменьшенные ионные щиты</label>
+    <description>Дома имперских рыцарей. Производство: оружейная Империума. Оружие: штурмовая пушка, ревущий резак.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1550</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Core</li>
+    </prerequisites>
+    <researchViewX>1.6</researchViewX>
+    <researchViewY>7</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;уменьшенные ионные щиты</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_KnightArmorTech</defName>
+    <label>панцирь пилота</label>
+    <description>Защита для бойцов фракции «Дома имперских рыцарей». Встроенная система усиливает признак «связь с троном».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_KnightTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>3.2</researchViewX>
+    <researchViewY>7</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;панцирь пилота</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_WordTech</defName>
+    <label>демонические печати</label>
+    <description>Несущие Слово. Производство: кузня Хаоса. Оружие: болтер проповедника, проклятый крозиус.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Warp</li>
+    </prerequisites>
+    <researchViewX>16.6</researchViewX>
+    <researchViewY>5</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;демонические печати</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_WordArmorTech</defName>
+    <label>доспех апостола</label>
+    <description>Защита для бойцов фракции «Несущие Слово». Встроенная система усиливает признак «геносемя Лоргара».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_WordTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>18.200000000000003</researchViewX>
+    <researchViewY>5</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;доспех апостола</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_NightTech</defName>
+    <label>теневые приводы</label>
+    <description>Повелители Ночи. Производство: кузня Хаоса. Оружие: карабин раптора, когти ужаса.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Warp</li>
+    </prerequisites>
+    <researchViewX>16.6</researchViewX>
+    <researchViewY>6</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;теневые приводы</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_NightArmorTech</defName>
+    <label>ночная броня</label>
+    <description>Защита для бойцов фракции «Повелители Ночи». Встроенная система усиливает признак «геносемя Кёрза».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2300</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_NightTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>18.200000000000003</researchViewX>
+    <researchViewY>6</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;ночная броня</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_WarriorTech</defName>
+    <label>осадные затворы</label>
+    <description>Железные Воины. Производство: кузня Хаоса. Оружие: осадный автоканон, молот кузнеца.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1250</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Warp</li>
+    </prerequisites>
+    <researchViewX>16.6</researchViewX>
+    <researchViewY>7</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;осадные затворы</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_WarriorArmorTech</defName>
+    <label>броня осадника</label>
+    <description>Защита для бойцов фракции «Железные Воины». Встроенная система усиливает признак «геносемя Пертурабо».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_WarriorTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>18.200000000000003</researchViewX>
+    <researchViewY>7</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;броня осадника</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_AlphaTech</defName>
+    <label>маскировка сигнатуры</label>
+    <description>Альфа-Легион. Производство: кузня Хаоса. Оружие: винтовка Гидры, кинжал агента.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Warp</li>
+    </prerequisites>
+    <researchViewX>16.6</researchViewX>
+    <researchViewY>8</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;маскировка сигнатуры</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_AlphaArmorTech</defName>
+    <label>маскировочный доспех</label>
+    <description>Защита для бойцов фракции «Альфа-Легион». Встроенная система усиливает признак «геносемя Альфария».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_AlphaTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>18.200000000000003</researchViewX>
+    <researchViewY>8</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;маскировочный доспех</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_BeastTech</defName>
+    <label>кузни отверженных</label>
+    <description>Стада отверженных. Производство: кузня Хаоса. Оружие: обрез стада, секира стада.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>1550</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Warp</li>
+    </prerequisites>
+    <researchViewX>16.6</researchViewX>
+    <researchViewY>9</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;кузни отверженных</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_BeastArmorTech</defName>
+    <label>доспех вожака</label>
+    <description>Защита для бойцов фракции «Стада отверженных». Встроенная система усиливает признак «звериная ярость».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2100</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_BeastTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>18.200000000000003</researchViewX>
+    <researchViewY>9</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;доспех вожака</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_HrudTech</defName>
+    <label>энтропийные поля</label>
+    <description>Миграции хрудов. Производство: цех окраин. Оружие: фузил хрудов, энтропийный серп.</description>
+    <tab>CF_Archive</tab>
+    <baseCost>950</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_Rim</li>
+    </prerequisites>
+    <researchViewX>6.6</researchViewX>
+    <researchViewY>6</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;энтропийные поля</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>CF_HrudArmorTech</defName>
+    <label>плащ мигранта</label>
+    <description>Защита для бойцов фракции «Миграции хрудов». Встроенная система усиливает признак «энтропийная оболочка».</description>
+    <tab>CF_Archive</tab>
+    <baseCost>2300</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>CF_HrudTech</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>8.2</researchViewX>
+    <researchViewY>6</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject-&gt;плащ мигранта</li>
+        <li>subject_gerund-&gt;изучение архивов</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+</Defs>

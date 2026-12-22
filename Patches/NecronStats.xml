@@ -1,0 +1,1 @@
+<Patch><Operation Class="PatchOperationAdd"><xpath>Defs/StatDef[defName="PsychicSensitivity"]/parts</xpath><value><li Class="CinderForge.MetalPsychicSensitivity"/></value></Operation></Patch>

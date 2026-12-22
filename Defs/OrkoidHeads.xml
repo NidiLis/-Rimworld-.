@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <HeadTypeDef>
+    <defName>CF_GrotHead</defName>
+    <label>голова гретчина</label>
+    <graphicPath>Cinder/Heads/Grot</graphicPath>
+    <gender>None</gender>
+    <requiredGenes>
+      <li>CF_GrotGene</li>
+    </requiredGenes>
+  </HeadTypeDef>
+  <HeadTypeDef>
+    <defName>CF_OrkHead</defName>
+    <label>голова орка</label>
+    <graphicPath>Cinder/Heads/Ork</graphicPath>
+    <gender>None</gender>
+    <requiredGenes>
+      <li>CF_OrkGene</li>
+    </requiredGenes>
+  </HeadTypeDef>
+  <HeadTypeDef>
+    <defName>CF_NecronHead</defName>
+    <label>череп некрона</label>
+    <graphicPath>Cinder/Heads/Necron</graphicPath>
+    <gender>None</gender>
+    <requiredGenes>
+      <li>CF_NecronGene</li>
+    </requiredGenes>
+  </HeadTypeDef>
+</Defs>

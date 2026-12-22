@@ -1,0 +1,19 @@
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThinkTreeDef[defName="MentalStateNonCritical"]/thinkRoot/subNodes/li/states[li="Wander_Psychotic"]</xpath>
+    <value><li>CF_ProtocolFailure</li><li>CF_MatrixDegradation</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThinkTreeDef[defName="MentalStateCritical"]/thinkRoot/subNodes</xpath>
+    <order>Prepend</order>
+    <value>
+      <li Class="ThinkNode_ConditionalMentalState">
+        <state>CF_AggressionEpisode</state>
+        <subNodes>
+          <li Class="JobGiver_Berserk"/>
+          <li Class="JobGiver_WanderAnywhere"><maxDanger>Deadly</maxDanger></li>
+        </subNodes>
+      </li>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CF_ReanimationActivated>Reanimation protocols active — {0}.</CF_ReanimationActivated>
+  <CF_ReanimationImpossible>Chassis cannot be recovered — {0}.</CF_ReanimationImpossible>
+  <CF_ReanimationMatrixLost>Cognitive matrix destroyed — {0}.</CF_ReanimationMatrixLost>
+  <CF_ReanimationStructuralLoss>Critical chassis components destroyed — {0}.</CF_ReanimationStructuralLoss>
+  <CF_ReanimationSuccess>Necron chassis restored — {0}.</CF_ReanimationSuccess>
+  <CF_ReanimationFailed>Self-reanimation failed — {0}. External restoration required.</CF_ReanimationFailed>
+  <CF_RepairFailed>External restoration failed — {0}. Attempts exhausted.</CF_RepairFailed>
+  <CF_ReanimationUnregistered>No registered reanimation protocol for these remains.</CF_ReanimationUnregistered>
+  <CF_ReanimationStateWaiting>Chassis disabled. Reanimation pending.</CF_ReanimationStateWaiting>
+  <CF_ReanimationStateAttempting>Reanimation in progress.</CF_ReanimationStateAttempting>
+  <CF_ReanimationStateFailed>Self-reanimation failed. External restoration required.</CF_ReanimationStateFailed>
+  <CF_ReanimationStateExhausted>Restoration attempts exhausted.</CF_ReanimationStateExhausted>
+  <CF_ReanimationStateIrreversible>Irreversible destruction.</CF_ReanimationStateIrreversible>
+  <CF_ReanimationFactors>Self-reanimation {0} (base {1}). Adjustments in pp — injuries {2}, critical parts {3}, stability {4}, dynasty {5}, recent reanimation {6}.</CF_ReanimationFactors>
+  <CF_ReanimationETA>Hours before attempt — {0}.</CF_ReanimationETA>
+  <CF_ReanimationGround>Place on a standable map cell to resume the protocol.</CF_ReanimationGround>
+  <CF_RepairAvailable>External restoration available once. Cryptek 80%, technician 60%, other eligible repairer 35% before modifiers.</CF_RepairAvailable>
+  <CF_NecronIdleReport>Standing by.</CF_NecronIdleReport>
+  <CF_Rapport3>{0} requested a status report from {1}.</CF_Rapport3>
+  <CF_Rapport4>{0} checked whether {1} could receive new orders.</CF_Rapport4>
+  <CF_Rapport5>{0} discussed the terms of a command transfer with {1}.</CF_Rapport5>
+  <CF_Rapport6>{0} reviewed the recognition codes with {1}.</CF_Rapport6>
+  <CF_Rapport7>{0} asked {1} which old orders were still active.</CF_Rapport7>
+  <CF_RecruitOffer3>{0} offered {1} a place in the active formation.</CF_RecruitOffer3>
+  <CF_RecruitOffer4>{0} requested a formal acknowledgement from {1}.</CF_RecruitOffer4>
+  <CF_RecruitOffer5>{0} transmitted a new command key to {1}.</CF_RecruitOffer5>
+  <CF_RecruitOffer6>{0} invited {1} to resume service under the new authority.</CF_RecruitOffer6>
+  <CF_RecruitOffer7>{0} proposed a new command oath to {1}.</CF_RecruitOffer7>
+  <CF_SelfReanimationChance>Self-reanimation {0} (base {1})</CF_SelfReanimationChance>
+  <CF_ReanimationBreakdown>Wounds {0}, critical parts {1}, stability {2}, duplicate damage excluded {3} pp. Dynasty {4}, recent reanimation {5}, repairer {6} pp. Range {7}–95%.</CF_ReanimationBreakdown>
+  <CF_RepairPreview>{0} — external restoration {2} (base {1}).</CF_RepairPreview>
+  <CF_DamagedShell>Damaged chassis — {0}</CF_DamagedShell>
+  <CF_DestroyedShell>Destroyed chassis — {0}</CF_DestroyedShell>
+  <CF_ShutdownTitle>Chassis disabled — {0}</CF_ShutdownTitle>
+  <CF_ShutdownText>The chassis of {0} has shut down. Inspect the shell to check its reanimation status.</CF_ShutdownText>
+</LanguageData>

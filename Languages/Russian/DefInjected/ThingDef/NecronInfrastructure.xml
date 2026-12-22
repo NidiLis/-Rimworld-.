@@ -1,0 +1,20 @@
+<LanguageData>
+  <CF_Necrodermis.label>некродермис</CF_Necrodermis.label>
+  <CF_Necrodermis.description>Самоупорядочивающийся металл для строительства и восстановления корпусов некронов.</CF_Necrodermis.description>
+  <CF_ModuleGrip.label>манипулятор</CF_ModuleGrip.label>
+  <CF_ModuleGrip.description>Сменная деталь для совместимого корпуса некрона.</CF_ModuleGrip.description>
+  <CF_ModuleSupport.label>опорный модуль</CF_ModuleSupport.label>
+  <CF_ModuleSupport.description>Сменная деталь для совместимого корпуса некрона.</CF_ModuleSupport.description>
+  <CF_ModuleAudio.label>слуховой сенсор</CF_ModuleAudio.label>
+  <CF_ModuleAudio.description>Сменная деталь для совместимого корпуса некрона.</CF_ModuleAudio.description>
+  <CF_ModuleVoice.label>речевой модуль</CF_ModuleVoice.label>
+  <CF_ModuleVoice.description>Сменная деталь для совместимого корпуса некрона.</CF_ModuleVoice.description>
+  <CF_ModuleOptic.label>оптический сенсор</CF_ModuleOptic.label>
+  <CF_ModuleOptic.description>Сменная деталь для совместимого корпуса некрона.</CF_ModuleOptic.description>
+  <CF_NecronSynthesizer.label>синтезатор некродермиса</CF_NecronSynthesizer.label>
+  <CF_NecronSynthesizer.description>Синтезирует некродермис, изготавливает модули и разбирает павшие корпуса.</CF_NecronSynthesizer.description>
+  <CF_NecronStation.label>ремонтная станция некронов</CF_NecronStation.label>
+  <CF_NecronStation.description>Ремонтирует живых некронов и устанавливает сменные модули.</CF_NecronStation.description>
+  <CF_NecronComplex.label>реанимационный комплекс некронов</CF_NecronComplex.label>
+  <CF_NecronComplex.description>Выполняет единственную внешнюю попытку реанимации с повышенным шансом.</CF_NecronComplex.description>
+</LanguageData>

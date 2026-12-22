@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CF_RecoverNecron.label>восстановление павших некронов</CF_RecoverNecron.label>
+  <CF_RecoverNecron.verb>восстановить корпус</CF_RecoverNecron.verb>
+  <CF_RecoverNecron.gerund>восстановить корпус</CF_RecoverNecron.gerund>
+</LanguageData>

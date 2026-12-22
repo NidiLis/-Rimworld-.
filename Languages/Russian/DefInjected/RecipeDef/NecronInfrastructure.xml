@@ -1,0 +1,14 @@
+<LanguageData>
+  <CF_MakeNecrodermis.label>синтезировать некродермис</CF_MakeNecrodermis.label>
+  <CF_MakeNecrodermis.jobString>синтезировать некродермис.</CF_MakeNecrodermis.jobString>
+  <CF_MakeModuleGrip.label>изготовить манипулятор</CF_MakeModuleGrip.label>
+  <CF_MakeModuleGrip.jobString>изготовить манипулятор.</CF_MakeModuleGrip.jobString>
+  <CF_MakeModuleSupport.label>изготовить опорный модуль</CF_MakeModuleSupport.label>
+  <CF_MakeModuleSupport.jobString>изготовить опорный модуль.</CF_MakeModuleSupport.jobString>
+  <CF_MakeModuleAudio.label>изготовить слуховой сенсор</CF_MakeModuleAudio.label>
+  <CF_MakeModuleAudio.jobString>изготовить слуховой сенсор.</CF_MakeModuleAudio.jobString>
+  <CF_MakeModuleVoice.label>изготовить речевой модуль</CF_MakeModuleVoice.label>
+  <CF_MakeModuleVoice.jobString>изготовить речевой модуль.</CF_MakeModuleVoice.jobString>
+  <CF_MakeModuleOptic.label>изготовить оптический сенсор</CF_MakeModuleOptic.label>
+  <CF_MakeModuleOptic.jobString>изготовить оптический сенсор.</CF_MakeModuleOptic.jobString>
+</LanguageData>

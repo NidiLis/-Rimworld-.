@@ -1,0 +1,7 @@
+<LanguageData>
+  <CF_NecronRestoration.labelShort>Восстановление</CF_NecronRestoration.labelShort>
+  <CF_NecronRestoration.pawnLabel>Ремонтник некронов</CF_NecronRestoration.pawnLabel>
+  <CF_NecronRestoration.gerundLabel>восстановление некронов</CF_NecronRestoration.gerundLabel>
+  <CF_NecronRestoration.verb>восстанавливать</CF_NecronRestoration.verb>
+  <CF_NecronRestoration.description>Ремонт живых некронов, восстановление и разборка павших корпусов.</CF_NecronRestoration.description>
+</LanguageData>
